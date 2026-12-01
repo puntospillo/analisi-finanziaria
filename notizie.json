@@ -2198,8 +2198,152 @@
    "sito": "Teleborsa",
    "agg": 0,
    "visto": "2026-11-27"
+  },
+  {
+   "fonte": "milanofinanza",
+   "titolo": "Cos'è successo oggi sui mercati: dal rebranding di Prada allo stop dello stabilimento Ford di Colonia",
+   "sintesi": "Saipem +7,89% dopo il via libera dell'antitrust australiana alla fusione con Subsea7 (14 autorizzazioni su 16; mancano Commissione europea ed Ecowas). Prada diventa «1913 Group» dopo l'acquisizione di Versace (codice 1913 HK a Hong Kong). Ford interrompe la produzione di auto a Colonia dal 2028 (2.300 posti a rischio). Apple aggiorna l'azione legale contro OpenAI: almeno 481 segreti commerciali rubati. Debutta il progetto di difesa europea con un sistema di comando e controllo.",
+   "url": "https://www.milanofinanza.it/news/cos-e-successo-oggi-sui-mercati-dal-rebranding-di-prada-allo-stop-dello-storico-stabilimento-ford-di-202612011816005690",
+   "data": "2026-12-01",
+   "tema": "Piazza Affari",
+   "agg": 16,
+   "visto": "2026-12-01"
+  },
+  {
+   "fonte": "milanofinanza",
+   "titolo": "Borsa: commento di chiusura",
+   "sintesi": "Il FTSE MIB chiude a 49.936 (+1,3%), maglia rosa d'Europa. PMI manifatturiero S&P Global USA rivisto a 53,8 (da 54,5); ISM a 55,4 (55,5 a ottobre; atteso 55,0). In evidenza Saipem +7,89%, Amplifon +3,74% (completata l'acquisizione di GN Hearing), Tenaris +3,33% (investimento da 580 milioni di dollari a Bay City, Texas), Prysmian +1,94% (acquisizione di Deca Cables), Technoprobe +2,86%. Spread BTP-Bund a 105, BTP decennale al 4,38%.",
+   "url": "https://www.milanofinanza.it/news/borsa-commento-di-chiusura-202612011828014386",
+   "data": "2026-12-01",
+   "tema": "Piazza Affari",
+   "agg": 16,
+   "visto": "2026-12-01"
+  },
+  {
+   "fonte": "milanofinanza",
+   "titolo": "BofA scommette sulla crescita nel 2027: S&P 500 a quota 7.800, utili in aumento del 14%",
+   "sintesi": "BofA Global Research prevede Pil mondiale a +3,4% nel 2027 (3,5% nel 2026), utili S&P 500 +14% (dopo +35% nel 2026) e S&P 500 a 7.800 a fine 2027. Rischi: Fed restrittiva e sostenibilità degli investimenti nell'IA.",
+   "url": "https://www.milanofinanza.it/news/bofa-scommette-sulla-crescita-globale-nel-2027-s-p-500-a-quota-7-800-utili-in-aumento-del-14-202612011909145854",
+   "data": "2026-12-01",
+   "tema": "Previsioni",
+   "agg": 16,
+   "visto": "2026-12-01"
+  },
+  {
+   "fonte": "milanofinanza",
+   "titolo": "Bond, il mercato del credito lancia un nuovo allarme sull'intelligenza artificiale",
+   "sintesi": "Il boom dell'IA crea tensioni nel mercato obbligazionario: la distanza di spread tra settori è ai massimi dal 2016 anche se gli spread investment grade restano sotto 1 punto (media 15 anni 1,25). JPMorgan prevede un rallentamento delle emissioni legate all'IA nel 2027.",
+   "url": "https://www.milanofinanza.it/news/obbligazioni-il-mercato-del-credito-lancia-un-nuovo-allarme-sull-intelligenza-artificiale-202612011615565018",
+   "data": "2026-12-01",
+   "tema": "Credito",
+   "agg": 16,
+   "visto": "2026-12-01"
+  },
+  {
+   "fonte": "milanofinanza",
+   "titolo": "Morgan Stanley: il Toro sta tornando a Wall Street",
+   "sintesi": "Wilson (Morgan Stanley) ritiene finita la correzione iniziata a giugno, vede utili S&P 500 +14% nel 2027 contro una contrazione del 6% scontata dal mercato e indica dieci titoli «overweight»: Broadcom, Tsmc, Asml, Seagate, Lam Research, Alphabet, Lowe's, Bloom Energy, Hut 8, GE Vernova. Il VIX ha toccato 36; la Fed (9/12) resta il rischio principale.",
+   "url": "https://www.milanofinanza.it/news/morgan-stanley-cavalca-il-toro-e-punta-su-10-titoli-prima-che-si-muova-la-fed-202612011559474354",
+   "data": "2026-12-01",
+   "tema": "Wall Street",
+   "agg": 16,
+   "visto": "2026-12-01"
+  },
+  {
+   "fonte": "scenarieconomici",
+   "titolo": "Anthropic vola in borsa chiedendo leggi per frenare l'IA, ma intanto Claude manda nel caos gli utenti",
+   "sintesi": "Il 30/11 le azioni di Anthropic (ANT, quotata dal 19/11 a 83 dollari) salgono di circa il 10% oltre 101 dollari dopo il saggio di Amodei che chiede al Congresso regole federali per rallentare lo sviluppo dell'IA (pausa di 60-90 giorni, poteri di ispezione e divieto). L'articolo segnala problemi dei modelli per gli sviluppatori paganti.",
+   "url": "https://scenarieconomici.it/anthropic-vola-in-borsa-chiedendo-leggi-per-frenare-lia-ma-intanto-claude-manda-nel-caos-gli-utenti/",
+   "data": "2026-12-01",
+   "tema": "Intelligenza artificiale",
+   "agg": 16,
+   "visto": "2026-12-01"
+  },
+  {
+   "fonte": "scenarieconomici",
+   "titolo": "Inflazione Italia al 5,5%: il calo mensile non salva i lavoratori",
+   "sintesi": "Istat (stima preliminare) per novembre 2026: prezzi −0,3% su base mensile, ma +5,5% annuo (NIC), come a ottobre e il livello più alto da settembre 2023; IPCA +5,6%; energetici regolamentati +62,7% annuo. Causa indicata: la guerra in Medio Oriente che ha ridotto le forniture di carburanti e gas.",
+   "url": "https://scenarieconomici.it/inflazione-al-55-il-calo-mensile-non-salva-i-lavoratori-e-per-il-governo-scatta-lallarme-usa/",
+   "data": "2026-12-01",
+   "tema": "Inflazione",
+   "agg": 16,
+   "visto": "2026-12-01"
+  },
+  {
+   "fonte": "scenarieconomici",
+   "titolo": "La Cina riduce le importazioni di GNL a causa dei prezzi elevati del gas a livello globale",
+   "sintesi": "Importazioni cinesi di GNL a novembre stimate a circa 5,9 milioni di tonnellate (−15% annuo, Kpler via Bloomberg) con prezzi spot asiatici intorno a 28 dollari per MMBtu, il doppio di un anno fa; la Cina ha scorte abbondanti e riceve gas russo dal gasdotto Power of Siberia, a differenza dell'Europa.",
+   "url": "https://scenarieconomici.it/la-cina-riduce-le-importazioni-di-gnl-a-causa-dei-prezzi-elevati-del-gas-a-livello-globale/",
+   "data": "2026-12-01",
+   "tema": "Energia",
+   "agg": 16,
+   "visto": "2026-12-01"
+  },
+  {
+   "fonte": "zerohedge",
+   "titolo": "I future salgono con la ipotesi di Trump su una quota in Nvidia prima dell'audizione di Huang",
+   "sintesi": "Future USA in rialzo (S&P +0,4%, Nasdaq +0,7%): Semafor riferisce che Trump avrebbe proposto una partecipazione statale in Nvidia; export coreano di chip record; Bitcoin torna sopra 60.000. Petrolio in rialzo dopo la notizia delle petroliere colpite da mine al largo dell'Oman; Treasury al 4,98% sul 10 anni, trader scontano tre rialzi Fed. Lunedì rialzo stretto: indice a pesi uguali in calo, oltre il 60% dei titoli in ribasso.",
+   "url": "http://www.zerohedge.com/markets/futures-rise-trump-floats-nvidia-stake-ahead-huangs-capitol-hill-grilling",
+   "data": "2026-12-01",
+   "tema": "Mercati",
+   "agg": 16,
+   "visto": "2026-12-01"
+  },
+  {
+   "fonte": "zerohedge",
+   "titolo": "Trump valuterebbe seriamente una quota del governo USA in Nvidia (Newsquawk US Market Open)",
+   "sintesi": "Future USA in rialzo con Nvidia +2,5% premercato; dollaro sopra 104 ma sotto i massimi dell'anno; yen in rialzo dopo notizie su un probabile rialzo BoJ a dicembre; petrolio in rimbalzo (Brent +1,4%). Atteso nella giornata: PMI e ISM manifatturieri, JOLTS, Marvell.",
+   "url": "http://www.zerohedge.com/markets/trump-reportedly-seriously-considering-us-government-equity-stake-nvidia-dxy-lower-whilst",
+   "data": "2026-12-01",
+   "tema": "Mercati",
+   "agg": 16,
+   "visto": "2026-12-01"
+  },
+  {
+   "fonte": "web",
+   "titolo": "Piazza Affari chiude in buon rialzo sostenuta da acquisti su banche e petroliferi",
+   "sintesi": "FTSE MIB +1,30% (quarto rialzo consecutivo), All-Share a 52.612; Dax +0,73%, Cac +0,83%, Ftse 100 +0,84%. Inflazione flash Eurozona novembre 3,7% annuo (atteso 3,8%, prima 4,0%), core 2,4%; Pil Italia 3° trimestre rivisto a +0,1%. Spread a 102, BTP al 4,35%; petrolio +4,87%, oro −0,48%; euro/dollaro 1,086. Huang incontra a porte chiuse le commissioni della Camera.",
+   "url": "https://www.teleborsa.it/News/2026/12/01/piazza-affari-chiude-in-buon-rialzo-sostenuta-da-acquisti-su-banche-e-petroliferi-219.html",
+   "data": "2026-12-01",
+   "tema": "Mercati",
+   "sito": "Teleborsa (Borsa Italiana)",
+   "agg": 16,
+   "visto": "2026-12-01"
+  },
+  {
+   "fonte": "web",
+   "titolo": "Prosegue tonica Wall Street sostenuta dal tech",
+   "sintesi": "Rendimenti dei Treasury decennali sopra il 5% mentre l'IA riduce la domanda di beni rifugio; JOLTS di ottobre: offerte di lavoro ai massimi da due anni; aumentano le attese di rialzo Fed. Dow Jones in rialzo per il sesto giorno di fila; Nasdaq 100 in testa con Nvidia (+3%) dopo la voce di una quota statale. Amazon cerca 13 miliardi con convertibili; Bloom Energy fornirà sistemi per un data center SpaceX da 24 miliardi.",
+   "url": "https://www.teleborsa.it/News/2026/12/01/prosegue-tonica-wall-street-sostenuta-dal-tech-257.html",
+   "data": "2026-12-01",
+   "tema": "Mercati",
+   "sito": "Teleborsa (Borsa Italiana)",
+   "agg": 16,
+   "visto": "2026-12-01"
+  },
+  {
+   "fonte": "web",
+   "titolo": "BofA vede l'S&P 500 a 7.800 punti a fine 2027, per lo Stoxx 600 atteso un calo a 570",
+   "sintesi": "BofA indica per l'S&P 500 7.800 punti a fine 2027 (+8%, forchetta 6.600-8.500) e utili per azione 420 dollari (+14%, sotto il consenso di 428); per lo Stoxx 600 prevede 570 (−10%). Preoccupano offerta di nuove azioni (IPO ed emissioni), rallentamento dei riacquisti e visibilità su margini.",
+   "url": "https://www.teleborsa.it/News/2026/12/01/bofa-vede-l-s-p-500-a-7-800-punti-a-fine-2027-per-lo-stoxx-600-atteso-un-calo-a-570-255.html",
+   "data": "2026-12-01",
+   "tema": "Previsioni",
+   "sito": "Teleborsa (Borsa Italiana)",
+   "agg": 16,
+   "visto": "2026-12-01"
+  },
+  {
+   "fonte": "web",
+   "titolo": "Amplifon, analisti fiduciosi sulle prospettive: attesa per il Capital Markets Day del 2027",
+   "sintesi": "Dopo i conti del terzo trimestre: RBC «Sector Perform» target 15 €; JPMorgan «Overweight» target 16,70 € (guidance potrebbe essere conservativa); Intermonte «Outperform». Capital Markets Day atteso in primavera 2027 per sinergie e integrazione di GN Hearing.",
+   "url": "https://www.teleborsa.it/News/2026/10/30/amplifon-analisti-fiduciosi-sulle-prospettive-attesa-per-il-capital-markets-day-del-2027-67.html",
+   "data": "2026-10-30",
+   "tema": "Titoli",
+   "sito": "Teleborsa (Borsa Italiana)",
+   "agg": 0,
+   "visto": "2026-10-30"
   }
  ],
  "aggiornato": "2026-12-01",
- "ultimo_agg": 15
+ "ultimo_agg": 16
 }
