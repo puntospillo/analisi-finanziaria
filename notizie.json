@@ -2610,8 +2610,191 @@
    "sito": "Teleborsa (Borsa Italiana)",
    "agg": 19,
    "visto": "2026-12-05"
+  },
+  {
+   "fonte": "web",
+   "titolo": "Wall Street chiude in calo: S&P 500 -1,02%, Nasdaq -1,49%",
+   "sintesi": "Secondo il riepilogo di chiusura di Investrade, il 7 dicembre il Dow Jones ha perso lo 0,67% a 50.420 punti, l'S&P 500 l'1,02% a 7.222 e il Nasdaq l'1,49% a 23.826. Il Russell 2000 è sceso dell'1,72%. Dieci settori su undici dell'S&P 500 hanno chiuso in ribasso; tecnologia -2,24%, industriali -2,2%. Il Brent ha chiuso a 89,89 dollari (-1,9%).",
+   "url": "https://investrade.com/market-review-december-07-2026/",
+   "data": "2026-12-07",
+   "tema": "USA",
+   "abbonamento": false,
+   "sito": "Investrade",
+   "agg": 20,
+   "visto": "2026-12-07"
+  },
+  {
+   "fonte": "web",
+   "titolo": "Milano debole con le altre Borse europee",
+   "sintesi": "Piazza Affari ha scambiato in calo insieme ai listini dell'area euro, con volumi limitati dalla festività di Sant'Ambrogio. Gli investitori guardano alle riunioni di Federal Reserve e Banca del Giappone. Durante la seduta lo spread era a 99 punti base e il BTP a 10 anni al 4,21%.",
+   "url": "https://www.borsaitaliana.it/borsa/notizie/teleborsa/commenti/male-piazza-affari-in-sintonia-con-la-debolezza-degli-altri-listini-europei-111_2026-12-07_TLB.html?lang=it",
+   "data": "2026-12-07",
+   "tema": "Piazza Affari",
+   "abbonamento": false,
+   "sito": "Teleborsa / Borsa Italiana",
+   "agg": 20,
+   "visto": "2026-12-07"
+  },
+  {
+   "fonte": "web",
+   "titolo": "Fed di New York: inflazione attesa al 3,5%, più timori per il lavoro",
+   "sintesi": "Nell'indagine di novembre le attese di inflazione a un anno scendono di 0,4 punti al 3,5%. A tre anni sono al 3,2% e a cinque anni restano al 3%. Aumentano i timori di perdere il posto di lavoro, mentre più famiglie prevedono una situazione finanziaria stabile o in miglioramento.",
+   "url": "https://www.borsaitaliana.it/borsa/notizie/teleborsa/finanza/usa-inflazione-attesa-in-calo-al-35-a-novembre-crescono-i-timori-per-il-lavoro-127_2026-12-07_TLB.html?lang=it",
+   "data": "2026-12-07",
+   "tema": "Macro",
+   "abbonamento": false,
+   "sito": "Teleborsa / Borsa Italiana",
+   "agg": 20,
+   "visto": "2026-12-07"
+  },
+  {
+   "fonte": "web",
+   "titolo": "Stellantis: Moody's porta l'outlook a negativo, confermato Baa3",
+   "sintesi": "Moody's ha cambiato l'outlook da stabile a negativo, confermando il rating a lungo termine Baa3 e il Ba2 sulle obbligazioni ibride. L'agenzia cita maggiore incertezza sui tempi e sull'entità del ritorno alla redditività e a un flusso di cassa libero positivo.",
+   "url": "https://www.borsaitaliana.it/borsa/notizie/teleborsa/finanza/stellantis-moody-s-porta-l-outlook-a-negativo-ma-conferma-il-rating-baa3-123_2026-12-07_TLB.html?lang=it",
+   "data": "2026-12-07",
+   "tema": "Piazza Affari",
+   "abbonamento": false,
+   "sito": "Teleborsa / Borsa Italiana",
+   "agg": 20,
+   "visto": "2026-12-07"
+  },
+  {
+   "fonte": "web",
+   "titolo": "De Cos: la BCE deve mantenere la stabilità dei prezzi",
+   "sintesi": "Il presidente designato della BCE, Pablo Hernández de Cos, ha parlato al Parlamento europeo nell'audizione per la ratifica della nomina. Ha detto che il compito della banca centrale è mantenere la stabilità dei prezzi e che in un quadro più incerto e volatile questo ruolo è più importante.",
+   "url": "https://www.borsaitaliana.it/borsa/notizie/teleborsa/economia/de-cos-ruolo-bce-chiaro-deve-mantenere-stabilita-prezzi-103_2026-12-07_TLB.html?lang=it",
+   "data": "2026-12-07",
+   "tema": "Tassi",
+   "abbonamento": false,
+   "sito": "Teleborsa / Borsa Italiana",
+   "agg": 20,
+   "visto": "2026-12-07"
+  },
+  {
+   "fonte": "web",
+   "titolo": "Azimut: raccolta netta di 21,9 miliardi a novembre",
+   "sintesi": "La raccolta include il consolidamento di Yapi Kredi Portföy Yönetimi. Da inizio anno la raccolta netta è di 32,8 miliardi e le masse totali sono 180,6 miliardi di euro, in crescita del 28%.",
+   "url": "https://www.borsaitaliana.it/borsa/notizie/teleborsa/finanza/azimut-raccolta-netta-di-219-miliardi-a-novembre-da-inizio-anno-a-328-miliardi-109_2026-12-07_TLB.html?lang=it",
+   "data": "2026-12-07",
+   "tema": "Banche",
+   "abbonamento": false,
+   "sito": "Teleborsa / Borsa Italiana",
+   "agg": 20,
+   "visto": "2026-12-07"
+  },
+  {
+   "fonte": "web",
+   "titolo": "OPAS Intesa su MPS: adesioni allo 0,76%",
+   "sintesi": "Il 7 dicembre sono state presentate 1.553.205 richieste; il totale sale a 23.264.248 azioni, lo 0,76% di quelle oggetto dell'offerta. L'offerta è iniziata il 24 novembre e si chiude il 22 gennaio 2027.",
+   "url": "https://www.borsaitaliana.it/borsa/notizie/teleborsa/finanza/opas-mps-le-adesioni-aumentano-allo-076-119_2026-12-07_TLB.html?lang=it",
+   "data": "2026-12-07",
+   "tema": "Banche",
+   "abbonamento": false,
+   "sito": "Teleborsa / Borsa Italiana",
+   "agg": 20,
+   "visto": "2026-12-07"
+  },
+  {
+   "fonte": "milanofinanza",
+   "titolo": "La giornata: Stellantis a Mirafiori, no a SpaceX-Tesla, Blue Origin raccoglie capitali",
+   "sintesi": "Stellantis riduce Mirafiori a un turno e Moody's porta l'outlook a negativo. SpaceX e Tesla fermano le trattative di fusione per mancato accordo sulla valutazione. Marco Morelli entra in BlackRock come vicepresidente dal 15 febbraio. Blue Origin chiude un round di oltre 10 miliardi di dollari a una valutazione di circa 140 miliardi.",
+   "url": "https://www.milanofinanza.it/news/cos-e-successo-oggi-sui-mercati-dal-taglio-della-produzione-stellantis-a-mirafiori-al-no-alla-fusione-202612071759033643",
+   "data": "2026-12-07",
+   "tema": "Mercati",
+   "abbonamento": false,
+   "agg": 20,
+   "visto": "2026-12-07"
+  },
+  {
+   "fonte": "milanofinanza",
+   "titolo": "Mirafiori scende a un solo turno da gennaio",
+   "sintesi": "Da gennaio 2027 le Carrozzerie di Mirafiori lavoreranno su un turno. Secondo la Fiom di Torino sono coinvolti 330 interinali con contratti in scadenza a dicembre senza rinnovo. Stellantis cita la domanda europea sotto i livelli pre-Covid e la carenza di componenti. Il presidio sindacale è fissato per il 9 dicembre.",
+   "url": "https://milanofinanza.it/news/stellantis-taglia-la-produzione-a-mirafiori-si-scendera-a-un-solo-turno-da-gennaio-202612071149233922",
+   "data": "2026-12-07",
+   "tema": "Piazza Affari",
+   "abbonamento": false,
+   "agg": 20,
+   "visto": "2026-12-07"
+  },
+  {
+   "fonte": "milanofinanza",
+   "titolo": "Apertura europea: Nvidia, Nexi e offerta Intesa su Mps sotto osservazione",
+   "sintesi": "Prima dell'avvio l'Eurostoxx 50 era atteso a -0,52% e i future sul Nasdaq 100 a -0,88%. Il Brent era a circa 93 dollari e il Bitcoin a 48.026 dollari dopo un minimo nel fine settimana a 40.953. Il governo ha dato il via libera all'offerta di Intesa su Mps da 34,5 miliardi. Jefferies ha abbassato Nexi a «underperform», target 3,60 euro.",
+   "url": "https://www.milanofinanza.it/news/borse-oggi-diretta-07-dicembre-2026-chiusura-apertura-europee-borsa-milano-ftse-mib-piazza-affari-202612070734228473",
+   "data": "2026-12-07",
+   "tema": "Piazza Affari",
+   "abbonamento": false,
+   "agg": 20,
+   "visto": "2026-12-07"
+  },
+  {
+   "fonte": "milanofinanza",
+   "titolo": "Wall Street debole prima dell'avvio: Tesla, Nvidia e Micron in calo",
+   "sintesi": "Prima dell'apertura i future sul Nasdaq perdevano l'1,1% e Tesla l'8,8%. Micron cedeva il 5,8% dopo il declassamento di Bernstein, con obiettivo da 1.300 a 760 dollari. I mercati stimavano circa il 95% di probabilità di un rialzo Fed di 25 punti base mercoledì; Trump ha chiesto un forte taglio.",
+   "url": "https://www.milanofinanza.it/news/la-diretta-da-wall-street-futures-sulle-borse-usa-deboli-nasdaq-1-1-pesa-la-mancata-fusione-tra-tesla-202612071448363085",
+   "data": "2026-12-07",
+   "tema": "USA",
+   "abbonamento": false,
+   "agg": 20,
+   "visto": "2026-12-07"
+  },
+  {
+   "fonte": "milanofinanza",
+   "titolo": "Borsa USA aperta 23 ore al giorno: cosa cambia",
+   "sintesi": "Dal 7 dicembre Nasdaq, Nyse Arca e altri listini minori scambiano azioni ed ETF 23 ore al giorno, dal lunedì al venerdì, con una pausa tra le 20 e le 21 di New York. Le sessioni sono quattro: notturna, pre-mercato, regolare e serale. La campana di apertura resta.",
+   "url": "https://www.milanofinanza.it/news/wall-street-resta-aperta-23-ore-al-giorno-per-cinque-giorni-alla-settimana-ecco-quali-sono-le-cinque-202612071022478072",
+   "data": "2026-12-07",
+   "tema": "Mercati",
+   "abbonamento": false,
+   "agg": 20,
+   "visto": "2026-12-07"
+  },
+  {
+   "fonte": "scenarieconomici",
+   "titolo": "Salta la fusione tra Tesla e SpaceX",
+   "sintesi": "Le due società hanno comunicato alla SEC la fine delle trattative per una fusione valutata circa 3.400-3.500 miliardi di dollari, per mancato accordo sul prezzo. I comitati speciali sono stati sciolti. Tesla ha perso oltre il 10%. Resta la collaborazione sul progetto Terafab.",
+   "url": "https://scenarieconomici.it/salta-la-fusione-da-3-500-miliardi-tra-tesla-e-spacex-crollo-a-wall-street-e-frenata-per-limpero-di-musk/",
+   "data": "2026-12-07",
+   "tema": "USA",
+   "abbonamento": false,
+   "agg": 20,
+   "visto": "2026-12-07"
+  },
+  {
+   "fonte": "scenarieconomici",
+   "titolo": "Germania: ordini all'industria -3,1% in ottobre",
+   "sintesi": "Secondo Destatis gli ordini sono scesi del 3,1% sul mese, contro un +1% atteso. Auto -7,9%, macchinari -8,6%, ordini interni -10,5%. Senza le grandi commesse il calo sarebbe del 5,9%.",
+   "url": "https://scenarieconomici.it/germania-crollano-gli-ordini-industriali-auto-e-meccanica-affondano-sotto-i-colpi-della-cina/",
+   "data": "2026-12-07",
+   "tema": "Macro",
+   "abbonamento": false,
+   "agg": 20,
+   "visto": "2026-12-07"
+  },
+  {
+   "fonte": "scenarieconomici",
+   "titolo": "Scambi 23 ore a Wall Street: spread più larghi di notte",
+   "sintesi": "Con il modello 23/5 la settimana del Nasdaq passa da 80 a 115 ore. Uno studio BlackRock citato indica che di notte lo scarto tra prezzo di acquisto e vendita degli ETF iShares si allarga in media quasi di dieci volte. Il volume notturno è di 7,4 miliardi di dollari al giorno, meno dell'1% del mercato.",
+   "url": "https://scenarieconomici.it/wall-street-non-dorme-piu-borsa-usa-aperta-23-ore-al-giorno-meno-bisogno-di-etf-ma-piu-rischi-e-liquidita-diluita/",
+   "data": "2026-12-07",
+   "tema": "Mercati",
+   "abbonamento": false,
+   "agg": 20,
+   "visto": "2026-12-07"
+  },
+  {
+   "fonte": "zerohedge",
+   "titolo": "Future in calo: crisi Nvidia, stop a Tesla-SpaceX e Taiwan -5%",
+   "sintesi": "L'articolo ricorda che venerdì il Nasdaq 100 ha perso il 2,6% e l'indice dei semiconduttori il 6,4%. Nvidia deve depositare il bilancio trimestrale entro mercoledì e Huang è atteso giovedì in una seduta riservata alla Camera. La Borsa di Taiwan ha chiuso a -5,07% dopo la revisione di alcune spedizioni Nvidia. La Fed è attesa con un rialzo di 25 punti base.",
+   "url": "https://www.zerohedge.com/markets/futures-slide-nvidia-crisis-deepens-tesla-tumbles-after-spacex-merger-collapses",
+   "data": "2026-12-07",
+   "tema": "Mercati",
+   "abbonamento": false,
+   "agg": 20,
+   "visto": "2026-12-07"
   }
  ],
- "aggiornato": "2026-12-05",
- "ultimo_agg": 19
+ "aggiornato": "2026-12-07",
+ "ultimo_agg": 20
 }
