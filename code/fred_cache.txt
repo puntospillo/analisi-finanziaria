@@ -93788,6 +93788,7 @@ observation_date,BAA10Y
 2026-12-09,1.57
 2026-12-10,1.56
 2026-12-11,1.60
+2026-12-14,1.62
 
 #AAA10Y
 observation_date,AAA10Y
