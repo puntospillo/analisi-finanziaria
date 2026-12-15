@@ -530,7 +530,7 @@ details summary{cursor:pointer;font-weight:600;font-size:.85rem}
 .adv-conv label{display:flex;align-items:center;gap:4px;font-weight:700;white-space:nowrap}
 .adv-conv select{font:inherit;font-weight:700;padding:0 2px;border-radius:5px;border:1px solid var(--line,#ccc);background:var(--panel,#fff);color:var(--ink)}
 .adv-conv .hb{margin-left:0}
-.adv-real{white-space:nowrap}.adv-real b{font-size:.82rem}.adv-real span{color:var(--muted)}
+.adv-real{white-space:nowrap}.adv-real b{font-size:.82rem}.qpill{display:inline-block;color:#fff!important;background:var(--qc);border-radius:7px;padding:0 8px;font-weight:800;font-size:1.25em!important;line-height:1.35;white-space:nowrap}.adv-real span{color:var(--muted)}
 .adv-g{width:min(100%,220px);justify-self:center}
 .advg{width:100%;height:auto;display:block}
 .adv-ends{display:flex;justify-content:space-between;font-size:.64rem;color:var(--muted);text-transform:uppercase;letter-spacing:.05em;margin-top:-4px}
@@ -2010,6 +2010,8 @@ function adviceAt(i) {
 }
 const lastChgTxt = a => a.lc == null ? 'nessuna variazione nei dati' : 'ultima variazione ' + fmtDs(T[a.lc]) + ': ' + a.lq0 + '%\u00a0→\u00a0' + a.lq1 + '%';
 let MYEQ = 100; try { const v = +localStorage.getItem('af2-max-eq'); if (localStorage.getItem('af2-max-eq') != null && v >= 0 && v <= 100 && v % 5 === 0) MYEQ = v; } catch (e) {}
+// percentuale del tuo profilo: stessa etichetta colorata in ogni punto; q = quota del Consiglio (colore), testo = valore mostrato
+function qPill(q, testo) { const e = el('b', 'qpill', testo || q + '%'); e.style.setProperty('--qc', `var(${LVCOL[quotaLv(q / 100)]})`); return e; }
 // ------------------------------------------------------------------ v4.0: consiglio 2.0, segnali precoci, profilo, confronto
 const ST2 = {normale: ['Normale', 's-ok', 'green'], allerta: ['Allerta', 's-yel', 'yel'], riduzione: ['Riduzione', 's-risk', 'red'], rientro: ['Rientro graduale', 's-warn', 'amber'], dati: ['Dati insufficienti', 's-warn', 'amber']};
 const cap1 = s => s ? s.charAt(0).toUpperCase() + s.slice(1) : s;
@@ -2061,7 +2063,7 @@ function renderAdvice(i) {
     b.append(f); b.title = fmtDs(T[k]) + ': ' + v + '%' + (AV.frz[k] ? ' · aumenti sospesi' : ''); spb.append(b); }
   box.querySelector('.sp-a').textContent = fmtDs(T[i0]); box.querySelector('.sp-z').textContent = fmtDs(T[i]);
   const r = Math.round(MYEQ * a.q / 100 * 10) / 10, real = box.querySelector('.adv-real');
-  real.append('Azioni ', el('b', null, String(r).replace('.', ',') + '%'), el('span', null, ' (quota massima ' + MYEQ + '% × ' + a.q + '%)')); real.querySelector('b').style.color = qcol;
+  real.append('Azioni ', qPill(a.q, String(r).replace('.', ',') + '%'), ' ', el('span', null, ' (quota massima ' + MYEQ + '% × ' + a.q + '%)'));
   box.querySelector('.adv-brief').textContent = inBreve(i);
   const [sk, sw, sb2] = semaforo(i), sb = box.querySelector('.adv-sema'); sb.style.setProperty('--sc', `var(${SEMA[sk][1]})`); sb.append(el('em', null, 'Indicazione'), el('b', null, SEMA[sk][0]), (() => { const q = QF.q[i], d = el('strong', 'sm-q'); d.style.setProperty('--qc', `var(${LVCOL[quotaLv(q)]})`); d.append(el('big', null, Math.round(q * 100) + '%'), el('small', null, 'in azioni · profilo ' + PROF[PRF.k].lab + (MYEQ < 100 ? ' (' + String(Math.round(q * MYEQ * 10) / 10).replace('.', ',') + '% del portafoglio)' : ''))); return d; })(), el('span', 'sm-t', sb2), el('i', 'sm-i', 'ⓘ')); sb.title = SEMA[sk][0] + ': ' + sw + ' (clicca per la spiegazione)';
   box.style.setProperty('--adv', `var(${col})`);
@@ -2112,7 +2114,7 @@ function openProf(welcome) {
   two.append(l1, l2); f.append(two);
   const tb = document.querySelector('#profTable tbody'); tb.replaceChildren();
   for (const k in PROF) { const P = PROF[k], a = profBt(Q2[k].q, '2000-01-03'), b = profBt(Q2[k].q, '2010-01-04'), tr = el('tr'); tr.dataset.k = k;
-    const tq = el('td', 'r mono'), dq = el('span', 'qdot'), qn = Math.round(Q2[k].q[N - 1] * 100); dq.style.background = css(LVCOL[quotaLv(qn / 100)]); tq.append(dq, qn + '%');
+    const tq = el('td', 'r mono'), dq = el('span', 'qdot'), qn = Math.round(Q2[k].q[N - 1] * 100); dq.style.background = css(LVCOL[quotaLv(qn / 100)]); if (k === PRF.k) tq.append(qPill(qn)); else tq.append(dq, qn + '%');
     tr.append(el('td', null, P.lab), tq, el('td', 'r mono', P.cap * 10 + '%'), el('td', 'r mono', '+10 punti ogni ' + P.slow + ' sedute' + (P.stepC > 1 ? ' (+' + P.stepC * 10 + ' con conferme)' : '')), el('td', null, 'volatilità obiettivo ' + Math.round((P.base.volT || AAV.volT) * 100) + '%; aumenti sospesi al massimo ' + P.base.shCap + ' sedute' + (P.recheck ? ', poi nessun aumento finché l\'indice di rischio resta da 55 in su (fino a ' + E2.rchk + ' sedute)' : '') + (P.base.upDaily ? '; aumenti anche a metà settimana' : '')), el('td', 'r mono', pct(a.cagr) + ' / ' + pct(a.mdd, 0)), el('td', 'r mono', pct(b.cagr) + ' / ' + pct(b.mdd, 0))); tb.append(tr); }
   f.onchange = profSync; profSync();
   if (typeof dlg.showModal === 'function' && !dlg.open) dlg.showModal(); else dlg.setAttribute('open', '');
@@ -2134,7 +2136,7 @@ function renderCmp() {
   const rows = [['Sempre investito', null, null], ['Modello di base (allocazione adattiva)', AV.q, null]]; for (const k in PROF) rows.push(['Modello 2.0 · ' + PROF[k].lab, Q2[k].q, k]);
   const R = {}, qc = (v) => { const td = el('td', 'r mono'), d = el('span', 'qdot'); d.style.background = css(LVCOL[quotaLv(v / 100)]); td.append(d, v + '%'); return td; };
   for (const [name, q, k] of rows) { const a = profBt(q, '2000-01-03'), b = profBt(q, '2010-01-04'), tr = el('tr'); if (k === PRF.k) tr.classList.add('sel'); R[k || name] = {a, b};
-    tr.append(el('td', null, name + (k === PRF.k ? ' (il tuo)' : '')), el('td', 'r mono', pct(a.cagr)), el('td', 'r mono', pct(a.mdd, 0)), el('td', 'r mono', pct(b.cagr)), el('td', 'r mono', pct(b.mdd, 0)), el('td', 'r mono', pct(a.avg, 0)), qc(q ? Math.round(q[N - 1] * 100) : 100)); tb.append(tr); }
+    tr.append(el('td', null, name + (k === PRF.k ? ' (il tuo)' : '')), el('td', 'r mono', pct(a.cagr)), el('td', 'r mono', pct(a.mdd, 0)), el('td', 'r mono', pct(b.cagr)), el('td', 'r mono', pct(b.mdd, 0)), el('td', 'r mono', pct(a.avg, 0)), qc(q ? Math.round(q[N - 1] * 100) : 100)); if (k === PRF.k) tr.lastChild.replaceChildren(qPill(Math.round(q[N - 1] * 100))); tb.append(tr); }
   document.getElementById('cmpBtNote').textContent = 'Fino al ' + fmtDl(T[N - 1]) + '. ' + divLab() + ', liquidità remunerata, senza costi e tasse. Prove fatte sugli stessi dati usati per progettare le regole: non sono una verifica indipendente. Per cambiare profilo e vedere i risultati ricalcolati clicca su "Profilo" nel riquadro Consiglio.';
   const m = R[PRF.k], b0 = R['Modello di base (allocazione adattiva)'], bh = R['Sempre investito'];
   document.getElementById('cmpVerdict').textContent = 'Con il profilo ' + PROF[PRF.k].lab + ', dal 2000 il modello 2.0 ha reso ' + pct(m.a.cagr) + ' l\'anno con una perdita massima di ' + pct(m.a.mdd, 0) + ', contro ' + pct(b0.a.cagr) + ' e ' + pct(b0.a.mdd, 0) + ' del modello di base e ' + pct(bh.a.cagr) + ' e ' + pct(bh.a.mdd, 0) + ' del sempre investito. Dal 2010: ' + pct(m.b.cagr) + ' e ' + pct(m.b.mdd, 0) + ' contro ' + pct(b0.b.cagr) + ' e ' + pct(b0.b.mdd, 0) + '. In sintesi: i segnali precoci hanno ridotto un po\' la perdita massima nei 26 anni, ma dal 2010 non hanno migliorato il risultato del modello di base; le differenze sono piccole e dipendono da pochi episodi. Il modello 2.0 quindi non ha ancora dimostrato di essere migliore: resta in prova, da osservare nei prossimi mesi prima di sostituire quello online.';
@@ -2231,7 +2233,7 @@ function renderMkt() {
   boxUl('Dalla valutazione precedente' + (R.precedente_titolo ? ' · ' + R.precedente_titolo : ''), R.precedente, 'mk_prec'); boxUl('Cosa è cambiato', R.cambiato, 'mk_cambiato'); if (two.children.length) body.append(two);
   const sec = el('div', 'mkt-sec'); sec.append(el('h3', null, 'La situazione')); (R.situazione && R.situazione.length ? R.situazione : (EVAL.in_breve || [])).forEach(t => sec.append(el('p', null, t))); body.append(sec);
   const a = adviceAt(i), ind = el('div', 'mkt-ind'); ind.dataset.help = 'consiglio'; ind.style.borderLeftColor = css(LVCOL[quotaLv(a.q / 100)]);
-  const ib = el('b', null, ADV[a.k][0] + ' · ' + a.q + '% in azioni'); ib.style.color = css(LVCOL[quotaLv(a.q / 100)]);
+  const ib = el('b', null, ADV[a.k][0] + ' · '); ib.style.color = css(LVCOL[quotaLv(a.q / 100)]); ib.append(qPill(a.q), ' in azioni');
   ind.append(el('span', null, 'Indicazione del modello' + (PRF.name ? ' per ' + PRF.name : '') + ':'), ib, el('span', 'muted', 'profilo ' + PROF[PRF.k].lab + ' · per il tuo portafoglio ' + String(Math.round(MYEQ * a.q / 10) / 10).replace('.', ',') + '% · calcolata sui dati del ' + fmtDl(T[i]).trim())); body.append(ind);
   const temi = R.temi && R.temi.length ? R.temi : (EVAL.esterno || []).map(e => ({titolo: e.tema, testo: e.lettura, segno: e.segno, fonte: e.fonte, url: e.url, data: e.data}));
   if (temi.length) { const g = el('div', 'mkt-temi');
@@ -3502,7 +3504,7 @@ function helpContent(k) {
   if (/^seg\d+$/.test(k)) out.push(segBox(k));
   if (/^tit\d+$/.test(k)) out.push(titBox(k));
   if (k === 'pesidist') out.push(pesiTable());
-  if (k === 'semaforo' && QF) { const i = st.sel, [sk, sw] = semaforo(i), b = el('div', 'sema-now'); b.style.setProperty('--sc', `var(${SEMA[sk][1]})`); b.append(el('b', null, SEMA[sk][0] + ' · ' + fmtDl(T[i]).trim()), el('span', null, cap1(sw) + '.')); out.unshift(b); }
+  if (k === 'semaforo' && QF) { const i = st.sel, [sk, sw] = semaforo(i), b = el('div', 'sema-now'); b.style.setProperty('--sc', `var(${SEMA[sk][1]})`); const rq = el('div'); rq.append(qPill(Math.round(QF.q[i] * 100)), ' in azioni · profilo ' + PROF[PRF.k].lab); b.append(el('b', null, SEMA[sk][0] + ' · ' + fmtDl(T[i]).trim()), rq, el('span', null, cap1(sw) + '.')); out.unshift(b); }
   if (EX[k]) out.push(exBox(typeof EX[k] === 'function' ? EX[k]() : EX[k]));
   return out;
 }
@@ -3517,7 +3519,7 @@ function openPortf() {
   const ad = adviceAt(i), q0 = pc(a), lo = Math.min(...Array.from({length: i - a + 1}, (_, k) => pc(a + k))), hi = Math.max(...Array.from({length: i - a + 1}, (_, k) => pc(a + k)));
   const sec = (title) => { const d = el('div', 'rsec'); d.append(el('h4', null, title)); body.append(d); return d; };
   const s1 = sec('In breve');
-  s1.append(el('p', null, 'Al ' + fmtDl(T[i]).trim() + ' la quota consigliata è ' + ad.q + '% di un portafoglio tutto azionario. Con la tua quota massima in azioni del ' + MYEQ + '% vuol dire tenere in azioni il ' + fx(mine(i)) + '% del portafoglio.'));
+  const p1 = el('p', null, 'Al ' + fmtDl(T[i]).trim() + ' la quota consigliata per il tuo profilo è '); p1.append(qPill(ad.q), ' di un portafoglio tutto azionario. Con la tua quota massima in azioni del ' + MYEQ + '% vuol dire tenere in azioni il ', qPill(ad.q, fx(mine(i)) + '%'), ' del portafoglio.'); s1.append(p1);
   s1.append(el('p', null, (ext ? 'Ultime ' + (i - a + 1) + ' sedute (il mese è appena iniziato, quindi si vede anche la fine del mese scorso): ' : 'Dal ' + fmtDl(T[a]).trim() + ': ') + 'la quota è partita dal ' + q0 + '% ' + (q0 === ad.q ? 'ed è ancora lì' : 'ed è arrivata al ' + ad.q + '%') + (lo !== hi ? ', tra un minimo del ' + lo + '% e un massimo del ' + hi + '%' : '') + '. ' + cap1(lastChgTxt(ad).replace(/\u00a0/g, ' ')) + '.'));
   const [sk, sw] = semaforo(i); s1.append(el('p', null, 'Indicazione di oggi: ' + SEMA[sk][0] + ' — ' + sw + '.'));
   // grafico

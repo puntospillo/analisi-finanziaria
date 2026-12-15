@@ -44,11 +44,11 @@
   },
   {
    "tema": "Credito",
-   "lettura": "Spread high yield USA al 3,80% l’11/12, dal 3,60% dell’8/12. La BRI segnala crepe nel credito, soprattutto tra debitori deboli e società legate all’IA.",
+   "lettura": "Spread high yield USA al 3,85% il 14/12, dal 3,60% dell’8/12. La BRI segnala crepe nel credito, soprattutto tra debitori deboli e società legate all’IA.",
    "segno": "più rischio",
    "fonte": "FRED; BIS Quarterly Review",
    "url": "https://fred.stlouisfed.org/series/BAMLH0A0HYM2",
-   "data": "2026-12-11"
+   "data": "2026-12-14"
   },
   {
    "tema": "Debito dell’IA",
@@ -82,10 +82,10 @@
      "data": "2026-12-15"
     },
     {
-     "testo": "Spread high yield USA al 3,80% l’11/12.",
+     "testo": "Spread high yield USA al 3,85% il 14/12.",
      "fonte": "FRED",
      "url": "https://fred.stlouisfed.org/series/BAMLH0A0HYM2",
-     "data": "2026-12-11"
+     "data": "2026-12-14"
     }
    ]
   },
@@ -572,7 +572,7 @@
   {
    "nome": "FRED; BIS Quarterly Review",
    "url": "https://fred.stlouisfed.org/series/BAMLH0A0HYM2",
-   "data": "2026-12-11"
+   "data": "2026-12-14"
   },
   {
    "nome": "ZeroHedge",
@@ -785,12 +785,12 @@
    },
    {
     "titolo": "Credito",
-    "testo": "Spread high yield 3,80% l’11/12, in allargamento. La BRI vede le prime crepe tra i debitori più deboli.",
+    "testo": "Spread high yield 3,85% il 14/12, in allargamento. La BRI vede le prime crepe tra i debitori più deboli.",
     "segno": "più rischio",
     "grafico": "credito",
     "fonte": "FRED",
     "url": "https://fred.stlouisfed.org/series/BAMLH0A0HYM2",
-    "data": "2026-12-11"
+    "data": "2026-12-14"
    },
    {
     "titolo": "Settori",
