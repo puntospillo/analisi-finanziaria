@@ -529,7 +529,8 @@ details summary{cursor:pointer;font-weight:600;font-size:.85rem}
 .adv-conv label{display:flex;align-items:center;gap:4px;font-weight:700;white-space:nowrap}
 .adv-conv select{font:inherit;font-weight:700;padding:0 2px;border-radius:5px;border:1px solid var(--line,#ccc);background:var(--panel,#fff);color:var(--ink)}
 .adv-conv .hb{margin-left:0}
-.adv-real{white-space:nowrap}.adv-real b{font-size:.82rem}.qpill{display:inline-block;color:#fff!important;background:var(--qc);border-radius:7px;padding:0 8px;font-weight:800;font-size:1.25em!important;line-height:1.35;white-space:nowrap}.adv-real span{color:var(--muted)}
+.adv-real{white-space:nowrap}.adv-real b{font-size:.82rem}.qnota{display:block;margin-top:6px;font-size:.8rem}
+.qpill{display:inline-block;color:#fff!important;background:var(--qc);border-radius:7px;padding:0 8px;font-weight:800;font-size:1.25em!important;line-height:1.35;white-space:nowrap}.adv-real span{color:var(--muted)}
 .adv-g{width:min(100%,220px);justify-self:center}
 .advg{width:100%;height:auto;display:block}
 .adv-ends{display:flex;justify-content:space-between;font-size:.64rem;color:var(--muted);text-transform:uppercase;letter-spacing:.05em;margin-top:-4px}
@@ -565,7 +566,7 @@ details summary{cursor:pointer;font-weight:600;font-size:.85rem}
 .adv-conv[data-help]{cursor:pointer}.adv-conv[data-help]:hover{border-color:var(--navy-2)}
 @container (max-width:300px){.adv-head{grid-template-columns:1fr}}
 @container (max-width:380px){.adv-card .adv-sema .sm-t{flex-basis:100%;order:3}
-.adv-sema .sm-q{order:2;flex-basis:100%;display:flex;flex-wrap:wrap;align-items:center;gap:2px 8px;margin:2px 0}.adv-sema .sm-q big{font-size:1.9rem;font-weight:800;line-height:1.1;color:#fff;background:var(--qc);border-radius:8px;padding:1px 10px}.adv-sema .sm-q small{font-size:.8rem;font-weight:600}}
+}
 .rule-head{align-items:center}
 .qp{grid-template-columns:10px 1fr}
 .qp em{grid-column:2}
@@ -715,7 +716,7 @@ button.qp:hover{border-color:var(--navy-2)}
 .secnav .tl{display:none}
 body.tech-on .secnav .tl{display:inline-block}
 .secnav .tech-btn{border-style:solid;border-color:var(--navy-2);color:var(--navy);font-weight:600;background:color-mix(in srgb,var(--sky) 14%,var(--panel))}
-.adv-brief{font-size:.92rem;line-height:1.45;font-weight:500;margin:2px 0 0}
+
 .adv-how{justify-self:start;font-size:.8rem}
 .mkt-upd{display:flex;align-items:center;gap:8px 12px;flex-wrap:wrap;border-radius:12px;padding:10px 14px;border:1px solid var(--line);border-left-width:6px;font-size:.95rem}
 .mkt-upd b{font-size:1.05rem}
@@ -846,7 +847,7 @@ body.tech-on .secnav .tl{display:inline-block}
 .hero #ruleCard{border-top:1px solid var(--line)!important;grid-column:1/-1;grid-row:2;padding:10px 16px 12px!important}
 .hero #advCard .adv-g{max-height:112px}
 .hero #advCard .adv-g svg{height:112px;width:auto;max-width:100%;margin:0 auto;display:block}
-.hero #advCard .adv-brief{font-size:.9rem;margin:6px 0}
+
 .hero #advCard .adv-pf{margin:4px 0}
 .hero .gauge-card .shockbar{margin-top:8px}
 .hero .gauge-card .shockbar .tile{padding:8px 12px}
@@ -870,7 +871,7 @@ body.tech-on .secnav .tl{display:inline-block}
 .hero #advCard .adv-g svg{height:76px}
 .hero #advCard .adv-g{margin-bottom:6px}
 .hero #advCard .adv-row{margin-bottom:0}
-.hero #advCard .adv-brief{font-size:.84rem;line-height:1.4;margin:4px 0}
+
 .hero #advCard .adv-conv{font-size:.8rem}
 .hero #advCard .adv-pf{font-size:.78rem;padding:4px 8px}
 .hero #advCard .adv-how{padding:4px 10px;font-size:.78rem}
@@ -1276,9 +1277,10 @@ const EVAL_TRIGGER_ID = "trig_01JUVzUSZf92iP2qE7fLPynn"; // compito "valutazione
   sm.call(this);
   if (this.classList.contains('help')) { const top = () => { this.scrollTop = 0; const h = this.querySelector('.help-in'); if (h) h.scrollTop = 0; }; top(); requestAnimationFrame(top); setTimeout(top, 400); }
 }; })();
-const APP_VERSION = '2.7.6';
+const APP_VERSION = '2.7.7';
 const DEF_GI = 0.5; // peso predefinito del gruppo «Grandi investitori istituzionali»
 const CHANGELOG = [
+  ['2.7.7', '15/12/2026', ['Una sola quota in azioni ovunque: quella del Consiglio. La scheda «Asset allocation mensile» diventa «Tendenza mensile» e non indica più una quota diversa.', 'Le schede su rischio e tendenza mostrano la quota del tuo profilo.', 'Consiglio semplificato: una sola quota, un solo riquadro «Fase» con la spiegazione, senza ripetizioni.', 'Aggiornate le spiegazioni con regole superate e il testo su Adyen.']],
   ['2.7.6', '15/12/2026', ['Indicazione più chiara quando i segnali precoci sono confermati: si legge la quota di oggi e il motivo; il limite del profilo è citato a parte.', 'La percentuale del tuo profilo è in evidenza in tutti i punti dello schermo.', 'La scheda «Modello di rischio della dashboard» mostra lo stesso indice che si vede in alto e non cita più la vecchia regola di esposizione.']],
   ['2.7.5', '25/11/2026', ['Notizie: tolta la scritta «Nessuna novità in questo aggiornamento · ultima voce del …» dalle colonne delle fonti.']],
   ['2.7.4', '25/11/2026', ['Telefono: i sei pulsanti in alto (Notizie, Indici, Idee, Peso S&P 500, Report, Aggiorna ora) mostrano di nuovo il nome sotto l\'icona, su due righe da tre, tutti della stessa dimensione. Prima restavano solo le icone, tranne Indici. L\'icona di Notizie (un cerchietto quasi invisibile) diventa un giornale.']],
@@ -1522,13 +1524,10 @@ const shLeft = i => AV.shr[i] > 0 ? 'ancora per al massimo ' + AV.shr[i] + (AV.s
 function semaforo(i) {   // [stato, motivo completo, motivo breve per il riquadro]
   const q = QF.q[i], q5 = QF.q[back(i, 5)], q10 = QF.q[back(i, 10)], pt = x => Math.round(x * 100);
   if (AV.cap[i] <= AAV.emCap + 1e-9) return ['proteggi', 'emergenza: rischio interno o credito molto deboli, quota al massimo 20%', 'Emergenza: rischio interno o credito molto deboli'];
-  if (QF.st[i] === 'riduzione') {   // messaggio chiaro: prima la quota del giorno, poi il perché (il tetto si cita come motivo solo se è lui a decidere)
-    const tetto = QF.cap[i] * 10, now = pt(q), mine = MYEQ < 100 ? ' della tua quota massima (' + String(Math.round(q * MYEQ * 10) / 10).replace('.', ',') + '% del portafoglio)' : '';
-    if (now < tetto) {
-      const perche = AV.reg[i] === 'BEAR_STRESS' ? 'il mercato è in fase negativa' : 'il modello di base è prudente';
-      return ['proteggi', 'quota in azioni ' + now + '%' + mine + ' perché ' + perche + '. I segnali di peggioramento sono confermati e fissano anche un limite del ' + tetto + '% per il tuo profilo, che oggi non conta perché la quota è già più bassa', cap1(perche) + '. Limite del tuo profilo: ' + tetto + '%'];
-    }
-    return ['proteggi', 'quota in azioni ' + now + '%' + mine + ': i segnali di peggioramento sono confermati e il tuo profilo non va oltre il ' + tetto + '%', 'Il mercato sta peggiorando: sei al limite del tuo profilo'];
+  if (QF.st[i] === 'riduzione') {   // le percentuali stanno nel Consiglio: qui solo il motivo
+    const tetto = QF.cap[i] * 10;
+    if (pt(q) < tetto) return ['proteggi', (AV.reg[i] === 'BEAR_STRESS' ? 'il mercato è in fase negativa' : 'il modello di base è prudente') + ' e i segnali di peggioramento sono confermati', 'Segnali di peggioramento confermati'];
+    return ['proteggi', 'i segnali di peggioramento sono confermati: la quota è al limite del tuo profilo (' + tetto + '%)', 'Segnali confermati: quota al limite del profilo'];
   }
   if (AV.frz[i]) return ['proteggi', 'shock di mercato forte del ' + fmtDs(T[AV.shs[i]]) + ': aumenti sospesi ' + shLeft(i) + (shockAt(i).n ? '' : '; oggi nessuna nuova condizione di shock'), 'Shock di mercato forte del ' + fmtDs(T[AV.shs[i]]) + ': aumenti ancora sospesi'];
   if (q <= q5 - 0.1 + 1e-9) return ['proteggi', 'la quota è scesa di ' + (pt(q5) - pt(q)) + ' punti nelle ultime 5 sedute', 'Quota scesa di ' + (pt(q5) - pt(q)) + ' punti in 5 sedute'];
@@ -2047,7 +2046,7 @@ function renderAdvice(i) {
     + '<button class="adv-sema" type="button" data-help="semaforo" title="Clicca per la spiegazione"></button>'
     + '<div class="adv-conv" data-help="portafoglio" title="Clicca per il dettaglio da inizio mese"><span class="adv-me">Per il tuo portafoglio<button class="hb" type="button" data-help="myeq" aria-label="Come si calcola la tua quota">?</button></span><div class="adv-real"></div>'
     + '<div class="adv-spark"><div class="sp-bars"></div><div class="sp-axis"><span class="sp-a"></span><span>quota consigliata · ultime 15 sedute</span><span class="sp-z"></span></div></div></div>'
-    + '<p class="adv-brief"></p><button class="btn adv-how" type="button" data-tech="1">Come ci siamo arrivati</button>';
+    + '<button class="btn adv-how" type="button" data-tech="1">Come ci siamo arrivati</button>';
   const pb = box.querySelector('#btnProf');
   box.querySelector('.adv-who').textContent = 'Consiglio' + (PRF.name ? ' per ' + PRF.name : '');
   if (PRF.set) { pb.append('Profilo: ', el('b', null, P.lab), ' · modifica'); } else pb.textContent = 'Compila il tuo profilo di rischio';
@@ -2063,9 +2062,8 @@ function renderAdvice(i) {
     b.append(f); b.title = fmtDs(T[k]) + ': ' + v + '%' + (AV.frz[k] ? ' · aumenti sospesi' : ''); spb.append(b); }
   box.querySelector('.sp-a').textContent = fmtDs(T[i0]); box.querySelector('.sp-z').textContent = fmtDs(T[i]);
   const r = Math.round(MYEQ * a.q / 100 * 10) / 10, real = box.querySelector('.adv-real');
-  real.append('Azioni ', qPill(a.q, String(r).replace('.', ',') + '%'), ' ', el('span', null, ' (quota massima ' + MYEQ + '% × ' + a.q + '%)'));
-  box.querySelector('.adv-brief').textContent = inBreve(i);
-  const [sk, sw, sb2] = semaforo(i), sb = box.querySelector('.adv-sema'); sb.style.setProperty('--sc', `var(${SEMA[sk][1]})`); sb.append(el('em', null, 'Indicazione'), el('b', null, SEMA[sk][0]), (() => { const q = QF.q[i], d = el('strong', 'sm-q'); d.style.setProperty('--qc', `var(${LVCOL[quotaLv(q)]})`); d.append(el('big', null, Math.round(q * 100) + '%'), el('small', null, 'in azioni · profilo ' + PROF[PRF.k].lab + (MYEQ < 100 ? ' (' + String(Math.round(q * MYEQ * 10) / 10).replace('.', ',') + '% del portafoglio)' : ''))); return d; })(), el('span', 'sm-t', sb2), el('i', 'sm-i', 'ⓘ')); sb.title = SEMA[sk][0] + ': ' + sw + ' (clicca per la spiegazione)';
+  if (MYEQ < 100) real.append('Azioni ', qPill(a.q, String(r).replace('.', ',') + '%'), ' ', el('span', null, ' (quota massima ' + MYEQ + '% × ' + a.q + '%)'));
+  const [sk] = semaforo(i), sb = box.querySelector('.adv-sema'); sb.style.setProperty('--sc', `var(${SEMA[sk][1]})`); sb.append(el('em', null, 'Fase'), el('b', null, SEMA[sk][0]), el('span', 'sm-t', inBreve(i)), el('i', 'sm-i', 'ⓘ')); sb.title = 'Clicca per la spiegazione';
   box.style.setProperty('--adv', `var(${col})`);
 }
 function renderSig(i) {
@@ -2149,13 +2147,13 @@ function inBreve(i) {
   let base = {BULL_CONFIRMED: 'La tendenza del mercato è positiva', FRAGILE: 'La tendenza è positiva ma poggia su pochi titoli', BEAR_STRESS: 'Il mercato è in una fase negativa', EARLY_RECOVERY: 'Il mercato prova a ripartire dopo un ribasso'}[R];
   const trw = AV.P.tr[i]; // tendenza del giorno (0–100, 50 = sull'S&P esattamente sulla media a 200 giorni): la tendenza smussata dei regimi reagisce con ritardo
   if ((R === 'FRAGILE' || R === 'BULL_CONFIRMED') && trw < 50) base = trw > 0 ? 'Il mercato è appena sotto la sua media a 200 giorni: la tendenza di fondo si sta indebolendo' : 'Il mercato è sceso di oltre il 2% sotto la sua media a 200 giorni: la tendenza di fondo si è indebolita';
-  let sig = {normale: 'e non ci sono segnali di allarme', allerta: 'ma compaiono i primi segnali di debolezza, non ancora confermati', riduzione: 'ma i segnali di debolezza sono confermati: meglio tenere meno azioni', rientro: 'e l\'allerta dei giorni scorsi è rientrata: si risale per gradi', dati: 'ma mancano alcuni dati: per prudenza la quota non aumenta'}[s];
+  let sig = {normale: 'e non ci sono segnali di allarme', allerta: 'ma compaiono i primi segnali di debolezza, non ancora confermati', riduzione: (R === 'BEAR_STRESS' ? 'e' : 'ma') + ' i segnali di debolezza sono confermati: meglio tenere meno azioni', rientro: 'e l\'allerta dei giorni scorsi è rientrata: si risale per gradi', dati: 'ma mancano alcuni dati: per prudenza la quota non aumenta'}[s];
   let lim = '';
   if (AV.cap[i] <= AAV.emCap + 1e-9) lim = ' È attiva l\'emergenza: quota al minimo.';
   else if (AV.frz[i]) { lim = ' Dopo lo scossone recente la quota non aumenta finché non torna la calma.'; sig = sig.replace(': si risale per gradi', ''); }
   else if (AV.vm[i] < 0.9) lim = ' Le oscillazioni sono forti, quindi la quota è più bassa del normale.';
   else if (AV.cap[i] < 1) lim = ' Il mercato è fragile da due settimane: quota limitata.';
-  return base + ', ' + sig + '.' + lim;
+  return base + (sig.startsWith('e ') ? ' ' : ', ') + sig + '.' + lim;
 }
 function renderMot(i) {
   const box = document.getElementById('motCard'); if (!box) return; const s = QF.st[i]; box.replaceChildren();
@@ -2639,6 +2637,9 @@ async function setupArchive() {
     sel.disabled = false;
   });
 }
+// v2.7.7: una sola quota ovunque. Le schede che parlano di rischio e allocazione riportano la quota del Consiglio (non nei report di archivio).
+function quotaTxt(c) { return REP || !QF || !['rischio', 'allocazione'].includes(c.id) ? '' : 'Quota in azioni da tenere oggi: ' + Math.round(QF.q[N - 1] * 100) + '% (quella del Consiglio, profilo ' + PROF[PRF.k].lab + ').'; }
+function quotaNota(c) { if (!quotaTxt(c)) return null; const q = Math.round(QF.q[N - 1] * 100), d = el('span', 'qnota'); d.append('Quota in azioni da tenere: ', qPill(q), ' · Consiglio, profilo ' + PROF[PRF.k].lab); return d; }
 function renderReport() {
   const R = REP || DATA.monthly, box = document.getElementById('repBody'); if (!R || !box) return;
   document.getElementById('repTitle').firstChild.textContent = 'Report di ' + R.month + ' ';
@@ -2669,6 +2670,7 @@ function renderReport() {
     b.innerHTML = '<span class="sec"></span><span class="t"></span><span class="v"></span><span class="chg"></span>';
     b.children[0].textContent = c.sec + ' · ' + QN[c.status]; b.children[1].textContent = c.title; b.children[2].textContent = c.value;
     b.children[3].textContent = c.prev_status == null ? '' : c.prev_status === c.status ? '= nessuna variazione rispetto a ' + prevM : (c.status > c.prev_status ? '▲ peggiorato' : '▼ migliorato') + ' da ' + QN[c.prev_status];
+    { const n = quotaNota(c); if (n) b.append(n); }
     b.addEventListener('click', () => openRepCard(k)); (c.area === 'estero' ? gridX : grid).append(b);
   });
   const sub = (t, n) => { const d = document.createElement('div'); d.className = 'rep-sub'; const h3 = document.createElement('h3'); h3.textContent = t; const m2 = document.createElement('span'); m2.className = 'muted'; m2.style.fontSize = '.8rem'; m2.textContent = n; d.append(h3, m2); return d; };
@@ -2774,6 +2776,7 @@ function fillRepCard(k, body, labEl, titleEl) {
   sb.innerHTML = '<div class="t"></div><div></div>';
   sb.children[0].textContent = c.value; sb.children[1].textContent = c.text + (c.prev_status == null ? '' : c.prev_status === c.status ? ' Colore invariato rispetto al mese prima.' : ' Il mese prima il colore era ' + QN[c.prev_status] + '.'); body.append(sb);
   if (c.parere) { const pv = sec('Cosa conviene fare', 'rparere ' + cl); para(pv, c.parere); const n = para(pv, 'Indicazione generale basata sui dati di questo indicatore: va letta insieme agli altri riquadri e al proprio profilo di rischio. Non è una consulenza personalizzata.'); n.className = 'rnote'; }
+  { const n = quotaNota(c); if (n) sb.append(n); }
   // 2. grafico
   const ch = document.createElement('div'); ch.className = 'chart-box'; body.append(ch);
   const chn = document.createElement('div'); chn.className = 'legend4'; chn.textContent = (c.chart.type === 'bar' ? 'Media storica per mese; evidenziato il mese che inizia.' : 'Ultimi 5 anni. La fascia colorata è il mese del report.' + (c.chart.marks && c.chart.marks.length ? ' Triangoli verdi = segnale automatico Buy, rossi = Sell (incrocio del prezzo di fine mese con la media di 10 mesi).' : '') + ' Passa sopra il grafico per leggere i valori.'); body.append(chn);
@@ -3210,7 +3213,7 @@ const HELP = {
   spx: ['S&P 500', 'L\'indice delle 500 maggiori società americane, il riferimento del mercato azionario mondiale. "Dal massimo" indica quanto è sceso dal suo record. La media a 200 giorni è il prezzo medio dell\'ultimo anno lavorativo: stare sopra è considerato tendenza positiva.'],
   split: ['Segnale di spaccatura', 'Si accende quando l\'S&P 500 è vicino al suo massimo ma molte società toccano il loro minimo dell\'ultimo anno: almeno il 4% dei titoli e più del doppio di quelli che toccano un nuovo massimo, per almeno 2 giorni in un mese.', 'Viene calcolato ogni giorno dai prezzi delle singole società, non copiato. Dal 1998 si è acceso 12 volte; in 8 casi è seguito un calo di almeno il 10% entro 6 mesi.'],
   coverage: ['Copertura dati', 'Percentuale delle società dell\'S&P 500 di quel giorno per cui ho i prezzi. Oggi è vicina al 100%. Negli anni 2000 è più bassa perché le società fallite o comprate non sono più su Yahoo: per quegli anni i numeri interni sono meno precisi.'],
-  semaforo: ['Indicazione: Proteggi, Neutro, Rientro', 'Riassume in una parola cosa sta facendo il modello, perché tu possa decidere caso per caso. Il motivo di oggi è nel riquadro colorato qui sopra; il dettaglio seduta per seduta si apre cliccando «Per il tuo portafoglio». Non è un ordine e non aggiunge calcoli: legge le stesse regole che decidono la quota.', 'Proteggi (rosso): emergenza attiva, segnali precoci confermati, shock forte con aumenti sospesi, quota scesa di almeno 10 punti in 5 sedute, oppure mercato in fase negativa. Rientro (verde): ripresa iniziale confermata, allerta rientrata con il tetto che risale, oppure quota salita di almeno 10 punti in 10 sedute. Neutro (azzurro): nessuna delle due.', 'Si controllano nell\'ordine: prima i motivi per proteggere, poi quelli per rientrare. Il motivo scritto sotto è la prima regola che è scattata.'],
+  semaforo: ['Fase: Proteggi, Neutro, Rientro', 'Riassume in una parola cosa sta facendo il modello, perché tu possa decidere caso per caso. Il motivo di oggi è nel riquadro colorato qui sopra; il dettaglio seduta per seduta si apre cliccando «Per il tuo portafoglio». Non è un ordine e non aggiunge calcoli: legge le stesse regole che decidono la quota.', 'Proteggi (rosso): emergenza attiva, segnali precoci confermati, shock forte con aumenti sospesi, quota scesa di almeno 10 punti in 5 sedute, oppure mercato in fase negativa. Rientro (verde): ripresa iniziale confermata, allerta rientrata con il tetto che risale, oppure quota salita di almeno 10 punti in 10 sedute. Neutro (azzurro): nessuna delle due.', 'Si controllano nell\'ordine: prima i motivi per proteggere, poi quelli per rientrare. Il motivo scritto sotto è la prima regola che è scattata.'],
   shock: ['Segnale di shock', 'Si accende quando il mercato cambia in fretta. Tre condizioni: l\'indice di rischio sale di almeno 8 punti in un giorno; l\'S&P 500 perde almeno l\'1,5% in un giorno; l\'S&P è almeno il 3% sotto il massimo delle ultime 20 sedute e l\'indice è salito di almeno 5 punti in due giorni. Verde nessuna condizione, giallo una, arancione due, rosso tre. Se scattano almeno 2 condizioni (shock forte), la quota in azioni può scendere ma non salire finché lo stress non rientra: il blocco dura al massimo 15 sedute dal primo shock per Prudente e Bilanciato, 10 per il Dinamico e 5 per il Reattivo, e si sblocca prima se l\'indice di rischio scende (sotto 58, 60 o 62) con l\'S&P sopra la media a 20 giorni; anche se nel frattempo arrivano altri scossoni, e dopo lo sblocco non riparte per 5 sedute. Una sola condizione è solo un avviso. Nei test 1999–2026 dopo queste condizioni il mercato ha perso almeno un altro 3% nelle due settimane successive in circa un caso su quattro; ridurre subito le azioni non ha migliorato i risultati. Fino alla versione 2.2 il blocco ricominciava a ogni nuovo shock e poteva durare più di un anno (2007–2009): ora ha un tetto vero di 10 sedute. Sono prove sul passato, non garanzie.'],
   regola: ['Freno d\'emergenza', 'Controllo semplice di sicurezza: scatta se l\'indice di rischio supera la soglia (di base 70) o se l\'S&P 500 scende sotto la media a 200 giorni. "Non attivo" = nessuna emergenza; "Attivo" = situazione di forte prudenza. Non indica quanta quota tenere in azioni: quella è nel riquadro Consiglio. Lo stesso controllo serve alla Prova sul passato.'],
   quota: ['Quota in azioni · allocazione adattiva', 'Quanta parte di un portafoglio interamente azionario tenere in azioni secondo l\'allocazione adattiva (calcolata sui dati reali della dashboard); il resto in liquidità. Una barra per ogni fine mese degli ultimi 3 anni; l\'ultima è la situazione attuale.', 'È la stessa quota del riquadro Consiglio. Sotto il grafico: regime di mercato, punteggio composito, tendenza strutturale, momento, i pilastri ampiezza, rischio interno e credito, la volatilità; poi il motivo della quota di oggi. Passando sopra una barra vedi il motivo di quel mese.', 'Come funziona e risultati sul passato: vedi il ? accanto ad "allocazione adattiva".'],
@@ -3224,7 +3227,7 @@ const HELP = {
   aav_mom: ['Momento', 'Misura la spinta di breve: media del rendimento dell\'S&P a 5 sedute e a 20 sedute. 50 = mercato fermo; 100 = rialzo medio del 5% o più; 0 = calo medio del 5% o più. Sopra 60 conta come segnale positivo per la ripresa; a 45 o meno per 2 sedute fa fallire una ripresa in corso.'],
   aav_fav: ['Favore: ampiezza, rischio interno, credito', 'Tre pilastri della dashboard trasformati in punteggi di favore da 0 a 100 (100 = favorevole alle azioni, cioè il contrario di un indice di rischio). Ampiezza: 100 senza spaccatura, 50 se la spaccatura è vicina, 0 se è accesa. Rischio interno: dall\'indice di rischio, 100 con indice 40 o meno, 0 con indice 85 o più (indice 59 → favore 57). Credito: dai percentili di spread high yield, costo del debito aziendale e condizioni finanziarie (100 se tranquilli, 0 se tesi).', 'Se ampiezza resta sotto 25 e rischio interno sotto 60 per 2 settimane, scatta il tetto di fragilità al 60%; se rischio interno o credito scendono a 20 o meno, tetto di emergenza al 20%.'],
   aav_vol: ['Volatilità a 20 sedute', 'Quanto oscilla l\'S&P: deviazione dei rendimenti giornalieri delle ultime 20 sedute, in percentuale annua. L\'allocazione adattiva punta a una volatilità obiettivo che dipende dal profilo (Prudente 8%, Bilanciato 10%, Dinamico e Reattivo 12%): se il mercato oscilla di più, la quota si moltiplica per obiettivo / volatilità (al massimo 1, almeno 0,35).'],
-  aav: ['Come funziona l\'allocazione adattiva (grafico Quota in azioni)', 'È il modello che calcola la quota in azioni consigliata (riquadro Consiglio e grafico Quota in azioni), applicato ai dati della dashboard. Usa i 6 pilastri della dashboard, ognuno da 0 (sfavorevole) a 100 (favorevole): tendenza (S&P rispetto alla media a 200 giorni), rischio interno (indice di rischio con i pesi che hai scelto), ampiezza (segnale di spaccatura), credito, valutazione e sentiment, tassi.', '1) Composito: tendenza strutturale (media esponenziale a 20 sedute della tendenza) 20%, momento (rendimenti a 5 e 20 sedute: 50 = fermo, 100 = +5% o più) 20%, ampiezza 20%, rischio interno 20%, credito 15%, macro (valutazione e tassi) 5%.', '2) Regime: rialzo confermato se la tendenza strutturale è attiva (entra sopra 60, esce sotto 40) e ampiezza ≥ 50, rischio interno ≥ 60, credito ≥ 50 → quota fra 80 e 100%; rialzo fragile se la tendenza è attiva ma il resto è debole → 50–70%; stress ribassista se la tendenza è spenta o credito o rischio interno sono sotto 35 → 20–40%; ripresa iniziale se in stress almeno 2 segnali su 4 sono favorevoli (ampiezza +5, momento ≥ 60, credito stabile e ≥ 40, tendenza strutturale da 60 in su): dopo 2 sedute 40%, dopo 5 sedute 65%; se il momento scende a 45 o meno per 2 sedute la ripresa è fallita. Dentro la banda la quota sale con il composito. Esempio: rialzo fragile con composito 59 → 50% + 20% × 0,59 = 62%.', '3) Rischio: la quota si moltiplica per 12% / volatilità a 20 sedute (al massimo 1, almeno 0,35: la sola volatilità non taglia più di due terzi). Tetti, applicati subito: 20% in emergenza (rischio interno o credito a 20 o meno); 60% se per 2 settimane di fila ampiezza sotto 25 e rischio interno sotto 60, salvo conferma di prezzo e credito per 5 sedute.', '4) Esecuzione graduale: si parte dal 20%; le riduzioni sono al massimo di 20 punti al giorno, gli aumenti di 20 punti a fine settimana (25 punti al giorno in ripresa iniziale); variazioni sotto 2 punti si ignorano. La quota mostrata e usata è arrotondata al 10%.', 'Sul passato (S&P 500 con i dividendi reinvestiti, liquidità remunerata, senza costi, dati al 12/11/2026, pesi consigliati, regole della versione 2.3): 2000–2026 +6,7% l\'anno, perdita massima −15%, in media 63% in azioni, circa 27 cambi di quota l\'anno (a passi del 10%); sempre investito +8,3% con perdita massima −55%. 2010–2026 +8,4% contro +14,0% sempre investito. Protegge molto ma nei rialzi lunghi rende meno di chi resta sempre investito. Le regole sono state scelte guardando questi stessi dati: i numeri non sono una prova indipendente.', 'Limiti: è un modello di ricerca non validato da terzi; alcuni dettagli di calcolo (durata della settimana, trattamento dei dati mancanti, ordine dei controlli) sono una mia interpretazione. Molti piccoli ribilanciamenti: costi e tasse reali li ridurrebbero. Non è un consiglio personalizzato.'],
+  aav: ['Come funziona l\'allocazione adattiva (grafico Quota in azioni)', 'È il modello che calcola la quota in azioni consigliata (riquadro Consiglio e grafico Quota in azioni), applicato ai dati della dashboard. Usa i 6 pilastri della dashboard, ognuno da 0 (sfavorevole) a 100 (favorevole): tendenza (S&P rispetto alla media a 200 giorni), rischio interno (indice di rischio con i pesi che hai scelto), ampiezza (segnale di spaccatura), credito, valutazione e sentiment, tassi.', '1) Composito: tendenza strutturale (media esponenziale a 20 sedute della tendenza) 20%, momento (rendimenti a 5 e 20 sedute: 50 = fermo, 100 = +5% o più) 20%, ampiezza 20%, rischio interno 20%, credito 15%, macro (valutazione e tassi) 5%.', '2) Regime: rialzo confermato se la tendenza strutturale è attiva (entra sopra 60, esce sotto 40) e ampiezza ≥ 50, rischio interno ≥ 60, credito ≥ 50 → quota fra 80 e 100%; rialzo fragile se la tendenza è attiva ma il resto è debole → 50–70%; stress ribassista se la tendenza è spenta o credito o rischio interno sono sotto 35 → 20–40%; ripresa iniziale se in stress almeno 2 segnali su 4 sono favorevoli (ampiezza +5, momento ≥ 60, credito stabile e ≥ 40, tendenza strutturale da 60 in su): dopo 2 sedute 40%, dopo 5 sedute 65%; se il momento scende a 45 o meno per 2 sedute la ripresa è fallita. Dentro la banda la quota sale con il composito. Esempio: rialzo fragile con composito 59 → 50% + 20% × 0,59 = 62%.', '3) Rischio: la quota si moltiplica per volatilità obiettivo del profilo (Prudente 8%, Bilanciato 10%, Dinamico e Reattivo 12%) / volatilità a 20 sedute (al massimo 1, almeno 0,35: la sola volatilità non taglia più di due terzi). Tetti, applicati subito: 20% in emergenza (rischio interno o credito a 20 o meno); 60% se per 2 settimane di fila ampiezza sotto 25 e rischio interno sotto 60, salvo conferma di prezzo e credito per 5 sedute.', '4) Esecuzione graduale: si parte dal 20%; le riduzioni sono al massimo di 20 punti al giorno, gli aumenti di 20 punti a fine settimana (25 punti al giorno in ripresa iniziale); variazioni sotto 2 punti si ignorano. La quota mostrata e usata è arrotondata al 10%.', 'I risultati sul passato, ricalcolati per ogni profilo sui dati della pagina, sono nella sezione «Prove del modello». Protegge nei grandi ribassi ma nei rialzi lunghi rende meno di chi resta sempre investito. Le regole sono state scelte guardando gli stessi dati: i numeri non sono una prova indipendente.', 'Limiti: è un modello di ricerca non validato da terzi; alcuni dettagli di calcolo (durata della settimana, trattamento dei dati mancanti, ordine dei controlli) sono una mia interpretazione. Molti piccoli ribilanciamenti: costi e tasse reali li ridurrebbero. Non è un consiglio personalizzato.'],
   grafico: ['Il grafico principale', 'Sopra: l\'S&P 500 in scala logaritmica (una salita del 10% ha sempre la stessa altezza, che l\'indice sia a 1.000 o a 7.000). Sotto: l\'indice di rischio da 0 a 100 con la soglia tratteggiata. Le fasce rosa sono i periodi in cui la regola sarebbe stata "in difesa". I triangoli sono i segnali di spaccatura. Clicca un giorno per vedere tutti i valori di quella data.'],
   pesiscelta: ['Come sono stati scelti i pesi', 'Ho provato a far \"scegliere\" i pesi al modello sui dati dal 1999: sui periodi nuovi prevedeva peggio dei pesi uguali (con così pochi crolli, una ventina, i pesi stimati si adattano al passato). Per questo la base resta 1 e salgono a 1,25 solo i tre fattori che hanno funzionato in tutti e tre i periodi di prova (1999–2008, 2009–2016, 2017–2026): titoli sopra la media 200 giorni, titoli vicino ai massimi e MOVE. Rispetto ai pesi uguali la capacità di previsione è simile nel complesso, un po\' migliore nei primi due periodi e quasi uguale nell\'ultimo: è una correzione prudente, non una garanzia. Il gruppo dei grandi investitori parte da 0,50 (sentiment e macro da 0): i dati CFTC nei test della pagina non sono un predittore stabile, quindi l\'effetto è volutamente contenuto. Se cambi i pesi restano memorizzati su tutti i tuoi browser; \"Reset\" torna a questi valori.'],
   pesi: ['Pesi del modello', 'Ogni cursore decide quanto conta un ingrediente. 1 = peso normale, 0 = escluso, 3 = triplo. Il grafico, il semaforo e il backtest si ricalcolano subito. Di base tre fattori stabili in tutti i periodi di prova pesano 1,25 e gli altri 1: pesi stimati liberamente per far tornare il passato hanno previsto peggio sui dati nuovi.'],
@@ -3295,7 +3298,7 @@ const EX = {
   aav_tr: 'S&P 4,6% sopra la media a 200 giorni da settimane → pilastro 100 ogni giorno → tendenza strutturale 100. Se domani scendesse sotto la media del 3%, il pilastro andrebbe a 0 ma la tendenza strutturale scenderebbe a circa 90, poi 81…: servono alcune settimane per spegnerla sotto 40.',
   aav_mom: 'S&P −0,5% in 5 sedute e −1,5% in 20 sedute → media −1% → 50 + 50 × (−1% / 5%) = 40.',
   aav_fav: 'Spaccatura accesa → ampiezza 0; indice 59 → rischio interno (85 − 59) / 45 = 57; credito tranquillo → 100.',
-  aav_vol: 'Volatilità 9,9% → 12 / 9,9 = 1,21, limitato a 1 → nessuna riduzione. Con volatilità 24% → 12 / 24 = 0,5 → la quota base si dimezza (60% → 30%).',
+  aav_vol: () => { const t = Math.round(PROF[PRF.k].base.volT * (PROF[PRF.k].base.volT < 1 ? 100 : 1)); return 'Profilo ' + PROF[PRF.k].lab + ', obiettivo ' + t + '%. Con volatilità ' + 2 * t + '% la quota base si dimezza (' + t + ' / ' + 2 * t + ' = 0,5: da 60% a 30%). Con volatilità sotto ' + t + '% nessuna riduzione.'; },
   quota: 'S&P 5% sopra la media a 200 giorni (tendenza 100), indice di rischio 60 (rischio interno 55), spaccatura accesa (ampiezza 0), credito tranquillo (100), mercato caro ma risparmiatori non euforici (82), tassi tranquilli (100): media pesata 0,30×100 + 0,30×55 + 0,10×0 + 0,15×100 + 0,10×82 + 0,05×100 = 75 → 70–80%, quindi circa 70% in azioni e 30% liquidità. Se l\'indice supera 70 il freno porta al massimo 50%; se l\'S&P scende sotto la media a 200 giorni al massimo 20%.',
   ifi: 'Indice 75 = oggi la combinazione di fragilità e stress è più alta che nel 75% dei giorni degli ultimi 5 anni. Con fragilità 80 e stress 70 l\'indice è circa 75: oltre la soglia 70, la regola del backtest passa in difesa.',
   stato: 'Indice 48 e S&P sopra la media a 200 giorni = giallo. Indice 72 = rosso anche se l\'S&P è sui massimi: la regola guarda il rischio, non solo il prezzo.',
@@ -3504,7 +3507,7 @@ function helpContent(k) {
   if (/^seg\d+$/.test(k)) out.push(segBox(k));
   if (/^tit\d+$/.test(k)) out.push(titBox(k));
   if (k === 'pesidist') out.push(pesiTable());
-  if (k === 'semaforo' && QF) { const i = st.sel, [sk, sw] = semaforo(i), b = el('div', 'sema-now'); b.style.setProperty('--sc', `var(${SEMA[sk][1]})`); const rq = el('div'); rq.append(qPill(Math.round(QF.q[i] * 100)), ' in azioni · profilo ' + PROF[PRF.k].lab); b.append(el('b', null, SEMA[sk][0] + ' · ' + fmtDl(T[i]).trim()), rq, el('span', null, cap1(sw) + '.')); out.unshift(b); }
+  if (k === 'semaforo' && QF) { const i = st.sel, [sk] = semaforo(i), b = el('div', 'sema-now'); b.style.setProperty('--sc', `var(${SEMA[sk][1]})`); b.append(el('b', null, SEMA[sk][0] + ' · ' + fmtDl(T[i]).trim()), el('span', null, inBreve(i))); out.unshift(b); }
   if (EX[k]) out.push(exBox(typeof EX[k] === 'function' ? EX[k]() : EX[k]));
   return out;
 }
@@ -3521,7 +3524,7 @@ function openPortf() {
   const s1 = sec('In breve');
   const p1 = el('p', null, 'Al ' + fmtDl(T[i]).trim() + ' la quota consigliata per il tuo profilo è '); p1.append(qPill(ad.q), ' di un portafoglio tutto azionario. Con la tua quota massima in azioni del ' + MYEQ + '% vuol dire tenere in azioni il ', qPill(ad.q, fx(mine(i)) + '%'), ' del portafoglio.'); s1.append(p1);
   s1.append(el('p', null, (ext ? 'Ultime ' + (i - a + 1) + ' sedute (il mese è appena iniziato, quindi si vede anche la fine del mese scorso): ' : 'Dal ' + fmtDl(T[a]).trim() + ': ') + 'la quota è partita dal ' + q0 + '% ' + (q0 === ad.q ? 'ed è ancora lì' : 'ed è arrivata al ' + ad.q + '%') + (lo !== hi ? ', tra un minimo del ' + lo + '% e un massimo del ' + hi + '%' : '') + '. ' + cap1(lastChgTxt(ad).replace(/\u00a0/g, ' ')) + '.'));
-  const [sk, sw] = semaforo(i); s1.append(el('p', null, 'Indicazione di oggi: ' + SEMA[sk][0] + ' — ' + sw + '.'));
+  const [sk, sw] = semaforo(i); s1.append(el('p', null, 'Fase di oggi: ' + SEMA[sk][0] + ' — ' + sw + '.'));
   // grafico
   const s2 = sec('Seduta per seduta'), box = el('div', 'pf-chart'); s2.append(box);
   const leg = el('div', 'pf-leg'); leg.innerHTML = '<span><i class="pf-sw"></i>quota consigliata (sul 100% azionario)</span><span><i class="pf-sw me"></i>per il tuo portafoglio (quota massima ' + MYEQ + '%)</span><span><i class="pf-sw frz"></i>aumenti sospesi dopo uno shock forte</span><span><i class="pf-dot" style="background:var(--risk)"></i>Proteggi <i class="pf-dot" style="background:var(--sky)"></i>Neutro <i class="pf-dot" style="background:var(--ok)"></i>Rientro</span>'; s2.append(leg);
@@ -3746,7 +3749,7 @@ function snapshot() {
   const std = {indice_rischio: r1(STD_IFI[i]), fragilita: r1(COL.p_FRAG[i]), stress: r1(COL.p_STRS[i])};
   const bt = BT ? {dal: DATA.dates[BT.a], righe: BT.rows.map(r => ({strategia: r.k, rend_annuo_pct: r1(r.r.cagr * 100), max_perdita_pct: r1(r.r.mdd * 100), volatilita_pct: r1(r.r.vol * 100), tempo_in_difesa_pct: r1(r.r.def * 100)}))} : null;
   const ci = DATA.stats.auc_ci;
-  const RM = DATA.monthly; const rep = RM ? {mese: RM.month, quadro: QN[RM.overall], sintesi_estero: RM.estero || null, riquadri: RM.cards.map(c => ({id: c.id, titolo: c.title, area: c.area || 'usa', colore: QN[c.status], valore: c.value, testo: c.text}))} : null;
+  const RM = DATA.monthly; const rep = RM ? {mese: RM.month, quadro: QN[RM.overall], sintesi_estero: RM.estero || null, riquadri: RM.cards.map(c => ({id: c.id, titolo: c.title, area: c.area || 'usa', colore: QN[c.status], valore: c.value, testo: c.text + (quotaTxt(c) ? ' ' + quotaTxt(c) : '')}))} : null;
   return {now, std, report_mese: rep, backtest: bt, stats: {auc_indice_standard: DATA.stats.auc && DATA.stats.auc.IFI, auc_intervallo_90: ci, modello: DATA.version}};
 }
 const LEV = {basso: 'Rischio basso', moderato: 'Rischio moderato', elevato: 'Rischio elevato', alto: 'Rischio alto'};
@@ -4281,7 +4284,7 @@ async function makePdf(ch) {
     const cardBlock = async (c) => {
       newPage(); fill(LVS[c.status]); doc.roundedRect(M, y, CW, 15, 2, 2, 'F'); fill(LV[c.status]); doc.rect(M, y, 4, 15, 'F');
       font(8.5, true, C.muted); doc.text(san((c.sec + ' · ' + levelName(c.status)).toUpperCase()), M + 8, y + 5.6); font(13, true, C.ink); doc.text(split(c.title + ' — ' + c.value, CW - 12, 13, true)[0], M + 8, y + 11.8); y += 19;
-      para(c.text, {size: 10.2});
+      para(c.text + (quotaTxt(c) ? ' ' + quotaTxt(c) : ''), {size: 10.2});
       if (c.parere) box('Cosa conviene fare', [c.parere], {color: LV[c.status], bg: LVS[c.status]});
       const cb = document.createElement('div'); cb.className = 'chart-box'; cb.style.width = '880px'; stage.replaceChildren(cb); drawRepChart(cb, c.chart, c.status); await new Promise(r => requestAnimationFrame(r));
       await image(cb, c.chart.type === 'bar' ? 'Media storica per mese; evidenziato il mese che inizia.' : 'Ultimi 5 anni; la fascia colorata è il mese del report.' + (c.chart.marks && c.chart.marks.length ? ' Triangoli verdi = segnale Buy, rossi = Sell.' : ''), {maxH: 64});

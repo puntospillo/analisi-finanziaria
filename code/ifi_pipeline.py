@@ -509,10 +509,10 @@ PARERE = {
                 'Seguire il dato nelle prossime settimane.',
                 'Ridurre le obbligazioni ad alto rendimento e non aumentare le azioni: il credito spesso anticipa la borsa.',
                 'Segnale di allarme: ridurre rischio azionario e obbligazioni high yield, privilegiare liquidità e titoli di Stato brevi.'],
-    'allocazione': ['La regola dei 10 mesi resta investita al 100%.',
-                    'Resta investita, ma vicino alla soglia: un mese debole cambierebbe il segnale.',
-                    'La regola indicherebbe di uscire dalle azioni (liquidità) fino a una chiusura mensile sopra la media.',
-                    'La regola è fuori dalle azioni: si rientra solo con una chiusura mensile sopra la media.'],
+    'allocazione': ['Tendenza mensile positiva: nessun motivo di cautela da questo filtro.',
+                    'Tendenza ancora positiva ma vicina alla soglia: un mese debole la cambierebbe.',
+                    'Tendenza mensile appena negativa: un motivo in più per non aumentare il rischio.',
+                    'Tendenza mensile negativa: conferma la prudenza fino a una chiusura mensile sopra la media.'],
     'tassi': ['Contesto favorevole alle obbligazioni a media e lunga scadenza.',
               'Mantenere le obbligazioni, senza allungare la durata.',
               'Preferire obbligazioni a breve scadenza (meno sensibili ai tassi) e limitare le azioni più care.',
@@ -545,7 +545,7 @@ DETAIL = {
     'trend': 'I fondi che seguono le tendenze (CTA) gestiscono centinaia di miliardi e comprano o vendono in base a regole simili: prezzo sopra o sotto le medie mobili, rendimento positivo o negativo su vari orizzonti. Qui si contano 6 segnali (medie a 50, 100 e 200 giorni; rendimento a 3, 6 e 12 mesi). Quando i segnali si spengono, questi fondi vendono e possono amplificare i cali.',
     'settori': 'Si confronta un paniere di settori ciclici (tecnologia, finanza, industria, consumi discrezionali) con uno di settori difensivi (utility, beni di prima necessità, sanità), tutti a peso uguale. I ciclici guadagnano di più quando l\'economia accelera; i difensivi tengono meglio nelle fasi difficili. Il rapporto mostra cosa preferiscono i grandi investitori.',
     'credito': 'Le obbligazioni ad alto rendimento (aziende indebitate) sono il primo posto dove si vede la tensione finanziaria: se le aziende fanno più fatica a rifinanziarsi, questi titoli scendono prima delle azioni. Il rapporto con i Treasury a 7–10 anni elimina l\'effetto dei tassi e isola il rischio di credito.',
-    'allocazione': 'È una delle regole più studiate (Faber, 2007): a fine mese si confronta l\'S&P con la media delle ultime 10 chiusure mensili. Sopra si è investiti, sotto si passa in liquidità. Guarda solo i prezzi di fine mese, quindi ignora le oscillazioni giornaliere. Nella storia ha evitato gran parte dei grandi mercati ribassisti, al costo di qualche falso segnale.',
+    'allocazione': 'È una delle regole più studiate (Faber, 2007): a fine mese si confronta l\'S&P con la media delle ultime 10 chiusure mensili. Sopra la tendenza è positiva, sotto è negativa. La quota in azioni da tenere è solo quella del riquadro Consiglio. Guarda solo i prezzi di fine mese, quindi ignora le oscillazioni giornaliere. Nella storia ha evitato gran parte dei grandi mercati ribassisti, al costo di qualche falso segnale.',
     'tassi': 'Il rendimento del Treasury a 10 anni è il riferimento per mutui, credito alle aziende e valutazione delle azioni. Quando sale in fretta, i titoli di Stato già in portafoglio perdono valore e le azioni con utili lontani nel tempo (tecnologia) valgono meno. La variazione in 3 mesi conta più del livello.',
     'cambio': 'Le azioni americane sono in dollari: per un investitore italiano il rendimento finale dipende anche dal cambio. Se l\'euro passa da 1,10 a 1,20 dollari, un investimento americano fermo in dollari perde circa l\'8% in euro. La variazione in 3 mesi misura quanto questo effetto sta pesando.',
     'materie': 'Il petrolio entra nei costi di trasporto, produzione e nei prezzi al consumo: un rialzo forte alza l\'inflazione e spinge le banche centrali a tenere i tassi alti. Oro e argento sono beni rifugio; un calo oltre il 20% dai massimi segna un mercato ribassista per questi metalli. Il grafico è in base 100 per confrontarli.',
@@ -591,10 +591,10 @@ IMPL = {
                 'Piccolo cedimento del credito rischioso: da monitorare, spesso rientra.',
                 'Il credito rischioso perde terreno: è un campanello d\'allarme che in passato ha anticipato debolezza delle azioni.',
                 'Fuga dal credito rischioso: nelle crisi passate è stato uno dei primi segnali, prima del calo delle azioni.'],
-    'allocazione': ['Prezzo ben sopra la media di 10 mesi: la regola resta investita con margine.',
-                    'Prezzo sopra la media ma vicino: la regola resta investita, ma un mese debole potrebbe farla uscire.',
-                    'Prezzo appena sotto la media: la regola sarebbe uscita dalle azioni; spesso succede nelle correzioni.',
-                    'Prezzo nettamente sotto la media: la regola è fuori dalle azioni, tipico dei mercati ribassisti.'],
+    'allocazione': ['Prezzo ben sopra la media di 10 mesi: tendenza di fondo solida.',
+                    'Prezzo sopra la media ma vicino: un mese debole potrebbe invertire la tendenza.',
+                    'Prezzo appena sotto la media: succede spesso nelle correzioni.',
+                    'Prezzo nettamente sotto la media: tendenza di fondo negativa, tipica dei mercati ribassisti.'],
     'tassi': ['Tassi stabili o in calo: sollievo per le obbligazioni già in portafoglio e per le azioni care (tecnologia).',
               'Lieve rialzo dei tassi: impatto limitato.',
               'Rialzo dei tassi deciso: le obbligazioni a lunga scadenza perdono valore e le azioni con valutazioni alte soffrono.',
@@ -823,11 +823,11 @@ def build_report(f, P, C, today=None, live=False):
             if x == above.iloc[-1]: k += 1
             else: break
         st = 0 if dist > 5 else 1 if dist > 0 else 2 if dist > -3 else 3
-        return st, ('100% azioni' if dist > 0 else '0% azioni'), f'Chiusura mensile {_f(dist, 1, "%")} rispetto alla media degli ultimi 10 mesi: esposizione {"100%" if dist > 0 else "0%"} in azioni, {k}° mese consecutivo {"sopra" if dist > 0 else "sotto"} la media.'
+        return st, ('Sopra la media' if dist > 0 else 'Sotto la media'), f'Chiusura mensile {_f(dist, 1, "%")} rispetto alla media degli ultimi 10 mesi, {k}° mese consecutivo {"sopra" if dist > 0 else "sotto"}. È un filtro di tendenza, non una seconda quota.'
     mc = mon[mon.index >= me - pd.DateOffset(years=6)]
-    card('allocazione', 'Azioni', 'Asset allocation mensile (regola dei 10 mesi)', f_aa,
+    card('allocazione', 'Azioni', 'Tendenza mensile (media a 10 mesi)', f_aa,
          dict(type='line', dates=[x.strftime('%Y-%m-%d') for x in mc.index], series=[{'name': 'S&P 500 fine mese', 'role': 'main', 'values': [round(float(x), 2) for x in mc]}, {'name': 'media 10 mesi', 'role': 'ma', 'values': [None if np.isnan(x) else round(float(x), 2) for x in sma10.reindex(mc.index)]}], log=True),
-         'Regola "cieca" che guarda solo i prezzi di fine mese: investiti al 100% se l\'S&P chiude sopra la media degli ultimi 10 mesi, liquidità se chiude sotto.',
+         'Regola "cieca" che guarda solo i prezzi di fine mese: tendenza positiva se l\'S&P chiude sopra la media degli ultimi 10 mesi, negativa se chiude sotto.',
          'Verde oltre +5% sopra la media, giallo tra 0 e +5%, arancione fino a −3% sotto, rosso oltre −3% sotto.')
 
     # 11 tassi e obbligazioni
