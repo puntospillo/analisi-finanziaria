@@ -461,18 +461,19 @@ details summary{cursor:pointer;font-weight:600;font-size:.85rem}
 .rule-head{display:flex;justify-content:space-between;align-items:baseline;gap:6px 14px;flex-wrap:wrap}
 .rule-head .eyebrow b{color:var(--ink)}
 .rule-now{font:700 1.05rem var(--font-display)}
-.rbars{padding:0 10px}
-.ryr{display:grid;grid-template-columns:40px repeat(12,minmax(0,1fr));column-gap:6px;align-items:end;border-bottom:1px solid var(--line);padding:4px 0 0}
-.ryr.rhd{padding:0 0 2px;font-size:.68rem;color:var(--muted);text-align:center;text-transform:uppercase;letter-spacing:.04em}
-.ryr .ry{align-self:center;font:700 .9rem var(--font-display);color:var(--navy-2)}
-.rcol{display:grid;grid-template-rows:17px 52px;justify-items:center;row-gap:2px;border-radius:6px 6px 0 0;font-variant-numeric:tabular-nums;min-width:0}
-.rcol .rv{font-size:.76rem;font-weight:700;align-self:end;white-space:nowrap}
-.rcol .rb{width:100%;max-width:58px;height:52px;display:flex;align-items:flex-end}
-.rcol .rb i{display:block;width:100%;border-radius:5px 5px 0 0;min-height:3px}
-.rcol.cur{outline:2px solid var(--navy-2);background:color-mix(in srgb,#38bdf8 18%,transparent)}
+.rbars{overflow-x:auto;overscroll-behavior-x:contain;-webkit-overflow-scrolling:touch;margin:0 8px;padding-bottom:4px;scrollbar-width:thin}
+.rbars-in{display:grid;grid-auto-flow:column;grid-auto-columns:minmax(31px,1fr)}
+.rcol{display:grid;grid-template-rows:18px 96px 15px 14px;justify-items:center;row-gap:2px;font-variant-numeric:tabular-nums;min-width:0}
+.rcol .rv{font-size:.75rem;font-weight:700;align-self:end;white-space:nowrap}
+.rcol .rb{width:16px;height:96px;display:flex;align-items:flex-end;background:color-mix(in srgb,var(--panel-2) 80%,transparent);border-radius:4px}
+.rcol .rb i{display:block;width:100%;border-radius:4px;min-height:3px}
+.rcol .rm{font-size:.7rem;color:var(--muted);align-self:end}
+.rcol .ra{font-size:.68rem;font-weight:700;color:var(--navy-2)}
+.rcol.gen{border-left:1px solid var(--line)}
+.rcol.cur{background:color-mix(in srgb,#38bdf8 22%,transparent);border-radius:7px;box-shadow:inset 0 0 0 2px var(--navy-2)}
+.rcol.cur .rm{color:var(--ink);font-weight:700}
 .rleg{display:flex;flex-wrap:wrap;gap:4px 14px;padding:6px 10px 0;font-size:.72rem;color:var(--muted)}
 .rleg i{display:inline-block;width:9px;height:9px;border-radius:2px;margin-right:5px}
-@media (max-width:640px){.rbars{padding:0 4px}.ryr{grid-template-columns:26px repeat(12,minmax(0,1fr));column-gap:2px}.ryr .ry{font-size:.68rem}.ryr.rhd{font-size:.56rem;letter-spacing:0}.rcol .rv{font-size:.6rem}.rcol .pc{display:none}}
 .rule-why{font-size:.82rem;font-weight:600}
 .qpil{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:6px}
 @media (max-width:1100px){.qpil{grid-template-columns:repeat(3,minmax(0,1fr))}}
@@ -1286,10 +1287,11 @@ const EVAL_TRIGGER_ID = "trig_01JUVzUSZf92iP2qE7fLPynn"; // compito "valutazione
   sm.call(this);
   if (this.classList.contains('help')) { const top = () => { this.scrollTop = 0; const h = this.querySelector('.help-in'); if (h) h.scrollTop = 0; }; top(); requestAnimationFrame(top); setTimeout(top, 400); }
 }; })();
-const APP_VERSION = '3.0';
+const APP_VERSION = '3.1';
 const DEF_GI = 0.5; // peso predefinito del gruppo «Grandi investitori istituzionali»
 const CHANGELOG = [
-  ['3.0', '16/12/2026', ['Riquadro «Quota del tuo portafoglio» con il profilo scelto, in azzurro e senza formule.', 'Grafico della quota mese per mese: una riga per anno, leggibile anche su telefono.', 'Grafici dell\'indice di rischio fino ai margini.', 'Tolto il riquadro «Indicazione del modello».', 'Materie prime: tabella con le stesse misure per petrolio, oro e argento, e un grafico per ciascuno con prezzi veri e colori diversi.', 'Segnali precoci: spiegata la differenza con l\'indice di rischio.', 'Elenco delle versioni: restano solo dalla 3.0.', 'Temi del momento: al clic si vedono situazione, grafico e ultime notizie.', 'Idee ricontrollate una per una; tolta la voce fissa «da evitare» sui semiconduttori.']]
+  ['3.1', '16/12/2026', ['Quota mese per mese: una sola riga con barre strette, aperta sui mesi più recenti; si scorre a sinistra per i precedenti.']],
+  ['3.0', '16/12/2026', ['Riquadro «Quota del tuo portafoglio» con il profilo scelto, in azzurro e senza formule.', 'Grafico della quota mese per mese più leggibile.', 'Grafici dell\'indice di rischio fino ai margini.', 'Tolto il riquadro «Indicazione del modello».', 'Materie prime: tabella con le stesse misure per petrolio, oro e argento, e un grafico per ciascuno con prezzi veri e colori diversi.', 'Segnali precoci: spiegata la differenza con l\'indice di rischio.', 'Elenco delle versioni: restano solo dalla 3.0.', 'Temi del momento: al clic si vedono situazione, grafico e ultime notizie.', 'Idee ricontrollate una per una; tolta la voce fissa «da evitare» sui semiconduttori.']]
 ];
 const fmtIt = new Intl.NumberFormat('it-IT', {maximumFractionDigits: 0});
 const itLocale = d3.timeFormatLocale({dateTime:'%A %e %B %Y, %X',date:'%d/%m/%Y',time:'%H:%M:%S',periods:['AM','PM'],days:['domenica','lunedì','martedì','mercoledì','giovedì','venerdì','sabato'],shortDays:['dom','lun','mar','mer','gio','ven','sab'],months:['gennaio','febbraio','marzo','aprile','maggio','giugno','luglio','agosto','settembre','ottobre','novembre','dicembre'],shortMonths:['gen','feb','mar','apr','mag','giu','lug','ago','set','ott','nov','dic']});
@@ -1915,28 +1917,25 @@ function renderRule(i) {
   r.style.color = css(LVCOL[lvQ]);
   h.append(l, r); box.append(h);
   const sc = document.createElement('div'); sc.className = 'rbars';
-  const riga = (cls, testa) => { const g = document.createElement('div'); g.className = 'ryr ' + cls; const t = document.createElement('span'); t.className = 'ry'; t.textContent = testa; g.append(t); sc.append(g); return g; };
-  const hd = riga('rhd', ''); for (const n of MESI3) { const x = document.createElement('span'); x.textContent = n; hd.append(x); }
-  const anni = [...new Set(ms.map(o => Math.floor(o.m / 12)))];
-  for (const yy of anni) {
-    const g = riga('', String(yy));
-    for (let mm = 0; mm < 12; mm++) {
-      const o = ms.find(v => v.m === yy * 12 + mm);
-      if (!o) { g.append(document.createElement('span')); continue; }
-      const x = Math.round(QF.q[o.i] * 100) / 100, c = document.createElement('div'); c.className = 'rcol' + (o.cur ? ' cur' : '');
-      c.title = (o.cur ? (latest ? 'Oggi' : 'Data scelta') + ' (' + fmtDl(T[o.i]) + ')' : 'Fine ' + MESI3[mm] + ' ' + yy + ' (' + fmtDl(T[o.i]) + ')') + ': ' + Math.round(x * 100) + '% in azioni. ' + why2(o.i) + '.';
-      c.innerHTML = '<span class="rv">' + Math.round(x * 100) + '<span class="pc">%</span></span><span class="rb"><i></i></span>';
-      c.children[0].style.color = css(LVCOL[quotaLv(x)]);
-      const bi = c.children[1].firstChild; bi.style.height = Math.max(3, x * 100) + '%'; bi.style.background = css(LVCOL[quotaLv(x)]);
-      g.append(c);
-    }
+  const g = document.createElement('div'); g.className = 'rbars-in'; sc.append(g);
+  for (const [n, o] of ms.entries()) {
+    const yy = Math.floor(o.m / 12), mm = o.m % 12, x = Math.round(QF.q[o.i] * 100) / 100, c = document.createElement('div');
+    c.className = 'rcol' + (o.cur ? ' cur' : '') + (mm === 0 ? ' gen' : '');
+    c.title = (o.cur ? (latest ? 'Oggi' : 'Data scelta') + ' (' + fmtDl(T[o.i]) + ')' : 'Fine ' + MESI3[mm] + ' ' + yy + ' (' + fmtDl(T[o.i]) + ')') + ': ' + Math.round(x * 100) + '% in azioni. ' + why2(o.i) + '.';
+    c.innerHTML = '<span class="rv"></span><span class="rb"><i></i></span><span class="rm"></span><span class="ra"></span>';
+    c.children[0].textContent = Math.round(x * 100); c.children[0].style.color = css(LVCOL[quotaLv(x)]);
+    const bi = c.children[1].firstChild; bi.style.height = Math.max(3, x * 100) + '%'; bi.style.background = css(LVCOL[quotaLv(x)]);
+    c.children[2].textContent = o.cur && latest ? 'oggi' : MESI3[mm];
+    c.children[3].textContent = mm === 0 || n === 0 || o.cur ? String(yy) : '';
+    g.append(c);
   }
   box.append(sc);
   const leg = document.createElement('div'); leg.className = 'rleg';
   for (const [k, t] of [['--ok', 'da 90%'], ['--yel', '70–80%'], ['--amber', '50–60%'], ['--risk', 'fino a 40%']]) { const e = document.createElement('span'), q = document.createElement('i'); q.style.background = css(k); e.append(q, t); leg.append(e); }
-  const og = document.createElement('span'); og.textContent = 'Valore = fine mese · riquadro blu = ' + (latest ? 'oggi' : 'data scelta') + (matchMedia('(max-width:640px)').matches ? ' · numeri in %' : ''); leg.append(og); box.append(leg);
+  const og = document.createElement('span'); og.textContent = 'Numeri in % a fine mese · riquadro blu = ' + (latest ? 'oggi' : 'data scelta'); leg.append(og); box.append(leg);
   const why = document.createElement('div'); why.className = 'rule-why'; why.textContent = 'I motivi della quota di oggi sono nel riquadro Consiglio; passa sopra una barra per il motivo di quel mese.'; why.style.fontWeight = 400; why.style.color = css('--muted');
   box.append(why); const ab = document.getElementById('aavBox'); if (ab) ab.replaceChildren(aavChips(i));
+  requestAnimationFrame(() => { sc.scrollLeft = sc.scrollWidth; if (sc.scrollWidth > sc.clientWidth + 2) { const e = document.createElement('span'); e.textContent = '← scorri per i mesi precedenti'; e.style.fontWeight = 700; leg.append(e); } });
 }
 // v3.0: consiglio sull'allocazione adattiva: quota di oggi contro la quota di fine mese precedente (barra precedente del grafico)
 const ADV = [['Esci', '--risk'], ['Riduci', '--amber'], ['Mantieni', '--sky'], ['Aumenta', '--yel'], ['Entra', '--ok']];
@@ -3387,7 +3386,7 @@ const SBMAP = { aav: 'consiglio', aav_reg: 'quota', aav_comp: 'quota', aav_tr: '
 // ------------------------------------------------------------------ v4.0: spiegazioni del modello 2.0
 Object.assign(HELP, {
   consiglio: ['Consiglio', 'Indica quanta parte di un portafoglio tutto azionario tenere in azioni oggi, e cosa fare rispetto alla seduta precedente. Esci = scesa di almeno 10 punti fino al 20% o meno; Riduci = scesa di almeno 10 punti; Mantieni = cambiata meno di 10 punti; Aumenta = salita di almeno 10 punti; Entra = salita partendo dal 20% o meno. Tutte le quote sono a passi del 10%.', 'La quota nasce in tre passi. 1) Il modello di base (allocazione adattiva) calcola una quota da tendenza, momento, ampiezza, rischio interno, credito e volatilità. 2) I segnali precoci, se confermati, mettono un tetto a quella quota secondo il tuo profilo. 3) Quando l\'allerta rientra, il tetto risale a tranche di 10 punti. Sotto la quota trovi lo stato e i tre motivi principali: clicca su ciascuno per la spiegazione.', 'Pesi e soglie sono fissi e uguali per tutti: l\'unica cosa che scegli è il tuo profilo. È un\'indicazione generale, non un consiglio personalizzato: non considera tasse, costi e la tua situazione. Il modello 2.0 è in prova: i risultati sul passato sono nella sezione "Prove del modello".'],
-  quota: ['Quota in azioni consigliata, mese per mese', 'Una riga per anno e una barra per ogni fine mese; la barra nel riquadro blu è la situazione attuale. È la stessa quota del riquadro Consiglio, calcolata con il profilo scelto: se cambi profilo le barre si ricalcolano.', 'Passando sopra una barra vedi il motivo di quel mese. Verde da 90%, giallo 70–80%, arancione 50–60%, rosso fino a 40%.'],
+  quota: ['Quota in azioni consigliata, mese per mese', 'Una barra per ogni fine mese; la barra nel riquadro blu è la situazione attuale. Si parte dai mesi più recenti: scorri verso sinistra per i precedenti. È la stessa quota del riquadro Consiglio, calcolata con il profilo scelto: se cambi profilo le barre si ricalcolano.', 'Passando sopra una barra vedi il motivo di quel mese. Verde da 90%, giallo 70–80%, arancione 50–60%, rosso fino a 40%.'],
   myeq: ['Per il tuo portafoglio', 'Il Consiglio parla di un portafoglio tutto in azioni. Nel tuo profilo indichi la quota massima in azioni che vuoi avere (per esempio 60%): qui vedi la quota reale da tenere, cioè quota massima × quota del Consiglio.', 'È una semplice proporzione: non considera tasse, costi e la tua situazione. Non è un consiglio personalizzato. Per cambiare la quota massima clicca su "Profilo" in alto nel riquadro.'],
   stato2: ['Stato dei segnali', 'Riassume in una parola cosa dicono i segnali precoci. Normale: nessun segnale, vale la quota del modello di base. Allerta: i segnali salgono (punteggio da 55) ma non sono confermati, la quota non cambia. Riduzione: segnali confermati, la quota scende di 10 punti per seduta fino al tetto del tuo profilo e non può aumentare. Rientro graduale: l\'allerta è finita e il tetto risale a tranche di 10 punti. Dati insufficienti: mancano troppe serie, la quota può solo scendere.', 'Lo stato non cambia per un solo giorno storto: per accendere la riduzione servono 3 chiusure su 5 con punteggio da 65 in su e almeno 2 famiglie di segnali in peggioramento; per spegnerla 3 chiusure su 5 sotto 55.'],
   segnali: ['Segnali precoci', 'Cercano i primi segni di deterioramento quando l\'indice è ancora vicino ai massimi, prima che scenda. Sono cinque famiglie, ognuna da 0 a 100 (100 = la situazione peggiore degli ultimi 5 anni): ampiezza in peggioramento 30%, indice che regge mentre i titoli medi cedono 20%, credito 20%, grandi titoli tecnologici 15%, rotazione verso i settori difensivi 15%. Il punteggio è la loro media pesata. Ogni valore usa solo i dati disponibili fino a quel giorno.', 'Quando il punteggio resta da 65 in su per 3 chiusure su 5 e almeno 2 famiglie sono in peggioramento scatta la riduzione: la quota non supera il tetto del tuo profilo (Prudente 40%, Bilanciato 50%, Dinamico 60%, Reattivo 70%). Il tetto conta solo se il modello di base è ancora sopra quel livello: non aggiunge un secondo taglio a una quota già bassa.', 'Limiti: dal 2000 il segnale si è acceso circa 60 volte, più di due l\'anno, e molte volte non è seguito un calo importante. Nelle prove sul passato ha ridotto un po\' la perdita massima sull\'intero periodo, ma dal 2010 non ha migliorato il risultato del modello di base. È una ricerca in prova, non un sistema validato.'],
