@@ -103,7 +103,7 @@ button{cursor:pointer}
 .chip .up{color:var(--ok)} .chip .dn{color:var(--risk)}
 /* v3.3.2 tre bottoni allineati: stessa larghezza e altezza, icona e testo centrati */
 .hdr .upd{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;align-items:stretch;flex:1 1 460px;max-width:600px;margin-left:auto}
-.hdr .upd .btn,.hdr .upd div.gh-upd{box-sizing:border-box;width:100%;min-height:44px;display:inline-flex;align-items:center;justify-content:center;gap:8px;padding:8px 12px;border-radius:10px;font-size:.88rem;font-weight:700;line-height:1.2;white-space:nowrap;text-align:center;box-shadow:0 1px 2px rgba(15,27,51,.14)}
+.hdr .upd .btn{box-sizing:border-box;width:100%;min-height:44px;display:inline-flex;align-items:center;justify-content:center;gap:8px;padding:8px 12px;border-radius:10px;font-size:.88rem;font-weight:700;line-height:1.2;white-space:nowrap;text-align:center;box-shadow:0 1px 2px rgba(15,27,51,.14)}
 .hdr .upd .btn .ic,.hdr .upd .btn .spark{font-size:1.1em;line-height:1;flex:none}
 .btn.prog > .ic{position:relative;z-index:1}
 @media (max-width:900px){.hdr .upd{flex-basis:100%;max-width:none;margin-left:0}}
@@ -160,7 +160,6 @@ section[id]{scroll-margin-top:56px}
 .rc.q1{border-top-color:var(--yel);background:color-mix(in srgb,var(--yel-soft) 55%,var(--panel))} .rc.q1 .v{color:var(--yel)}
 .rc.q2{border-top-color:var(--amber);background:color-mix(in srgb,var(--amber-soft) 55%,var(--panel))} .rc.q2 .v{color:var(--amber)}
 .rc.q3{border-top-color:var(--risk);background:color-mix(in srgb,var(--risk-soft) 55%,var(--panel))} .rc.q3 .v{color:var(--risk)}
-.q0b{border-left-color:var(--ok)!important} .q1b{border-left-color:var(--yel)!important} .q2b{border-left-color:var(--amber)!important} .q3b{border-left-color:var(--risk)!important}
 .card:has(> .card-head > .fold){position:relative}
 .card:has(> .card-head > .fold) > .card-head{padding-right:96px}
 .card-head .fold{position:absolute;top:10px;right:12px;border:1px solid var(--line);background:var(--panel-2);border-radius:8px;padding:2px 9px;font-size:.75rem;color:var(--muted);display:inline-flex;gap:5px;align-items:center;cursor:pointer;flex:none}
@@ -934,7 +933,7 @@ body.tech-on .secnav .tl{display:inline-block}
 #evalDlg[data-mode="notizie"]{max-width:min(1560px,calc(100vw - 24px))}
 .gz-cols{grid-template-columns:repeat(4,minmax(0,1fr))!important}
 @media(max-width:1100px){.gz-cols{grid-template-columns:1fr!important}}
-@media(max-width:1100px){.gz-tabs{position:sticky;top:0;z-index:30;display:grid!important;grid-template-columns:repeat(4,minmax(0,1fr));gap:5px;padding:6px 0;margin:0 0 8px;background:var(--bg,#f4f6fb);box-shadow:0 6px 10px -8px rgba(0,0,0,.35)}.gz-tab{--tc:#4a5d8f;display:grid;gap:1px;justify-items:center;align-content:start;padding:6px 2px 5px;border:2px solid var(--tc);border-radius:10px;background:#fff;color:var(--tc);font-family:inherit;cursor:pointer;line-height:1.1;min-width:0}.gz-tab b{font-size:.95rem}.gz-tab .tn{font-size:.6rem;font-weight:700;text-align:center;overflow-wrap:anywhere}.gz-tab .tc{font-size:.58rem;font-weight:600;opacity:.85}.gz-tab.on{background:var(--tc);color:#fff;box-shadow:0 2px 6px -2px var(--tc)}.gz-tab.nf-mf{--tc:#c8102e}.gz-tab.nf-se{--tc:#e0701c}.gz-tab.nf-zh{--tc:#2b2f36}.gz-tab.nf-web{--tc:#12a58a}.gz-cols .gz-col:not(.on-col){}.gz-cols[data-act="web"] .gz-col:not([data-src="web"]),.gz-cols[data-act="milanofinanza"] .gz-col:not([data-src="milanofinanza"]),.gz-cols[data-act="scenarieconomici"] .gz-col:not([data-src="scenarieconomici"]),.gz-cols[data-act="zerohedge"] .gz-col:not([data-src="zerohedge"]){display:none}}
+@media(max-width:1100px){.gz-tabs{position:sticky;top:0;z-index:30;display:grid!important;grid-template-columns:repeat(4,minmax(0,1fr));gap:5px;padding:6px 0;margin:0 0 8px;background:var(--bg,#f4f6fb);box-shadow:0 6px 10px -8px rgba(0,0,0,.35)}.gz-tab{--tc:#4a5d8f;display:grid;gap:1px;justify-items:center;align-content:start;padding:6px 2px 5px;border:2px solid var(--tc);border-radius:10px;background:#fff;color:var(--tc);font-family:inherit;cursor:pointer;line-height:1.1;min-width:0}.gz-tab b{font-size:.95rem}.gz-tab .tn{font-size:.6rem;font-weight:700;text-align:center;overflow-wrap:anywhere}.gz-tab .tc{font-size:.58rem;font-weight:600;opacity:.85}.gz-tab.on{background:var(--tc);color:#fff;box-shadow:0 2px 6px -2px var(--tc)}.gz-tab.nf-mf{--tc:#c8102e}.gz-tab.nf-se{--tc:#e0701c}.gz-tab.nf-zh{--tc:#2b2f36}.gz-tab.nf-web{--tc:#12a58a}.gz-cols[data-act="web"] .gz-col:not([data-src="web"]),.gz-cols[data-act="milanofinanza"] .gz-col:not([data-src="milanofinanza"]),.gz-cols[data-act="scenarieconomici"] .gz-col:not([data-src="scenarieconomici"]),.gz-cols[data-act="zerohedge"] .gz-col:not([data-src="zerohedge"]){display:none}}
 .gz-tabs{display:none}
 .gz-card h4{font-size:.9rem}.gz-card p{font-size:.82rem}
 .gz-btn{justify-self:start}.gz-prec{display:grid;gap:8px}
@@ -1277,9 +1276,10 @@ const EVAL_TRIGGER_ID = "trig_01JUVzUSZf92iP2qE7fLPynn"; // compito "valutazione
   sm.call(this);
   if (this.classList.contains('help')) { const top = () => { this.scrollTop = 0; const h = this.querySelector('.help-in'); if (h) h.scrollTop = 0; }; top(); requestAnimationFrame(top); setTimeout(top, 400); }
 }; })();
-const APP_VERSION = '2.7.5';
+const APP_VERSION = '2.7.6';
 const DEF_GI = 0.5; // peso predefinito del gruppo «Grandi investitori istituzionali»
 const CHANGELOG = [
+  ['2.7.6', '15/12/2026', ['Indicazione più chiara quando i segnali precoci sono confermati: si legge la quota di oggi e il motivo; il limite del profilo è citato a parte.', 'La percentuale del tuo profilo è in evidenza in tutti i punti dello schermo.', 'La scheda «Modello di rischio della dashboard» mostra lo stesso indice che si vede in alto e non cita più la vecchia regola di esposizione.']],
   ['2.7.5', '25/11/2026', ['Notizie: tolta la scritta «Nessuna novità in questo aggiornamento · ultima voce del …» dalle colonne delle fonti.']],
   ['2.7.4', '25/11/2026', ['Telefono: i sei pulsanti in alto (Notizie, Indici, Idee, Peso S&P 500, Report, Aggiorna ora) mostrano di nuovo il nome sotto l\'icona, su due righe da tre, tutti della stessa dimensione. Prima restavano solo le icone, tranne Indici. L\'icona di Notizie (un cerchietto quasi invisibile) diventa un giornale.']],
   ['2.7.3', '25/11/2026', ['Il Quotidiano dei Mercati su schermi stretti (telefono, tablet, finestre ridotte fino a 1100 px): in alto quattro schede colorate (Dal web, Milano Finanza, Scenari Economici, ZeroHedge) con il numero di notizie nuove; si passa da una fonte all\'altra con un tocco senza scorrere tutta la pagina. La barra resta fissa in alto.']],
