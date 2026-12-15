@@ -529,7 +529,8 @@ details summary{cursor:pointer;font-weight:600;font-size:.85rem}
 .adv-conv label{display:flex;align-items:center;gap:4px;font-weight:700;white-space:nowrap}
 .adv-conv select{font:inherit;font-weight:700;padding:0 2px;border-radius:5px;border:1px solid var(--line,#ccc);background:var(--panel,#fff);color:var(--ink)}
 .adv-conv .hb{margin-left:0}
-.adv-real{white-space:nowrap}.adv-real b{font-size:.82rem}.qnota{display:block;margin-top:6px;font-size:.8rem}
+.adv-real{white-space:nowrap}.adv-real b{font-size:.82rem}.pf-chg{margin:4px 0;padding-left:18px;line-height:1.6}
+.qnota{display:block;margin-top:6px;font-size:.8rem}
 .qpill{display:inline-block;color:#fff!important;background:var(--qc);border-radius:7px;padding:0 8px;font-weight:800;font-size:1.25em!important;line-height:1.35;white-space:nowrap}.adv-real span{color:var(--muted)}
 .adv-g{width:min(100%,220px);justify-self:center}
 .advg{width:100%;height:auto;display:block}
@@ -560,8 +561,6 @@ details summary{cursor:pointer;font-weight:600;font-size:.85rem}
 .adv-card .adv-sema em{flex-basis:auto;font-size:.6rem}.adv-card .adv-sema b{font-size:.95rem}.adv-card .adv-sema .sm-t{flex:1 1 180px;flex-basis:auto;font-size:.8rem;line-height:1.3;margin:0}.adv-card .adv-sema .sm-i{margin-left:auto}.adv-sema .sm-i{font-style:normal;font-size:.72rem;color:var(--muted)}
 .pf-chart{width:100%}.pf-svg{display:block;max-width:100%}.pf-leg{display:flex;flex-wrap:wrap;gap:4px 14px;font-size:.74rem;color:var(--muted)}.pf-leg span{display:inline-flex;align-items:center;gap:5px}
 .pf-sw{display:inline-block;width:14px;height:10px;border-radius:2px;background:color-mix(in srgb,var(--amber) 55%,transparent)}.pf-sw.me{background:var(--amber);width:8px}.pf-sw.frz{background:repeating-linear-gradient(135deg,var(--amber) 0 2px,#fff 2px 4px)}.pf-dot{display:inline-block;width:8px;height:8px;border-radius:50%}
-.pf-tab{width:100%;border-collapse:collapse;font-size:.82rem}.pf-tab th{text-align:left;font-size:.7rem;text-transform:uppercase;letter-spacing:.04em;color:var(--muted);padding:4px 6px;border-bottom:1px solid var(--line)}.pf-tab td{padding:5px 6px;border-bottom:1px solid var(--line);vertical-align:top;line-height:1.35}.pf-tab th.r,.pf-tab td.r{text-align:right}.pf-tab tr.chg td{background:var(--panel-2)}
-@media (max-width:600px){.pf-tab td:nth-child(5){min-width:220px}}
 .sema-now{display:grid;gap:2px;padding:8px 12px;border-radius:10px;border-left:6px solid var(--sc);background:color-mix(in srgb,var(--sc) 12%,var(--panel,#fff))}.sema-now b{color:var(--sc)}.sema-now span{font-size:.9rem}
 .adv-conv[data-help]{cursor:pointer}.adv-conv[data-help]:hover{border-color:var(--navy-2)}
 @container (max-width:300px){.adv-head{grid-template-columns:1fr}}
@@ -1280,7 +1279,7 @@ const EVAL_TRIGGER_ID = "trig_01JUVzUSZf92iP2qE7fLPynn"; // compito "valutazione
 const APP_VERSION = '2.7.7';
 const DEF_GI = 0.5; // peso predefinito del gruppo «Grandi investitori istituzionali»
 const CHANGELOG = [
-  ['2.7.7', '15/12/2026', ['Una sola quota in azioni ovunque: quella del Consiglio. La scheda «Asset allocation mensile» diventa «Tendenza mensile» e non indica più una quota diversa.', 'Le schede su rischio e tendenza mostrano la quota del tuo profilo.', 'Consiglio semplificato: una sola quota, un solo riquadro «Fase» con la spiegazione, senza ripetizioni.', 'Aggiornate le spiegazioni con regole superate e il testo su Adyen.']],
+  ['2.7.7', '15/12/2026', ['Una sola quota in azioni ovunque: quella del Consiglio. La scheda «Asset allocation mensile» diventa «Tendenza mensile» e non indica più una quota diversa.', 'Le schede su rischio e tendenza mostrano la quota del tuo profilo.', 'Il dettaglio «Per il tuo portafoglio» mostra solo i cambiamenti, senza messaggi ripetuti ogni giorno.', 'Consiglio semplificato: una sola quota, un solo riquadro «Fase» con la spiegazione, senza ripetizioni.', 'Aggiornate le spiegazioni con regole superate e il testo su Adyen.']],
   ['2.7.6', '15/12/2026', ['Indicazione più chiara quando i segnali precoci sono confermati: si legge la quota di oggi e il motivo; il limite del profilo è citato a parte.', 'La percentuale del tuo profilo è in evidenza in tutti i punti dello schermo.', 'La scheda «Modello di rischio della dashboard» mostra lo stesso indice che si vede in alto e non cita più la vecchia regola di esposizione.']],
   ['2.7.5', '25/11/2026', ['Notizie: tolta la scritta «Nessuna novità in questo aggiornamento · ultima voce del …» dalle colonne delle fonti.']],
   ['2.7.4', '25/11/2026', ['Telefono: i sei pulsanti in alto (Notizie, Indici, Idee, Peso S&P 500, Report, Aggiorna ora) mostrano di nuovo il nome sotto l\'icona, su due righe da tre, tutti della stessa dimensione. Prima restavano solo le icone, tranne Indici. L\'icona di Notizie (un cerchietto quasi invisibile) diventa un giornale.']],
@@ -3521,27 +3520,36 @@ function openPortf() {
   document.getElementById('repDlgTitle').textContent = 'Quota in azioni da inizio ' + ['gennaio', 'febbraio', 'marzo', 'aprile', 'maggio', 'giugno', 'luglio', 'agosto', 'settembre', 'ottobre', 'novembre', 'dicembre'][m] + ' · profilo ' + P.lab;
   const ad = adviceAt(i), q0 = pc(a), lo = Math.min(...Array.from({length: i - a + 1}, (_, k) => pc(a + k))), hi = Math.max(...Array.from({length: i - a + 1}, (_, k) => pc(a + k)));
   const sec = (title) => { const d = el('div', 'rsec'); d.append(el('h4', null, title)); body.append(d); return d; };
-  const s1 = sec('In breve');
-  const p1 = el('p', null, 'Al ' + fmtDl(T[i]).trim() + ' la quota consigliata per il tuo profilo è '); p1.append(qPill(ad.q), ' di un portafoglio tutto azionario. Con la tua quota massima in azioni del ' + MYEQ + '% vuol dire tenere in azioni il ', qPill(ad.q, fx(mine(i)) + '%'), ' del portafoglio.'); s1.append(p1);
-  s1.append(el('p', null, (ext ? 'Ultime ' + (i - a + 1) + ' sedute (il mese è appena iniziato, quindi si vede anche la fine del mese scorso): ' : 'Dal ' + fmtDl(T[a]).trim() + ': ') + 'la quota è partita dal ' + q0 + '% ' + (q0 === ad.q ? 'ed è ancora lì' : 'ed è arrivata al ' + ad.q + '%') + (lo !== hi ? ', tra un minimo del ' + lo + '% e un massimo del ' + hi + '%' : '') + '. ' + cap1(lastChgTxt(ad).replace(/\u00a0/g, ' ')) + '.'));
-  const [sk, sw] = semaforo(i); s1.append(el('p', null, 'Fase di oggi: ' + SEMA[sk][0] + ' — ' + sw + '.'));
+  // v2.7.7: un messaggio solo, poi soltanto le sedute in cui è cambiato qualcosa
+  const [sk] = semaforo(i), gg = k => fmtDs(T[k]);
+  let da = i; while (da > 0 && semaforo(da - 1)[0] === sk) da--;
+  const s1 = sec('Oggi in breve'), p1 = el('p', null, fmtDl(T[i]).trim() + ': ');
+  if (MYEQ < 100) p1.append('tieni in azioni il ', qPill(ad.q, fx(mine(i)) + '%'), ' del portafoglio (Consiglio ' + ad.q + '% × tua quota massima ' + MYEQ + '%). ');
+  else p1.append('tieni in azioni il ', qPill(ad.q), ' del portafoglio. ');
+  p1.append((ad.lc == null ? 'Nessuna variazione di quota nei dati. ' : ad.lc === i ? 'Cambiata oggi: ' + ad.lq0 + '% → ' + ad.lq1 + '%. ' : 'Quota invariata dal ' + gg(ad.lc) + ' (' + ad.lq0 + '% → ' + ad.lq1 + '%). ') + 'Fase «' + SEMA[sk][0] + '»' + (da === i ? ' da oggi.' : ' dal ' + gg(da) + '.'));
+  s1.append(p1);
   // grafico
   const s2 = sec('Seduta per seduta'), box = el('div', 'pf-chart'); s2.append(box);
   const leg = el('div', 'pf-leg'); leg.innerHTML = '<span><i class="pf-sw"></i>quota consigliata (sul 100% azionario)</span><span><i class="pf-sw me"></i>per il tuo portafoglio (quota massima ' + MYEQ + '%)</span><span><i class="pf-sw frz"></i>aumenti sospesi dopo uno shock forte</span><span><i class="pf-dot" style="background:var(--risk)"></i>Proteggi <i class="pf-dot" style="background:var(--sky)"></i>Neutro <i class="pf-dot" style="background:var(--ok)"></i>Rientro</span>'; s2.append(leg);
-  // tabella
-  const s3 = sec('Cosa è successo'), tw = el('div', 'tbl-wrap'), tb = el('table', 'pf-tab'); tw.append(tb); s3.append(tw);
-  tb.innerHTML = '<thead><tr><th>Seduta</th><th class="r">Quota</th><th class="r">Per te</th><th>Azione</th><th>Indicazione e motivo</th></tr></thead>';
-  const tbo = el('tbody'); tb.append(tbo);
-  for (let k = i; k >= a; k--) { const v = pc(k), d = k > 0 ? v - pc(k - 1) : 0, av = adviceAt(k), [ck, cw] = semaforo(k), tr = el('tr');
-    if (d) tr.className = 'chg';
-    const tq = el('td', 'r mono'), dq = el('b', null, v + '%'); dq.style.color = css(LVCOL[quotaLv(v / 100)]); tq.append(dq);
-    const ti = el('td'), bi = el('b', null, SEMA[ck][0]); bi.style.color = css(SEMA[ck][1]); ti.append(bi, ' · ' + cw + (d ? '. Modello: ' + AV.why[k] : '') + '.');
-    tr.append(el('td', 'mono', fmtDl(T[k]).trim()), tq, el('td', 'r mono', fx(mine(k)) + '%'), el('td', null, ADV[av.k][0] + (d ? ' (' + (d > 0 ? '+' : '') + d + ')' : '')), ti); tbo.append(tr); }
+  // solo i cambiamenti di quota, di fase o di sospensione degli aumenti
+  const s3 = sec('Cosa è cambiato'), ul = el('ul', 'pf-chg'); s3.append(ul);
+  const motivo = (k, d) => { const o = [];
+    if (AV.reg[k] !== AV.reg[k - 1]) o.push({BULL_CONFIRMED: 'tendenza tornata positiva', FRAGILE: 'tendenza sostenuta da pochi titoli', BEAR_STRESS: 'mercato in fase negativa', EARLY_RECOVERY: 'inizio di ripresa'}[AV.reg[k]]);
+    if (QF.st[k] !== QF.st[k - 1]) o.push({riduzione: 'segnali di debolezza confermati', allerta: 'primi segnali di debolezza', rientro: 'allerta rientrata', normale: 'allarme finito', dati: 'dati mancanti'}[QF.st[k]]);
+    if (!!AV.frz[k] !== !!AV.frz[k - 1]) o.push(AV.frz[k] ? 'shock di mercato, aumenti sospesi' : 'aumenti di nuovo possibili');
+    if (d && Math.abs(AV.vm[k] - AV.vm[k - 1]) >= 0.03 && (AV.vm[k] < AV.vm[k - 1]) === (d < 0)) o.push(d < 0 ? 'oscillazioni più forti' : 'oscillazioni più calme');
+    return o.length ? o.join(', ') : d < 0 ? 'riduzione graduale' : d > 0 ? 'risalita graduale' : ''; };
+  for (let k = i; k >= a && k > 0; k--) { const v = pc(k), d = v - pc(k - 1), f = semaforo(k)[0], f0 = semaforo(k - 1)[0];
+    if (!d && f === f0 && !!AV.frz[k] === !!AV.frz[k - 1]) continue;
+    const li = el('li'), parti = [];
+    li.append(el('b', 'mono', gg(k)), ' · ');
+    if (d) parti.push('quota ' + pc(k - 1) + '% → ' + v + '%' + (MYEQ < 100 ? ' (per te ' + fx(mine(k - 1)) + '% → ' + fx(mine(k)) + '%)' : ''));
+    if (f !== f0) parti.push('fase ' + SEMA[f0][0] + ' → ' + SEMA[f][0]);
+    const m = motivo(k, d); li.append(parti.join(', ') + (parti.length && m ? ': ' : '') + m + '.'); ul.append(li); }
+  if (!ul.children.length) ul.append(el('li', null, 'Nessun cambiamento nel periodo.'));
   const s4 = sec('Come si legge');
-  ['Ogni barra è una seduta di Wall Street. L\'altezza è la quota consigliata dal modello con il tuo profilo, su un portafoglio tutto azionario; il numero sopra compare quando la quota cambia. Il segno scuro dentro la barra è la parte che spetta al tuo portafoglio, cioè quota massima × quota consigliata.',
-   'L\'azione (Riduci, Mantieni, Aumenta…) confronta ogni seduta con la precedente: compare solo il giorno in cui la quota cambia. Se non guardi la pagina tutti i giorni, confronta la quota di oggi con quella che hai davvero in portafoglio.',
-   'Le barre a righe oblique sono le sedute con gli aumenti sospesi dopo uno shock forte (al massimo ' + PROF[PRF.k].base.shCap + ' sedute dal primo shock con il tuo profilo): la quota può scendere ma non salire. Il pallino sotto ogni barra è l\'indicazione di quella seduta.',
-   'È un\'indicazione generale da interpretare, non un consiglio personalizzato: non considera tasse, costi e la tua situazione.'].forEach(t => s4.append(el('p', null, t)));
+  ['Ogni barra è una seduta: l\'altezza è la quota del Consiglio, il segno scuro la parte del tuo portafoglio, il pallino la fase. Le righe oblique indicano aumenti sospesi dopo uno shock forte.',
+   'Indicazione generale da interpretare, non un consiglio personalizzato.'].forEach(t => s4.append(el('p', null, t)));
   if (typeof dlg.showModal === 'function' && !dlg.open) dlg.showModal(); else dlg.setAttribute('open', '');
   // disegno dopo l'apertura, quando la larghezza è nota
   const W = Math.max(300, box.clientWidth || 600), H = 210, mL = 30, mR = 6, mT = 18, mB = 40, n = i - a + 1, bw = (W - mL - mR) / n;
