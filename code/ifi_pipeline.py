@@ -704,16 +704,18 @@ def build_report(f, P, C, today=None, live=False):
                           hist_target=tgt_name or 'l\'S&P 500', area=area, **(extra or {})))
 
     # 1 modello di rischio della dashboard
-    ifi = P['IFI']
+    # stesso indice mostrato in testa alla pagina (pesi standard): fragilità e stress peso 1, «Grandi investitori» (CFTC) peso 0,5
+    gi = P[[c for c in ('cot_am', 'cot_lev') if c in P]].mean(axis=1)
+    w_gi = gi.notna() * 0.5
+    ifi = ((P['FRAG'] + P['STRS'] + gi.fillna(0) * w_gi) / (2 + w_gi)).where(P['FRAG'].notna() & P['STRS'].notna())
     def f_risk(d):
         v = _at(ifi, d); mm = ifi[(ifi.index >= pd.Timestamp(d.year, d.month, 1)) & (ifi.index <= d)].mean()
         st = 0 if v < 40 else 1 if v < 55 else 2 if v < 70 else 3
-        exp = 0 if (v >= 70 or _at(f['trend_down'], d) == 1) else 100
-        return st, _f(v, 0) + '/100', f'Indice di rischio {"oggi" if live else "a fine mese"} {_f(v, 0)} (media del mese {_f(mm, 0)}). La regola della dashboard indicava un\'esposizione azionaria del {exp}%.'
+        return st, _f(v, 0) + '/100', f'Indice di rischio {"oggi" if live else "a fine mese"} {_f(v, 0)} (media del mese {_f(mm, 0)}). È lo stesso numero mostrato in alto nella pagina (pesi standard). La quota in azioni indicata è nel riquadro Consiglio.'
     card('rischio', 'Azioni', 'Modello di rischio della dashboard', f_risk,
          _series(me, [('Indice di rischio', ifi, 'main')], ref=[{'y': 70, 'label': 'soglia 70'}, {'y': 55, 'label': '55'}], ymin=0, ymax=100),
-         'È l\'indice di questa dashboard: fragilità interna del mercato più stress (volatilità, credito, tassi), da 0 a 100.',
-         'Verde sotto 40, giallo 40–54, arancione 55–69, rosso da 70 (la soglia oltre cui la regola va in difesa).')
+         'È l\'indice di questa dashboard: fragilità interna del mercato più stress (volatilità, credito, tassi), più le posizioni dei grandi investitori con peso ridotto, da 0 a 100.',
+         'Verde sotto 40, giallo 40–54, arancione 55–69, rosso da 70.')
 
     # 2 azioni contro obbligazioni
     r_eb = px('SPY') / px('TLT')
