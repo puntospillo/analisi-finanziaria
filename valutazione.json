@@ -182,7 +182,7 @@
    ]
   }
  ],
- "idee_premessa": "Logica d’insieme: rischio elevato (62) e tendenza negativa. Preferenza per qualità, difesa e diversificazione: pesi uguali, reti regolate, sanità, consumi poco ciclici, difesa e obbligazioni a breve. Evitare di aumentare i semiconduttori in ETF concentrati. Le opportunità ad alto rischio sono scommesse su una piccola parte del capitale. Tutte le idee sono da approfondire.",
+ "idee_premessa": "Logica d’insieme: rischio elevato (62) e tendenza negativa. Prevalgono qualità, difesa e diversificazione: consumi poco ciclici, sanità, reti, gas industriali, fondi a pesi uguali o a bassa oscillazione e titoli di Stato brevi. Le opportunità ad alto rischio sono scommesse su una piccola parte del capitale. Nessuna idea «da evitare» oggi: la voce fissa sui semiconduttori è stata tolta. Tutte le idee sono da approfondire.",
  "idee": [
   {
    "categoria": "azione",
@@ -190,170 +190,14 @@
    "nome": "Coca-Cola",
    "ticker": "KO",
    "direzione": "interessante",
-   "tesi": "Bevande, consumi poco ciclici. Terzo trimestre: ricavi organici +7%, volumi +5%, utile per azione comparabile 0,91 $ (+11%). Guida annuale alzata. Da approfondire.",
-   "perche_ora": "Il titolo è fermo (−0,1%) nel giorno in cui scendono tutti gli undici settori dell’S&P 500.",
-   "rischi": "Cambio, costi delle materie prime, valutazione da consumi difensivi.",
+   "tesi": "Bevande, consumi poco ciclici. Terzo trimestre: ricavi +7%, volumi +5%, utile per azione comparabile 0,91 $ (+11%). Guida 2026: utile per azione almeno +11%. Da approfondire.",
+   "perche_ora": "Titolo fermo negli ultimi giorni di calo generale e solo 6% sotto il massimo annuo.",
+   "rischi": "Contenzioso fiscale USA: passività potenziale di circa 14 miliardi $ (10-Q), sentenza d'appello attesa; cambio.",
    "orizzonte": "12-24 mesi",
-   "prezzo_rif": "93,33 $ (Yahoo Finance, 15/12/2026)",
-   "fonte": "Coca-Cola, comunicato 3° trimestre (Yahoo Finance)",
-   "url": "https://finance.yahoo.com/markets/stocks/articles/coca-cola-reports-third-quarter-105500863.html",
-   "data": "2026-10-27"
-  },
-  {
-   "categoria": "azione",
-   "mercato": "Spagna",
-   "nome": "Iberdrola (Spagna)",
-   "ticker": "IBE.MC",
-   "direzione": "interessante",
-   "tesi": "Utility elettrica e reti. Nei primi nove mesi 2026 utile netto 5,8 miliardi € (+10%), investimenti 10,1 miliardi (+13%), acconto sul dividendo 0,275 € (+8,7%). Attesa per l’anno una crescita dell’utile rettificato di almeno il 10%. Da approfondire.",
-   "perche_ora": "Crescita trainata dalle reti; il titolo tiene (+0,3% il 15/12) vicino al massimo annuo.",
-   "rischi": "Sensibile ai tassi; regolazione; prezzo vicino ai massimi, quindi poco sconto.",
-   "orizzonte": "12-24 mesi",
-   "prezzo_rif": "23,36 € (Yahoo Finance, 15/12/2026)",
-   "fonte": "Radiocor (Borsa Italiana)",
-   "url": "https://www.borsaitaliana.it/borsa/notizie/radiocor/finanza/dettaglio/iberdrola-10-utile-netto-9-mesi-a-58-mld-rivede-al-rialzo-target-2026-nRC_21102026_0923_191156459.html",
-   "data": "2026-10-21"
-  },
-  {
-   "categoria": "azione",
-   "mercato": "Germania",
-   "nome": "Deutsche Telekom (Germania)",
-   "ticker": "DTE.DE",
-   "direzione": "interessante",
-   "tesi": "Telecomunicazioni, con ricavi ricorrenti. Terzo trimestre: ricavi 31,1 miliardi € (+5,5% organico), margine operativo rettificato 12,2 miliardi (+8% organico). Guida 2026 alzata; dividendo proposto 1,10 € (+10%) e riacquisto di azioni fino a 2 miliardi nel 2027. Da approfondire.",
-   "perche_ora": "Nome nuovo. Titolo a 27,18 €, circa 20% sotto il massimo annuo ma +0,7% nell'ultimo mese, in un mercato in calo.",
-   "rischi": "Forte peso di T-Mobile US (quindi del dollaro); debito elevato, sensibile ai tassi.",
-   "orizzonte": "12-24 mesi",
-   "prezzo_rif": "27,18 € (Yahoo Finance, 15/12/2026)",
-   "fonte": "Deutsche Telekom, comunicato",
-   "url": "https://www.telekom.com/en/newsroom/latest-updates/media-information/2026/11/more-growth-raised-guidance-record-dividend",
-   "data": "2026-11-05"
-  },
-  {
-   "categoria": "azione",
-   "mercato": "Italia",
-   "nome": "UniCredit",
-   "ticker": "UCG.MI",
-   "direzione": "interessante",
-   "tesi": "Banca europea sensibile ai tassi; S&P ha alzato il rating ad A il 14/12. Da approfondire.",
-   "perche_ora": "Il 15/12 cede l’1,6%, meno di Intesa (−2,4%), mentre lo spread BTP-Bund scende a 101 punti.",
-   "rischi": "Vendite sulle banche e sul credito negli USA; integrazione di Commerzbank; calo dei tassi nel 2027.",
-   "orizzonte": "12 mesi",
-   "prezzo_rif": "77,14 € (Yahoo Finance, 15/12/2026)",
-   "fonte": "Economia Notizie",
-   "url": "https://www.economianotizie.com/2026/12/borsa-piazza-affari-chiude-in-rosso_01757099405.html",
-   "data": "2026-12-15"
-  },
-  {
-   "categoria": "azione",
-   "mercato": "Italia",
-   "nome": "Eni",
-   "ticker": "ENI.MI",
-   "direzione": "interessante",
-   "tesi": "Energia integrata, esposta al petrolio nei due sensi. Da approfondire.",
-   "perche_ora": "Il 15/12 cede il 2,8% con il Brent a 81,90 $ (−3,4%, Yahoo Finance). Restano gli allarmi sugli attacchi presso lo Stretto di Hormuz.",
-   "rischi": "Nuovi cali del greggio, domanda debole, rischio geopolitico.",
-   "orizzonte": "12 mesi",
-   "prezzo_rif": "22,66 € (Yahoo Finance, 15/12/2026)",
-   "fonte": "Economia Notizie; The Company Chronicle",
-   "url": "https://www.economianotizie.com/2026/12/borsa-piazza-affari-chiude-in-rosso_01757099405.html",
-   "data": "2026-12-15"
-  },
-  {
-   "categoria": "etf",
-   "mercato": "Europa",
-   "nome": "iShares STOXX Europe 600 Banks UCITS ETF (DE)",
-   "ticker": "EXV1 (Xetra)",
-   "direzione": "interessante",
-   "tesi": "Paniere di banche europee. Da approfondire, sapendo che il settore è tra quelli sotto pressione.",
-   "perche_ora": "Santander prevede di superare gli obiettivi di utile 2026, ma Crédit Agricole svaluta Leasys e le banche italiane scendono.",
-   "rischi": "Contagio dal credito USA, rallentamento, calo dei tassi.",
-   "orizzonte": "12 mesi",
-   "prezzo_rif": "35,98 € (Yahoo Finance, 15/12/2026)",
-   "fonte": "Teleborsa",
-   "url": "https://www.borsaitaliana.it/borsa/notizie/teleborsa/finanza/banco-santander-prevede-di-superare-i-target-di-profitto-per-quest-anno-245_2026-12-15_TLB.html?lang=it",
-   "data": "2026-12-15"
-  },
-  {
-   "categoria": "materia prima",
-   "mercato": "Globale",
-   "nome": "Oro fisico tramite ETC — iShares Physical Gold ETC",
-   "ticker": "SGLN (Borsa Italiana)",
-   "direzione": "interessante",
-   "tesi": "Protezione di portafoglio, non fonte di reddito. Il future è a circa 3.725 $, circa 30% sotto il massimo annuo. Da approfondire.",
-   "perche_ora": "Il 15/12 sale dell’1% mentre le azioni scendono. Segnale contrario: la banca centrale australiana ha venduto circa 36 tonnellate tra settembre e dicembre.",
-   "rischi": "Tassi reali alti, dollaro forte, vendite di banche centrali.",
-   "orizzonte": "Lungo periodo",
-   "prezzo_rif": "oro future 3.724,90 $/oncia",
-   "fonte": "Scenari Economici; Yahoo Finance",
-   "url": "https://scenarieconomici.it/clamoroso-in-australia-la-banca-centrale-vende-meta-del-suo-oro-nel-pieno-del-crollo/",
-   "data": "2026-12-15"
-  },
-  {
-   "categoria": "etf",
-   "mercato": "Globale",
-   "nome": "Semiconduttori — es. VanEck Semiconductor UCITS ETF",
-   "ticker": "SMH (Borsa Italiana)",
-   "direzione": "da evitare",
-   "tesi": "Panieri concentrati sui chip, con Nvidia molto pesante. Da non aumentare in questa fase.",
-   "perche_ora": "Il 15/12 Nvidia −3,6% con consegne in Cina sospese e vendite sugli ETF dei semiconduttori (Milano Finanza).",
-   "rischi": "Guida di Micron (17/12) migliore delle attese o regole meno dure possono far rimbalzare il settore.",
-   "orizzonte": "3-6 mesi",
-   "prezzo_rif": "73,77 € (Yahoo Finance, 15/12/2026)",
-   "fonte": "Milano Finanza",
-   "url": "https://www.milanofinanza.it/investimenti-trading/difesa-in-rialzo-semiconduttori-in-calo-202612151629272167",
-   "data": "2026-12-15"
-  },
-  {
-   "categoria": "azione",
-   "mercato": "Italia",
-   "nome": "Terna",
-   "ticker": "TRN.MI",
-   "direzione": "interessante",
-   "tesi": "Rete di trasmissione elettrica, attività regolata. Primi nove mesi 2026: ricavi 3.114,6 milioni di euro (+8,1%), EBITDA 2.172 milioni (+7,2%), utile netto 857,2 milioni (+0,5%), investimenti record per il periodo a 2.353,1 milioni (+12,7%). Debito finanziario netto sceso a 12.071 milioni da 13.000 di fine 2025. Guida 2026 confermata (utile netto 1,12 miliardi). Da approfondire.",
-   "catalizzatori": "Nuovo piano industriale atteso nel 2027; dividendo (acconto 2026 di 11,92 centesimi).",
-   "perche_ora": "Attività poco legata al ciclo dell'IA e ai prezzi del petrolio, in una settimana di forti vendite sui titoli tecnologici. HSBC (18/11) conferma «Buy» con obiettivo 10,70 € (da 11 €); Jefferies (3/8) «Hold» a 10,90 € (singoli broker, non consenso).",
-   "rischi": "Tassi in salita: la Fed indica altri due rialzi nel 2027 e le utility regolate sono sensibili al costo del denaro; utile quasi fermo (+0,5%) con aliquota fiscale al 31,4% (IRAP +2 punti); debito elevato.",
-   "orizzonte": "12 mesi",
-   "link": "https://finance.yahoo.com/quote/TRN.MI",
-   "link_sito": "Yahoo Finance",
-   "prezzo_rif": "9,36 € (Yahoo Finance, 15/12/2026)",
-   "fonte": "Teleborsa (9 mesi, 12/11)",
-   "url": "https://www.borsaitaliana.it/borsa/notizie/teleborsa/finanza/terna-9-mesi-in-crescita-con-investimenti-record-a-235-miliardi-acconto-su-dividendo-a-1192-centesimi-125_2026-11-12_TLB.html?lang=it",
-   "data": "2026-11-12"
-  },
-  {
-   "categoria": "azione",
-   "mercato": "Italia",
-   "nome": "Snam",
-   "ticker": "SRG.MI",
-   "direzione": "interessante",
-   "tesi": "Rete del gas, attività regolata. Primi nove mesi 2026: ricavi 3.043 milioni di euro (+8,7%), EBITDA adjusted 2.402 milioni (+8,1%), utile netto adjusted 1.111 milioni (+0,5%). Guida 2026 confermata (EBITDA adjusted sopra 3,1 miliardi, utile netto adjusted sopra 1,45 miliardi). Acconto sul dividendo 0,1257 € (+4%). Da approfondire.",
-   "catalizzatori": "Conferma della guida a fine anno; dividendo con pagamento il 20/1/2027; investimenti in rete e rigassificazione (acquisizione OLT).",
-   "perche_ora": "Business regolato con flussi stabili in una fase di forte volatilità. Barclays (3/12) alza l'obiettivo a 6,40 € da 5,40 € con giudizio «Equal Weight»; HSBC (18/11) «Hold» a 6,50 € (singoli broker, non consenso).",
-   "rischi": "Debito netto in aumento (18.328 milioni, +819 dal 31/12/2025) e oneri finanziari adjusted +16,5%; sensibilità ai tassi in salita; giudizi degli analisti neutrali.",
-   "orizzonte": "12 mesi",
-   "link": "https://finance.yahoo.com/quote/SRG.MI",
-   "link_sito": "Yahoo Finance",
-   "prezzo_rif": "5,98 € (Yahoo Finance, 15/12/2026)",
-   "fonte": "Teleborsa (Barclays, 3/12)",
-   "url": "https://www.borsaitaliana.it/borsa/notizie/teleborsa/finanza/snam-barclays-incrementa-target-price-e-conferma-equal-weight-79_2026-12-03_TLB.html?lang=it",
-   "data": "2026-12-03"
-  },
-  {
-   "categoria": "azione",
-   "mercato": "Italia",
-   "nome": "Leonardo",
-   "ticker": "LDO.MI",
-   "direzione": "interessante",
-   "tesi": "Difesa e aerospazio, settore legato ai bilanci pubblici. Da approfondire.",
-   "perche_ora": "Il 15/12 sale dell’1,8% mentre il Ftse Mib perde l’1,16% e gli ETF sulla difesa salgono.",
-   "rischi": "Titolo già +14% in un mese (Yahoo Finance); costi dell’operazione Avio; scelte di spesa dei governi.",
-   "orizzonte": "12 mesi",
-   "prezzo_rif": "57,48 € (Yahoo Finance, 15/12/2026)",
-   "fonte": "Economia Notizie; Milano Finanza",
-   "url": "https://www.economianotizie.com/2026/12/borsa-piazza-affari-chiude-in-rosso_01757099405.html",
-   "data": "2026-12-15"
+   "fonte": "Coca-Cola, 3° trimestre (27/10) e 10-Q",
+   "url": "https://www.morningstar.com/news/business-wire/20261027108554/coca-cola-reports-third-quarter-2026-results-and-raises-full-year-guidance",
+   "data": "2026-10-27",
+   "prezzo_rif": "93,33 $ (Yahoo Finance, 15/12/2026)"
   },
   {
    "categoria": "azione",
@@ -361,32 +205,140 @@
    "nome": "Johnson & Johnson",
    "ticker": "JNJ",
    "direzione": "interessante",
-   "tesi": "Farmaci e dispositivi medici. Per il 2027 prevede vendite operative +5–6% e utile rettificato per azione 10,90–11,10 $ (+7,8% al punto medio), con circa 1,43 $ di diluizione da operazioni recenti. Per il 2026–2032 indica vendite +7–9% l'anno. Da approfondire.",
-   "perche_ora": "Giornata degli investitori l'8/12: la guida 2027 è sotto il consenso di 11,52 $ citato da Milano Finanza; il titolo ha chiuso quasi invariato.",
-   "rischi": "Diluizione delle acquisizioni, cambio sfavorevole, cause sul talco; valutazione non verificata.",
-   "orizzonte": "12 mesi",
-   "prezzo_rif": "255,67 $ (Yahoo Finance, 15/12/2026)",
-   "fonte": "Johnson & Johnson (SEC)",
-   "url": "https://www.sec.gov/Archives/edgar/data/0000200406/000020040626000207/a2026ebrpressrelease1282.htm",
-   "data": "2026-12-08"
+   "tesi": "Farmaci e dispositivi medici. Terzo trimestre: vendite 25,4 miliardi $ (+5,9%); guida 2026 di utile per azione alzata a 11,05-11,15 $. L'11/12 nuove approvazioni FDA nel mieloma. Da approfondire.",
+   "perche_ora": "Sanità poco legata al ciclo, ma il titolo ha perso circa il 10% in un mese.",
+   "rischi": "Accordo sul talco da 5,5 miliardi: al 20/10 adesioni 87,5% contro il 95% richiesto (verifica il 22/12). Le acquisizioni riducono l'utile 2027 di 1,36 $ per azione.",
+   "orizzonte": "12-24 mesi",
+   "fonte": "J&J, 8-K del 3° trimestre",
+   "url": "https://www.sec.gov/Archives/edgar/data/0000200406/000020040626000189/a2026q3exhibit991.htm",
+   "data": "2026-10-13",
+   "prezzo_rif": "255,67 $ (Yahoo Finance, 15/12/2026)"
+  },
+  {
+   "categoria": "azione",
+   "mercato": "Europa",
+   "nome": "Iberdrola (Spagna)",
+   "ticker": "IBE.MC",
+   "direzione": "interessante",
+   "tesi": "Utility elettrica e reti. Nei primi nove mesi 2026 utile netto 5,8 miliardi € (+10%); guida per l'anno di utile rettificato almeno +10%. Acconto sul dividendo 0,275 € (pagamento 1/2/2027). Da approfondire.",
+   "perche_ora": "Il titolo è al 2% dal massimo annuo mentre il mercato scende: ha retto, ma lo sconto è minimo.",
+   "rischi": "Debito netto 3,4 volte l'utile operativo, oneri finanziari in forte aumento, regolazione.",
+   "orizzonte": "12-24 mesi",
+   "fonte": "Investing.com (risultati 9 mesi)",
+   "url": "https://www.investing.com/news/earnings/iberdrola-lifts-2026-profit-outlook-as-ninemonth-net-profit-rises-10-4961864",
+   "data": "2026-10-21",
+   "prezzo_rif": "23,36 € (Yahoo Finance, 15/12/2026)"
+  },
+  {
+   "categoria": "azione",
+   "mercato": "Europa",
+   "nome": "Deutsche Telekom (Germania)",
+   "ticker": "DTE.DE",
+   "direzione": "interessante",
+   "tesi": "Telecomunicazioni con ricavi ricorrenti. Terzo trimestre: margine operativo rettificato 12,2 miliardi (+8% organico), guida 2026 alzata a circa 47,6 miliardi; dividendo proposto 1,10 € (+10%) e riacquisti fino a 2 miliardi nel 2027. Da approfondire.",
+   "perche_ora": "I conti reggono e il titolo è salito in un mese; resta circa 20% sotto il massimo annuo.",
+   "rischi": "Ipotesi di fusione totale con T-Mobile US (solo indiscrezioni): renderebbe il titolo meno difensivo. Debito e dollaro.",
+   "orizzonte": "12-24 mesi",
+   "fonte": "Deutsche Telekom, comunicato 3° trimestre",
+   "url": "https://www.telekom.com/en/newsroom/latest-updates/media-information/2026/11/more-growth-raised-guidance-record-dividend",
+   "data": "2026-11-05",
+   "prezzo_rif": "27,18 € (Yahoo Finance, 15/12/2026)"
+  },
+  {
+   "categoria": "azione",
+   "mercato": "Europa",
+   "nome": "Air Liquide (Francia)",
+   "ticker": "AI.PA",
+   "direzione": "interessante",
+   "tesi": "Gas industriali, contratti di lungo periodo. Terzo trimestre: ricavi 7.259 milioni € (+3% comparabile); confermati +1 punto di margine nel 2026 e nel 2027, portafoglio ordini record 6,2 miliardi, riacquisti per 4 miliardi fino al 2028. Da approfondire.",
+   "perche_ora": "Nome nuovo, difensivo di qualità: è circa 5% sotto il massimo annuo mentre il mercato è in calo.",
+   "rischi": "Debito netto salito a 13,5 miliardi (da 8,4), domanda industriale debole in Europa; prezzo poco scontato (dividendo e P/E non verificati).",
+   "orizzonte": "12-24 mesi",
+   "fonte": "Air Liquide, comunicato 3° trimestre",
+   "url": "https://www.airliquide.com/sites/airliquide.com/files/2026-10/air-liquide-pr-q3-2026-air-liquide-accelerates-driven-by-sales-growth-and-the-launch-of-its-strategic-plan.pdf",
+   "data": "2026-10-29",
+   "prezzo_rif": "184,58 € (Yahoo Finance, 15/12/2026)"
+  },
+  {
+   "categoria": "azione",
+   "mercato": "Italia",
+   "nome": "UniCredit",
+   "ticker": "UCG.MI",
+   "direzione": "interessante",
+   "tesi": "Banca europea. Terzo trimestre: utile 3,26 miliardi (+23,8%), capitale (CET1) 15%. L'11/12 ha superato il 50% dei voti di Commerzbank; il 14/12 S&P ha alzato il rating ad A. Obiettivo medio degli analisti 102 € (Bloomberg, 14/12). Da approfondire.",
+   "perche_ora": "Passo decisivo su Commerzbank; assemblea il 4/2/2027.",
+   "rischi": "Integrazione e governance di Commerzbank, vendite sul settore bancario, tassi.",
+   "orizzonte": "12-24 mesi",
+   "fonte": "Milano Finanza (Commerzbank oltre il 50%)",
+   "url": "https://www.milanofinanza.it/news/unicredit-supera-il-50-dei-diritti-di-voto-di-commerzbank-orcel-prepara-il-cambio-della-guardia-ai-vertici-202612111130212448",
+   "data": "2026-12-11",
+   "prezzo_rif": "77,14 € (Yahoo Finance, 15/12/2026)"
+  },
+  {
+   "categoria": "azione",
+   "mercato": "Italia",
+   "nome": "Eni",
+   "ticker": "ENI.MI",
+   "direzione": "interessante",
+   "tesi": "Energia integrata. Terzo trimestre: utile rettificato 2,8 miliardi, riacquisti 3,8 miliardi, debito netto 6,7 miliardi; dividendo straordinario di 0,46 € pagato il 9/12. Da approfondire, ma più debole di prima per il petrolio.",
+   "perche_ora": "Il titolo perde circa 13% in un mese insieme al greggio: è un'idea indebolita.",
+   "rischi": "Nuovi cali del Brent; gli obiettivi degli analisti (media 28,3 €) sono precedenti al calo.",
+   "orizzonte": "12-24 mesi",
+   "fonte": "Investing.com (risultati 3° trimestre)",
+   "url": "https://it.investing.com/news/stock-market-news/eni-dividendo-straordinario-e-rialzo-delle-attese-per-il-2026-3602819",
+   "data": "2026-10-23",
+   "prezzo_rif": "22,66 € (Yahoo Finance, 15/12/2026)"
+  },
+  {
+   "categoria": "azione",
+   "mercato": "Italia",
+   "nome": "Leonardo",
+   "ticker": "LDO.MI",
+   "direzione": "interessante",
+   "tesi": "Difesa e aerospazio. Nove mesi: ordini 23,3 miliardi (+28%), portafoglio 60,4 miliardi. Il 15/12: quota in Avio fino al 29,9% e trattative per un'azienda di droni. Morgan Stanley 75 € (15/12), media analisti 66,3 € (14/12). Da approfondire.",
+   "perche_ora": "Il 15/12 sale mentre il Ftse Mib scende; giornata con gli investitori il 4/3/2027.",
+   "rischi": "Titolo già +15% in un mese; spesa per la difesa e scelte politiche nel 2027.",
+   "orizzonte": "12-24 mesi",
+   "fonte": "Leonardo, risultati 9 mesi; Milano Finanza (15/12)",
+   "url": "https://www.milanofinanza.it/news/leonardo-perche-morgan-stanley-scommette-sul-titolo-in-vista-del-capital-markets-day-del-4-marzo-202612151521209755",
+   "data": "2026-12-15",
+   "prezzo_rif": "57,48 € (Yahoo Finance, 15/12/2026)"
   },
   {
    "categoria": "etf",
    "mercato": "USA",
    "nome": "Xtrackers S&P 500 Equal Weight UCITS ETF 1C",
    "ticker": "XDEW (Borsa Italiana)",
-   "isin": "IE00BLNMYC90",
    "direzione": "interessante",
-   "tesi": "Investe nei 500 titoli dell'S&P 500 con lo stesso peso (circa 0,2% ciascuno): riduce la dipendenza dai primi 10 titoli, che oggi pesano il 38% dell'indice tradizionale. Costo 0,15% annuo.",
-   "perche_ora": "Con l'S&P 500 −11,8% dal massimo, i pesi uguali riducono la dipendenza dai titoli giganti (deduzione).",
-   "rischi": "Se i grandi tecnologici tornano a guidare, rende meno dell'indice tradizionale. Più esposto a società medie e cicliche e al cambio. Scende comunque con il mercato: il 15/12 sono calati tutti i settori e solo il 44% dei titoli è sopra la media a 200 giorni.",
-   "orizzonte": "6–12 mesi",
+   "tesi": "I 500 titoli dell'S&P 500 con lo stesso peso: i primi 10 valgono circa il 3% del fondo. Costo 0,15% annuo, 12,4 miliardi € di patrimonio. Da approfondire.",
+   "perche_ora": "Riduce la dipendenza dai titoli giganti della tecnologia, ora sotto pressione.",
+   "rischi": "Scende comunque con la borsa americana; cambio dollaro; rende meno se tornano a guidare i grandi tecnologici.",
+   "orizzonte": "6-12 mesi",
+   "fonte": "justETF",
+   "url": "https://www.justetf.com/en/etf-profile.html?isin=IE00BLNMYC90",
+   "data": "2026-12-15",
    "link": "https://www.justetf.com/it/etf-profile.html?isin=IE00BLNMYC90",
    "link_sito": "justETF",
-   "fonte": "Teleborsa (Wall Street, 20/11); dashboard",
-   "url": "https://www.borsaitaliana.it/borsa/notizie/teleborsa/commenti/wall-street-in-caduta-con-vendite-sul-settore-tech-175_2026-11-20_TLB.html?lang=it",
-   "data": "2026-11-20",
+   "isin": "IE00BLNMYC90",
    "prezzo_rif": "108,44 € (Yahoo Finance, 15/12/2026)"
+  },
+  {
+   "categoria": "etf",
+   "mercato": "Globale",
+   "nome": "iShares MSCI World Minimum Volatility UCITS ETF",
+   "ticker": "MVOL (Borsa Italiana)",
+   "direzione": "interessante",
+   "tesi": "296 azioni mondiali scelte per oscillare meno; primi 10 titoli circa 13%. Volatilità 8,7% a un anno, calo massimo storico −29%. Costo 0,30% annuo. Da approfondire.",
+   "perche_ora": "Nome nuovo: in fase negativa è un modo di restare in azioni con meno oscillazioni (solo 3% sotto il massimo annuo).",
+   "rischi": "Resta un fondo azionario: USA circa 64%, tecnologia 22%; nei rialzi forti rende meno.",
+   "orizzonte": "12-24 mesi",
+   "fonte": "justETF",
+   "url": "https://www.justetf.com/en/etf-profile.html?isin=IE00B8FHGS14",
+   "data": "2026-12-15",
+   "isin": "IE00B8FHGS14",
+   "link": "https://www.justetf.com/en/etf-profile.html?isin=IE00B8FHGS14",
+   "link_sito": "justETF",
+   "prezzo_rif": "72,19 € (Yahoo Finance, 15/12/2026)"
   },
   {
    "categoria": "obbligazioni",
@@ -394,15 +346,30 @@
    "nome": "Titoli di Stato euro a breve — iShares Euro Government Bond 1-3yr UCITS ETF",
    "ticker": "IBGS (Borsa Italiana)",
    "direzione": "interessante",
-   "tesi": "Titoli di Stato dell'area euro a 1–3 anni: poco sensibili ai tassi, utili come riserva. Costo 0,10% annuo.",
-   "perche_ora": "BCE in riunione il 17/12; lo spread BTP-Bund chiude a 101 punti il 15/12 (ANSA).",
-   "rischi": "Rendimento modesto rispetto all'inflazione; se i tassi scendono si perde il rialzo delle scadenze lunghe.",
-   "orizzonte": "3–6 mesi",
-   "prezzo_rif": "140,70 € (Yahoo Finance, 15/12/2026)",
-   "fonte": "ANSA",
-   "url": "https://www.ansa.it/sito/notizie/topnews/2026/12/08/lo-spread-btp-bund-chiude-in-calo-a-98-punti-base_3605ed73-5365-41c7-b749-6268438e5634.html",
-   "data": "2026-12-08",
-   "isin": "IE00B14X4Q57"
+   "tesi": "Titoli di Stato dell'area euro a 1-3 anni (Germania, Francia, Italia, Spagna), poco sensibili ai tassi. Costo 0,10% annuo. Utile come parcheggio della liquidità. Da approfondire.",
+   "perche_ora": "BCE il 17/12: atteso un rialzo del tasso sui depositi da 2,50% a 2,75%.",
+   "rischi": "Rendimento sotto l'inflazione (3,7% a novembre); rialzi oltre le attese.",
+   "orizzonte": "6-12 mesi",
+   "fonte": "RankiaPro (attesa BCE); justETF",
+   "url": "https://rankiapro.com/en/insights/ecb-preview-december-2026-hike/",
+   "data": "2026-12-15",
+   "isin": "IE00B14X4Q57",
+   "prezzo_rif": "140,70 € (Yahoo Finance, 15/12/2026)"
+  },
+  {
+   "categoria": "materia prima",
+   "mercato": "Globale",
+   "nome": "Oro fisico tramite ETC — iShares Physical Gold ETC",
+   "ticker": "SGLN (Borsa Italiana)",
+   "direzione": "interessante",
+   "tesi": "Protezione di portafoglio, non produce reddito. Costo 0,12% annuo. In questo calo non ha fatto da riparo: resta circa 30% sotto il massimo annuo. Idea indebolita, solo per una piccola quota.",
+   "perche_ora": "Attese di rialzo dei tassi e dollaro forte pesano; a novembre deflussi dai fondi sull'oro per 1,6 miliardi $, ma +40 miliardi da inizio anno.",
+   "rischi": "Tassi reali alti, dollaro forte, vendite di banche centrali.",
+   "orizzonte": "12-24 mesi",
+   "fonte": "World Gold Council; Eastern Herald",
+   "url": "https://www.gold.org/goldhub/research/gold-etfs-holdings-and-flows/2026/12",
+   "data": "2026-12-15",
+   "prezzo_rif": "oro future 3.724,90 $/oncia"
   },
   {
    "categoria": "azione",
@@ -410,44 +377,33 @@
    "nome": "Pfizer",
    "ticker": "PFE",
    "direzione": "opportunità rischiosa",
-   "tesi": "Farmaceutica. Guida 2027: ricavi 58-61 miliardi $ (62-64 nel 2026) e utile rettificato 2,70-2,90 $ per azione. Capitalizzazione circa 159 miliardi $ (Motley Fool, 15/12). «Sconto»: obiettivo medio di 28 analisti 30,22 $ (StockAnalysis, 20/11, prima della nuova guida) contro 26,59 $, circa +14%. P/E sull’utile 2027 centrale circa 9,5 (mio calcolo). Da approfondire.",
-   "perche_ora": "Il titolo cede il 4,9% il 15/12 sulla guida più debole.",
-   "rischi": "Perdita di esclusività (circa 5 miliardi $ nel 2027), tenuta del dividendo, obiettivi degli analisti da rivedere al ribasso.",
+   "tesi": "Farmaceutica. Il 15/12 guida 2027 sotto il 2026: ricavi 58-61 miliardi $ (62-64), utile rettificato 2,70-2,90 $ (2,95-3,05). Capitalizzazione circa 153 miliardi $. Da approfondire: idea indebolita.",
+   "perche_ora": "Calo del 4,9% il giorno della nuova guida.",
+   "rischi": "Perdita di brevetti (circa −5 miliardi $), dividendo, analisti che rivedono al ribasso.",
    "orizzonte": "18-36 mesi",
-   "prezzo_rif": "26,59 $ (Yahoo Finance, 15/12/2026)",
-   "fonte": "Pfizer, comunicato SEC",
+   "fonte": "SEC, comunicato del 15/12",
    "url": "https://www.sec.gov/Archives/edgar/data/0000078003/000007800326000139/pfe-12152026xexh99.htm",
-   "data": "2026-12-15"
+   "data": "2026-12-15",
+   "sottovalutazione": "Pareri di terzi: HSBC 35 $ (10/12, circa +32%), media di 28 analisti 29,26 $ (25/10, +10%). Entrambi precedono la nuova guida.",
+   "catalizzatori": "Risultati dei nuovi farmaci e conti del 4° trimestre.",
+   "prezzo_rif": "26,59 $ (Yahoo Finance, 15/12/2026)"
   },
   {
    "categoria": "azione",
-   "mercato": "Italia",
-   "nome": "Brunello Cucinelli",
-   "ticker": "BC.MI",
+   "mercato": "USA",
+   "nome": "Salesforce",
+   "ticker": "CRM",
    "direzione": "opportunità rischiosa",
-   "tesi": "Lusso. Ricavi nei primi nove mesi 1,12 miliardi € (+13,3% a cambi costanti), guida 2026 circa +12%. Capitalizzazione circa 6 miliardi € (MarketScreener, data non indicata). «Sconto»: obiettivo medio di 21 analisti 99,40 € (fine novembre) e Deutsche Bank 101 € (7/12) contro 79,06 €, circa +26%. Pareri di terzi; il P/E atteso 2026 circa 39 resta alto. Da approfondire.",
-   "perche_ora": "Il titolo cede il 3,8% il 15/12 ed è circa 23% sotto il massimo annuo.",
-   "rischi": "Multiplo elevato, domanda del lusso, cambio.",
+   "tesi": "Software per la gestione dei clienti. Capitalizzazione circa 128 miliardi $. Titolo circa 39% sotto il massimo annuo e −26% in un mese. Da approfondire.",
+   "perche_ora": "Nome nuovo. Forte svendita del software per i timori che l'IA ne riduca la domanda.",
+   "rischi": "Crescita attesa solo 8-10% nel trimestre in corso; il 3/12 UBS, Jefferies e Oppenheimer hanno tagliato gli obiettivi (222-230 $).",
    "orizzonte": "18-36 mesi",
-   "prezzo_rif": "79,06 € (Yahoo Finance, 15/12/2026)",
-   "fonte": "Teleborsa (Borsa Italiana); Investing.com",
-   "url": "https://www.borsaitaliana.it/borsa/notizie/teleborsa/finanza/brunello-cucinelli-deutsche-bank-alza-il-target-price-a-101-euro-89_2026-12-07_TLB.html",
-   "data": "2026-12-07"
-  },
-  {
-   "categoria": "azione",
-   "mercato": "Francia",
-   "nome": "LVMH (Francia)",
-   "ticker": "MC.PA",
-   "direzione": "opportunità rischiosa",
-   "tesi": "Leader del lusso, capitalizzazione circa 192 miliardi € (ABC Bourse, 13/12). «Sconto»: mediana degli obiettivi di 22 analisti 467,50 € (Ideal Investisseur, 14/12) contro 370,40 € del 15/12, circa +26%: è un'opinione di terzi, non una misura di valutazione. Da approfondire.",
-   "perche_ora": "Nome nuovo. Il 14/12 Barclays taglia il giudizio a neutrale e l'obiettivo da 470 a 410 €; il titolo è circa 43% sotto il massimo annuo.",
-   "rischi": "Domanda debole in Cina, pelletteria e moda; Barclays vede altri rischi sugli utili 2027.",
-   "orizzonte": "18-36 mesi",
-   "prezzo_rif": "370,40 € (Yahoo Finance, 15/12/2026)",
-   "fonte": "Boursorama (Zonebourse/AOF)",
-   "url": "https://www.boursorama.com/bourse/actualites/l-annee-noire-se-poursuit-pour-lvmh-barclays-abaisse-son-conseil-7676c29d9bea1adaaecfc019112b3245",
-   "data": "2026-12-14"
+   "fonte": "MarketBeat; 24/7 Wall St.",
+   "url": "https://www.marketbeat.com/instant-alerts/price-salesforce-nyse-crm-shares-down-2-whats-next-2026-12-15/",
+   "data": "2026-12-15",
+   "sottovalutazione": "Parere di terzi: obiettivo medio 256,14 $ (MarketBeat, 15/12), circa +59% su 161,10 $. Non è una misura di valutazione.",
+   "catalizzatori": "Conti e adozione dei prodotti di IA.",
+   "prezzo_rif": "161,10 $ (Yahoo Finance, 15/12/2026)"
   },
   {
    "categoria": "azione",
@@ -455,29 +411,86 @@
    "nome": "Netflix",
    "ticker": "NFLX",
    "direzione": "opportunità rischiosa",
-   "tesi": "Streaming. Terzo trimestre: ricavi 12,9 miliardi $ (+11,8%, contro +17,2% un anno prima). Capitalizzazione circa 254 miliardi $ (Motley Fool, 14/12). «Sconto»: obiettivo medio di 51 società 88,02 $ (MarketBeat, 10/12) contro 58,57 $ del 15/12, circa +50%: stima di analisti, non garanzia. Da approfondire.",
-   "perche_ora": "Nome nuovo. Il 14/12 −4,0%: diritti dei Mondiali 2030 e 2034 per circa 3,5-4 miliardi $ (indiscrezioni) e Jefferies che taglia l'obiettivo da 85 a 80 $. Circa 46% sotto il massimo annuo.",
-   "rischi": "Crescita in rallentamento, costo dei diritti sportivi, margini.",
-   "orizzonte": "12-24 mesi",
-   "prezzo_rif": "58,57 $ (Yahoo Finance, 15/12/2026)",
-   "fonte": "Motley Fool",
+   "tesi": "Streaming. Terzo trimestre: ricavi 12,87 miliardi $ (+11,9%), utile per azione 0,87 $ contro 0,82 atteso. Capitalizzazione circa 240 miliardi $. Da approfondire.",
+   "perche_ora": "Il 14-15/12 Jefferies taglia l'obiettivo da 85 a 80 $; si parla di diritti dei Mondiali 2030 e 2034 per 3,5-4 miliardi $ (non confermato).",
+   "rischi": "Crescita in rallentamento, costo dei diritti sportivi.",
+   "orizzonte": "18-36 mesi",
+   "fonte": "The Motley Fool (14/12); MarketBeat",
    "url": "https://www.fool.com/coverage/stock-market-today/2026/12/14/stock-market-today-dec-14-netflix-falls-on-analyst-price-target-cut-and-heavy-sports-rights-spending/",
-   "data": "2026-12-14"
+   "data": "2026-12-14",
+   "sottovalutazione": "Parere di terzi: obiettivo medio 87,60 $ (MarketBeat, 15/12, include stime di settembre e ottobre), circa +50% su 58,57 $.",
+   "catalizzatori": "Pubblicità e conti del 4° trimestre.",
+   "prezzo_rif": "58,57 $ (Yahoo Finance, 15/12/2026)"
   },
   {
    "categoria": "azione",
-   "mercato": "USA",
-   "nome": "Nike",
-   "ticker": "NKE",
+   "mercato": "Europa",
+   "nome": "LVMH (Francia)",
+   "ticker": "MC.PA",
    "direzione": "opportunità rischiosa",
-   "tesi": "Abbigliamento e calzature sportive. Primo trimestre fiscale 2027: utile per azione 0,48 $ contro 0,44 attesi, ricavi 11,21 miliardi contro 11,35; guida annuale con ricavi in calo. Da approfondire.",
-   "perche_ora": "Conti attesi il 17/12 (Chip Dispatch). Il titolo è a 33,80 $ (−2,1%), circa 50% sotto il massimo annuo (Yahoo Finance).",
-   "rischi": "Ricavi in calo, Cina, dazi: i conti possono deludere ancora.",
+   "tesi": "Lusso. Terzo trimestre: ricavi 18,5 miliardi € (+1% organico), moda e pelletteria −5%. Capitalizzazione circa 183 miliardi € (mia stima). Da approfondire: idea indebolita.",
+   "perche_ora": "Il 14-15/12 Barclays taglia il giudizio a neutrale; minimi da sei anni.",
+   "rischi": "Domanda del lusso, Cina, utili 2027 da rivedere.",
    "orizzonte": "18-36 mesi",
-   "prezzo_rif": "33,80 $ (Yahoo Finance, 15/12/2026)",
-   "fonte": "ADMISI (calendario)",
-   "url": "https://www.admisi.com/macroeconomics-the-week-ahead-14-18-december-2026/",
-   "data": "2026-12-14"
+   "fonte": "Option Finance (15/12)",
+   "url": "https://www.optionfinance.fr/info-financiere-en-continu/d/2026-12-15-toujours-pas-de-repit-pour-lvmh-qui-revient-a-des-plus-bas-de-six-ans.html",
+   "data": "2026-12-15",
+   "sottovalutazione": "Pareri di terzi: Barclays 410 € (+11% su 370,40 €), AlphaValue 442 € (+19%). Lo sconto si è ridotto con i tagli.",
+   "catalizzatori": "Ripresa di moda e pelletteria.",
+   "prezzo_rif": "370,40 € (Yahoo Finance, 15/12/2026)"
+  },
+  {
+   "categoria": "azione",
+   "mercato": "Europa",
+   "nome": "Vestas (Danimarca)",
+   "ticker": "VWS.CO",
+   "direzione": "opportunità rischiosa",
+   "tesi": "Turbine eoliche. Terzo trimestre: ricavi 5,7 miliardi € (+6%), portafoglio 78 miliardi; guida 2026 ricavi 20,5-21,5 miliardi. Nuovi ordini in Asia e Danimarca il 10 e 14/12. Capitalizzazione circa 150 miliardi di corone. Da approfondire.",
+   "perche_ora": "Il titolo è −20% in un mese dopo la rottura di una pala della turbina V236.",
+   "rischi": "Possibile difetto con costi elevati; margini.",
+   "orizzonte": "18-36 mesi",
+   "fonte": "Investing.com; MarketScreener",
+   "url": "https://www.marketscreener.com/news/deutsche-bank-lowers-its-price-target-for-vestas-to-dkk-180-205-reiterates-hold-ce7851d3d18ff424",
+   "data": "2026-12-08",
+   "sottovalutazione": "Pareri di terzi molto distanti: BofA 220 corone (2/12, +40%), Deutsche Bank 180 (8/12, +15%, giudizio tenere) su 156,60.",
+   "catalizzatori": "Ordini USA e chiarimenti sulla pala.",
+   "prezzo_rif": "156,60 DKK (Yahoo Finance, 15/12/2026)"
+  },
+  {
+   "categoria": "azione",
+   "mercato": "Europa",
+   "nome": "Adyen (Paesi Bassi)",
+   "ticker": "ADYEN.AS",
+   "direzione": "opportunità rischiosa",
+   "tesi": "Pagamenti per grandi aziende. Terzo trimestre: ricavi netti 738 milioni € (+23%), crescita 2026 confermata al 21-23%. Capitalizzazione 25,6 miliardi €. Da approfondire.",
+   "perche_ora": "Il co-fondatore lascia la guida il 31/12; voci di un interesse di acquisto non confermate.",
+   "rischi": "Margini incerti (rinuncia all'obiettivo di medio termine), titolo molto volatile.",
+   "orizzonte": "18-36 mesi",
+   "fonte": "Investing.com; StockAnalysis",
+   "url": "https://www.investing.com/news/transcripts/earnings-call-transcript-adyen-q3-2026-revenue-rises-23-as-growth-stays-steady-93CH-4977541",
+   "data": "2026-12-11",
+   "sottovalutazione": "Pareri di terzi: media di 35 analisti circa 1.215 € (11/12, +52% su 801,40 €); BMO 903 € (11/12, +13%).",
+   "catalizzatori": "Obiettivi 2027 a febbraio.",
+   "link": "https://finance.yahoo.com/quote/ADYEN.AS",
+   "link_sito": "Yahoo Finance",
+   "prezzo_rif": "801,40 € (Yahoo Finance, 15/12/2026)"
+  },
+  {
+   "categoria": "azione",
+   "mercato": "Italia",
+   "nome": "Brunello Cucinelli",
+   "ticker": "BC.MI",
+   "direzione": "opportunità rischiosa",
+   "tesi": "Lusso. Nove mesi: ricavi 1,12 miliardi € (+10%); guida circa +12% nel 2026 e +10% nel 2027. Capitalizzazione circa 6 miliardi €. Da approfondire.",
+   "perche_ora": "Il 15/12 −3,8%, peggiore del Ftse Mib; circa 23% sotto il massimo annuo.",
+   "rischi": "Multiplo ancora alto, lusso in svalutazione.",
+   "orizzonte": "18-36 mesi",
+   "fonte": "Borsa Italiana (Deutsche Bank, 7/12); FinanzaOnline",
+   "url": "https://www.borsaitaliana.it/borsa/notizie/teleborsa/finanza/brunello-cucinelli-deutsche-bank-alza-il-target-price-a-101-euro-89_2026-12-07_TLB.html",
+   "data": "2026-12-14",
+   "sottovalutazione": "Parere di terzi: obiettivo medio 101,3 € (Bloomberg al 14/12), circa +28% su 79,06 €.",
+   "catalizzatori": "Conferma della crescita nei conti annuali.",
+   "prezzo_rif": "79,06 € (Yahoo Finance, 15/12/2026)"
   },
   {
    "categoria": "azione",
@@ -485,73 +498,40 @@
    "nome": "STMicroelectronics",
    "ticker": "STMMI (Milano)",
    "direzione": "opportunità rischiosa",
-   "tesi": "Semiconduttori per auto, industria e data center. Terzo trimestre: ricavi 3,76 miliardi di dollari (+17,9%), margine lordo 37,3%; guida del quarto a 4,15 miliardi. Capitalizzazione 38,2 miliardi di dollari (MarketBeat, 4/12).",
-   "sottovalutazione": "Obiettivo medio degli analisti 59,17 € contro 37,49 € (+57,8%, dati Bloomberg riportati da Milano Finanza, 11/12): stima di terzi, non una misura di valutazione.",
-   "perche_ora": "Il 15/12 cede l'1,6% a 37,38 €, circa 46% sotto il massimo annuo (Yahoo Finance).",
-   "rischi": "Molto volatile (beta 2,02), svendita dell'IA, utile per azione del trimestre sotto le attese (MarketBeat).",
-   "orizzonte": "12–24 mesi",
-   "prezzo_rif": "37,38 € (Yahoo Finance, 15/12/2026)",
-   "fonte": "Milano Finanza (11/12)",
-   "url": "https://www.milanofinanza.it/news/azioni-il-ftse-mib-guarda-a-56-000-nel-2027-perche-e-in-odore-di-rally-e-chi-puo-correre-dal-24-al-202612111643327521",
-   "data": "2026-12-11"
+   "tesi": "Semiconduttori per auto e industria. Terzo trimestre: ricavi 3,76 miliardi $ (+17,9%); guida del quarto 4,15 miliardi. Circa 46% sotto il massimo annuo. Da approfondire: idea indebolita.",
+   "perche_ora": "Vendite sui chip e timori sui tassi; il 15/12 BofA riduce l'obiettivo da 72 a 59 € ma conferma il giudizio positivo.",
+   "rischi": "Ciclo degli investimenti in IA, tassi, margini; titolo molto volatile.",
+   "orizzonte": "18-36 mesi",
+   "fonte": "SEC (3° trimestre); Yahoo Finance",
+   "url": "https://finance.yahoo.com/technology/articles/priced-pain-ready-rebound-3-115234555.html",
+   "data": "2026-12-15",
+   "sottovalutazione": "Parere di terzi: obiettivo medio 58,9 € (Bloomberg, 14/12), circa +58% su 37,38 €.",
+   "catalizzatori": "Ripresa degli ordini industriali e auto.",
+   "prezzo_rif": "37,38 € (Yahoo Finance, 15/12/2026)"
   },
   {
    "categoria": "azione",
-   "mercato": "Danimarca",
-   "nome": "Vestas (Danimarca)",
-   "ticker": "VWS.CO",
+   "mercato": "Italia",
+   "nome": "Inwit",
+   "ticker": "INW.MI",
    "direzione": "opportunità rischiosa",
-   "tesi": "Primo produttore danese di turbine eoliche. Capitalizzazione circa 26,3 miliardi $ (GuruFocus, 7/12). Titolo a 156,60 corone il 15/12, circa 29% sotto il massimo annuo e −20% in un mese (Yahoo Finance). Da approfondire.",
-   "perche_ora": "Il 7/12 crollo dopo la rottura di una seconda pala della turbina V236 in cinque mesi.",
-   "rischi": "Possibile difetto con costi elevati e margini al minimo della forchetta (Citi); causa ancora sotto indagine.",
-   "orizzonte": "12–24 mesi",
-   "prezzo_rif": "156,60 DKK (Yahoo Finance, 15/12/2026)",
-   "fonte": "MarketScreener (Jefferies, 7/12)",
-   "url": "https://www.marketscreener.com/news/vestas-wind-systems-a-s-jefferies-gives-a-buy-rating-ce7851d3db88f62d",
-   "data": "2026-12-07",
-   "sottovalutazione": "Parere di terzi: Jefferies conferma «Buy» con obiettivo 252 corone, circa 67% sopra il prezzo (calcolo mio). Citi conferma «Buy» e giudica eccessiva la reazione. Il consenso di 29,62 € (25 analisti) è precedente all'incidente.",
-   "catalizzatori": "Esito dell'indagine sulla pala; chiarimenti sui costi."
-  },
-  {
-   "categoria": "azione",
-   "mercato": "Paesi Bassi",
-   "nome": "Adyen (Paesi Bassi)",
-   "ticker": "ADYEN.AS",
-   "direzione": "opportunità rischiosa",
-   "tesi": "Piattaforma di pagamenti per grandi aziende. Terzo trimestre: ricavi netti 738,1 milioni € (+23%), volumi 451,1 miliardi € (+30%); guida 2026 di crescita dei ricavi 21-23% a cambi costanti (Wisevoter, 11/12). A ottobre ha rinunciato all'obiettivo di margine di medio termine. Da approfondire.",
-   "sottovalutazione": "Pareri di terzi, non una misura di valutazione, contro 801,40 € del 15/12: Goldman Sachs 1.450 € «Buy» (9/12, prima 1.600), Morgan Stanley 1.229 € (4/12, prima 1.250), BMO 903 € e giudizio abbassato a «Market Perform» (11/12). Potenziale implicito tra circa +13% e +81% (calcolo mio): stime molto distanti e in calo.",
-   "catalizzatori": "Obiettivi 2027 attesi a febbraio con i conti del secondo semestre 2026.",
-   "perche_ora": "Il 15/12 il titolo è a 801,40 €, circa 45% sotto il massimo annuo e −8% in un mese (Yahoo Finance).",
-   "rischi": "Margini incerti e stime di utile in calo (BMO), costi operativi +21% nel primo semestre contro ricavi netti +19%; titolo molto volatile e legato al ciclo della tecnologia.",
-   "orizzonte": "12 mesi",
-   "link": "https://finance.yahoo.com/quote/ADYEN.AS",
-   "link_sito": "Yahoo Finance",
-   "fonte": "Wisevoter (BMO, 11/12); Ad-hoc-news (Goldman, 9/12; Morgan Stanley, 4/12)",
-   "url": "https://www.milanofinanza.it/news/nasdaq-chiuso-i-titoli-europei-dei-chip-provano-il-rimbalzo-ecco-di-quanto-possono-crescere-ancora-202611261317025573",
-   "data": "2026-11-26",
-   "prezzo_rif": "801,40 € (Yahoo Finance, 15/12/2026)"
-  },
-  {
-   "categoria": "azione",
-   "mercato": "Germania",
-   "nome": "SAP (Germania)",
-   "ticker": "SAP.DE",
-   "direzione": "opportunità rischiosa",
-   "tesi": "Software gestionale e cloud. Terzo trimestre: ricavi cloud +25% e portafoglio cloud +26%. Capitalizzazione circa 272 miliardi (StockAnalysis, 30/10). Il 7/12 BofA alza l'obiettivo a 247 € (da 244) con «Buy», circa 35% sopra 183,58 € del 15/12: stima di un singolo broker.",
-   "perche_ora": "Titolo a 183,58 € il 15/12, circa 15% sotto il massimo annuo (Yahoo Finance), nel pieno dei timori sull'IA e sul software.",
-   "rischi": "Concorrenza dell'IA sul software, incertezza sugli ordini del quarto trimestre, multiplo ancora alto (P/E atteso circa 26).",
-   "orizzonte": "12–18 mesi",
-   "prezzo_rif": "183,58 € (Yahoo Finance, 15/12/2026)",
-   "fonte": "Investing.com (BofA)",
-   "url": "https://www.investing.com/news/analyst-ratings/sap-stock-price-target-raised-to-247-by-bofa-on-ai-growth-outlook-93CH-5070339",
-   "data": "2026-12-07"
+   "tesi": "Torri per la telefonia mobile. Nove mesi: ricavi 799,6 milioni (−0,8%), utile −12,7%, debito 5,5 volte; dividendo 2026 almeno 0,55 €. Capitalizzazione circa 6,6 miliardi € (30/11). Da approfondire.",
+   "perche_ora": "Nome nuovo. Il 9/12 si è parlato di un possibile accordo con TIM sul contratto quadro (indiscrezione).",
+   "rischi": "Disputa con Fastweb (primo grado l'8/6/2027), debito alto, giudizi discordi.",
+   "orizzonte": "18-36 mesi",
+   "fonte": "Teleborsa; Milano Finanza",
+   "url": "https://www.teleborsa.it/News/2026/12/11/inwit-equita-alza-giudizio-a-buy-e-tp-a-9-euro-61.html",
+   "data": "2026-12-11",
+   "sottovalutazione": "Pareri di terzi: Equita 9 € (11/12, +17% su 7,69 €), media 8,1 € (+5%); Exane negativo (27/11). Sconto modesto e controverso.",
+   "catalizzatori": "Accordi con TIM e Fastweb.",
+   "prezzo_rif": "7,69 € (Yahoo Finance, 15/12/2026)"
   }
  ],
  "limiti": [
   "Chiusure USA (S&P 500, Nasdaq Composite, Dow, VIX, Treasury 10 anni) confrontate con fonti esterne; il Nasdaq 100 viene solo da Yahoo Finance.",
   "Oro, petrolio, cambio e Ftse Mib sono quotazioni Yahoo o di fonti secondarie; spread da ANSA.",
-  "Gli «sconti» delle opportunità si basano su pareri di analisti: per Pfizer e Cucinelli gli obiettivi medi sono di fine novembre, quindi precedenti agli ultimi prezzi.",
-  "La capitalizzazione di STMicro (4/12), Vestas (7/12), SAP (30/10) e Cucinelli (data non indicata dalla fonte) non è di oggi."
+  "Idee ricontrollate il 16/12: molte fonti sono siti di notizie o raccolte di dati, non i comunicati originali.",
+  "Gli «sconti» sono pareri di analisti, spesso precedenti alle ultime notizie: la data è indicata in ogni voce."
  ],
  "fonti": [
   {
@@ -630,59 +610,9 @@
    "data": "2026-12-15"
   },
   {
-   "nome": "Coca-Cola, comunicato 3° trimestre (Yahoo Finance)",
-   "url": "https://finance.yahoo.com/markets/stocks/articles/coca-cola-reports-third-quarter-105500863.html",
-   "data": "2026-10-27"
-  },
-  {
-   "nome": "Radiocor (Borsa Italiana)",
-   "url": "https://www.borsaitaliana.it/borsa/notizie/radiocor/finanza/dettaglio/iberdrola-10-utile-netto-9-mesi-a-58-mld-rivede-al-rialzo-target-2026-nRC_21102026_0923_191156459.html",
-   "data": "2026-10-21"
-  },
-  {
    "nome": "Deutsche Telekom, comunicato",
    "url": "https://www.telekom.com/en/newsroom/latest-updates/media-information/2026/11/more-growth-raised-guidance-record-dividend",
    "data": "2026-11-05"
-  },
-  {
-   "nome": "Teleborsa",
-   "url": "https://www.borsaitaliana.it/borsa/notizie/teleborsa/finanza/banco-santander-prevede-di-superare-i-target-di-profitto-per-quest-anno-245_2026-12-15_TLB.html?lang=it",
-   "data": "2026-12-15"
-  },
-  {
-   "nome": "Scenari Economici; Yahoo Finance",
-   "url": "https://scenarieconomici.it/clamoroso-in-australia-la-banca-centrale-vende-meta-del-suo-oro-nel-pieno-del-crollo/",
-   "data": "2026-12-15"
-  },
-  {
-   "nome": "Milano Finanza",
-   "url": "https://www.milanofinanza.it/investimenti-trading/difesa-in-rialzo-semiconduttori-in-calo-202612151629272167",
-   "data": "2026-12-15"
-  },
-  {
-   "nome": "Teleborsa (9 mesi, 12/11)",
-   "url": "https://www.borsaitaliana.it/borsa/notizie/teleborsa/finanza/terna-9-mesi-in-crescita-con-investimenti-record-a-235-miliardi-acconto-su-dividendo-a-1192-centesimi-125_2026-11-12_TLB.html?lang=it",
-   "data": "2026-11-12"
-  },
-  {
-   "nome": "Teleborsa (Barclays, 3/12)",
-   "url": "https://www.borsaitaliana.it/borsa/notizie/teleborsa/finanza/snam-barclays-incrementa-target-price-e-conferma-equal-weight-79_2026-12-03_TLB.html?lang=it",
-   "data": "2026-12-03"
-  },
-  {
-   "nome": "Johnson & Johnson (SEC)",
-   "url": "https://www.sec.gov/Archives/edgar/data/0000200406/000020040626000207/a2026ebrpressrelease1282.htm",
-   "data": "2026-12-08"
-  },
-  {
-   "nome": "Teleborsa (Wall Street, 20/11); dashboard",
-   "url": "https://www.borsaitaliana.it/borsa/notizie/teleborsa/commenti/wall-street-in-caduta-con-vendite-sul-settore-tech-175_2026-11-20_TLB.html?lang=it",
-   "data": "2026-11-20"
-  },
-  {
-   "nome": "ANSA",
-   "url": "https://www.ansa.it/sito/notizie/topnews/2026/12/08/lo-spread-btp-bund-chiude-in-calo-a-98-punti-base_3605ed73-5365-41c7-b749-6268438e5634.html",
-   "data": "2026-12-08"
   },
   {
    "nome": "Pfizer, comunicato SEC",
@@ -695,43 +625,94 @@
    "data": "2026-12-07"
   },
   {
-   "nome": "Boursorama (Zonebourse/AOF)",
-   "url": "https://www.boursorama.com/bourse/actualites/l-annee-noire-se-poursuit-pour-lvmh-barclays-abaisse-son-conseil-7676c29d9bea1adaaecfc019112b3245",
-   "data": "2026-12-14"
-  },
-  {
    "nome": "Motley Fool",
    "url": "https://www.fool.com/coverage/stock-market-today/2026/12/14/stock-market-today-dec-14-netflix-falls-on-analyst-price-target-cut-and-heavy-sports-rights-spending/",
    "data": "2026-12-14"
   },
   {
-   "nome": "ADMISI (calendario)",
-   "url": "https://www.admisi.com/macroeconomics-the-week-ahead-14-18-december-2026/",
-   "data": "2026-12-14"
+   "nome": "Coca-Cola, 3° trimestre (27/10) e 10-Q",
+   "url": "https://www.morningstar.com/news/business-wire/20261027108554/coca-cola-reports-third-quarter-2026-results-and-raises-full-year-guidance",
+   "data": "2026-10-27"
   },
   {
-   "nome": "Milano Finanza (11/12)",
-   "url": "https://www.milanofinanza.it/news/azioni-il-ftse-mib-guarda-a-56-000-nel-2027-perche-e-in-odore-di-rally-e-chi-puo-correre-dal-24-al-202612111643327521",
+   "nome": "J&J, 8-K del 3° trimestre",
+   "url": "https://www.sec.gov/Archives/edgar/data/0000200406/000020040626000189/a2026q3exhibit991.htm",
+   "data": "2026-10-13"
+  },
+  {
+   "nome": "Investing.com (risultati 9 mesi)",
+   "url": "https://www.investing.com/news/earnings/iberdrola-lifts-2026-profit-outlook-as-ninemonth-net-profit-rises-10-4961864",
+   "data": "2026-10-21"
+  },
+  {
+   "nome": "Air Liquide, comunicato 3° trimestre",
+   "url": "https://www.airliquide.com/sites/airliquide.com/files/2026-10/air-liquide-pr-q3-2026-air-liquide-accelerates-driven-by-sales-growth-and-the-launch-of-its-strategic-plan.pdf",
+   "data": "2026-10-29"
+  },
+  {
+   "nome": "Milano Finanza (Commerzbank oltre il 50%)",
+   "url": "https://www.milanofinanza.it/news/unicredit-supera-il-50-dei-diritti-di-voto-di-commerzbank-orcel-prepara-il-cambio-della-guardia-ai-vertici-202612111130212448",
    "data": "2026-12-11"
   },
   {
-   "nome": "MarketScreener (Jefferies, 7/12)",
-   "url": "https://www.marketscreener.com/news/vestas-wind-systems-a-s-jefferies-gives-a-buy-rating-ce7851d3db88f62d",
-   "data": "2026-12-07"
+   "nome": "Investing.com (risultati 3° trimestre)",
+   "url": "https://it.investing.com/news/stock-market-news/eni-dividendo-straordinario-e-rialzo-delle-attese-per-il-2026-3602819",
+   "data": "2026-10-23"
   },
   {
-   "nome": "Milano Finanza (chip europei e Adyen, 26/11)",
-   "url": "https://www.milanofinanza.it/news/nasdaq-chiuso-i-titoli-europei-dei-chip-provano-il-rimbalzo-ecco-di-quanto-possono-crescere-ancora-202611261317025573",
-   "data": "2026-11-26"
+   "nome": "Leonardo, risultati 9 mesi; Milano Finanza (15/12)",
+   "url": "https://www.milanofinanza.it/news/leonardo-perche-morgan-stanley-scommette-sul-titolo-in-vista-del-capital-markets-day-del-4-marzo-202612151521209755",
+   "data": "2026-12-15"
   },
   {
-   "nome": "Investing.com (BofA)",
-   "url": "https://www.investing.com/news/analyst-ratings/sap-stock-price-target-raised-to-247-by-bofa-on-ai-growth-outlook-93CH-5070339",
-   "data": "2026-12-07"
+   "nome": "justETF",
+   "url": "https://www.justetf.com/en/etf-profile.html?isin=IE00BLNMYC90",
+   "data": "2026-12-15"
   },
   {
-   "nome": "Wisevoter; Ad-hoc-news (obiettivi su Adyen)",
-   "url": "https://wisevoter.com/world/2026/12/11/bmo-downgrades-adyen-market-perform"
+   "nome": "justETF",
+   "url": "https://www.justetf.com/en/etf-profile.html?isin=IE00B8FHGS14",
+   "data": "2026-12-15"
+  },
+  {
+   "nome": "RankiaPro (attesa BCE); justETF",
+   "url": "https://rankiapro.com/en/insights/ecb-preview-december-2026-hike/",
+   "data": "2026-12-15"
+  },
+  {
+   "nome": "World Gold Council; Eastern Herald",
+   "url": "https://www.gold.org/goldhub/research/gold-etfs-holdings-and-flows/2026/12",
+   "data": "2026-12-15"
+  },
+  {
+   "nome": "MarketBeat; 24/7 Wall St.",
+   "url": "https://www.marketbeat.com/instant-alerts/price-salesforce-nyse-crm-shares-down-2-whats-next-2026-12-15/",
+   "data": "2026-12-15"
+  },
+  {
+   "nome": "Option Finance (15/12)",
+   "url": "https://www.optionfinance.fr/info-financiere-en-continu/d/2026-12-15-toujours-pas-de-repit-pour-lvmh-qui-revient-a-des-plus-bas-de-six-ans.html",
+   "data": "2026-12-15"
+  },
+  {
+   "nome": "Investing.com; MarketScreener",
+   "url": "https://www.marketscreener.com/news/deutsche-bank-lowers-its-price-target-for-vestas-to-dkk-180-205-reiterates-hold-ce7851d3d18ff424",
+   "data": "2026-12-08"
+  },
+  {
+   "nome": "Investing.com; StockAnalysis",
+   "url": "https://www.investing.com/news/transcripts/earnings-call-transcript-adyen-q3-2026-revenue-rises-23-as-growth-stays-steady-93CH-4977541",
+   "data": "2026-12-11"
+  },
+  {
+   "nome": "SEC (3° trimestre); Yahoo Finance",
+   "url": "https://finance.yahoo.com/technology/articles/priced-pain-ready-rebound-3-115234555.html",
+   "data": "2026-12-15"
+  },
+  {
+   "nome": "Teleborsa; Milano Finanza",
+   "url": "https://www.teleborsa.it/News/2026/12/11/inwit-equita-alza-giudizio-a-buy-e-tp-a-9-euro-61.html",
+   "data": "2026-12-11"
   }
  ],
  "report": {
@@ -854,7 +835,7 @@
     "data": "2026-12-11"
    }
   ],
-  "nota": "Idee: entrano Coca-Cola, Iberdrola, Pfizer e Brunello Cucinelli; escono Procter & Gamble, Prysmian, AppLovin, Technoprobe e Stellantis (la tesi di recupero è superata: minimo storico e stop agli impianti). Azimut valutata e non inserita: dati discordanti. Il CAPE e il sondaggio AAII non sono stati scaricati: restano le copie precedenti."
+  "nota": "Idee ricontrollate il 16/12: entrano Air Liquide, iShares World Minimum Volatility, Salesforce e Inwit; escono l'ETF semiconduttori «da evitare», l'ETF banche europee, Terna, Snam, Nike e SAP."
  },
  "titoli_giorno": {
   "metodo": "Tra i 30 titoli più pesanti dell'S&P 500 conta chi ha spostato di più l'indice nell'ultima seduta (peso × variazione del giorno), con un bonus se è stato scambiato molto più del solito: di solito c'è una notizia.",

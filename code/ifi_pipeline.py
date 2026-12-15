@@ -858,11 +858,11 @@ def build_report(f, P, C, today=None, live=False):
         o3 = _chg(oil, d, 63); gd = _dd(gold, d); sd = _dd(silv, d)
         st = 0 if o3 <= 0 else 1 if o3 <= 10 else 2 if o3 <= 25 else 3
         bear = [n for n, x in (('oro', gd), ('argento', sd)) if x <= -20]
-        return st, f'Petrolio {_sg(o3, 0, "%")}', f'Petrolio {_sg(o3, 1, "%")} in 3 mesi; oro a {_f(gd, 1, "%")} e argento a {_f(sd, 1, "%")} dai massimi di 12 mesi' + (f' ({" e ".join(bear)} in bear market, oltre −20%).' if bear else '.') + ' ' + ['Energia in calo: nessuna spinta all\'inflazione.', 'Petrolio in moderato rialzo.', 'Petrolio in forte rialzo: rischio inflazione e tassi più alti.', 'Shock petrolifero: forte rischio di inflazione.'][st]
-    norm = lambda s: s / s.dropna()[s.dropna().index >= me - pd.DateOffset(years=3)].iloc[0] * 100
+        return st, ['Petrolio in calo', 'Petrolio in lieve rialzo', 'Petrolio in forte rialzo', 'Shock petrolifero'][st], f'Petrolio {_sg(o3, 1, "%")} in 3 mesi; oro a {_f(gd, 1, "%")} e argento a {_f(sd, 1, "%")} dai massimi di 12 mesi' + (f' ({" e ".join(bear)} in bear market, oltre −20%).' if bear else '.') + ' ' + ['Energia in calo: nessuna spinta all\'inflazione.', 'Petrolio in moderato rialzo.', 'Petrolio in forte rialzo: rischio inflazione e tassi più alti.', 'Shock petrolifero: forte rischio di inflazione.'][st]
+    norm = lambda s: s / s.dropna()[s.dropna().index >= me - pd.DateOffset(years=5)].iloc[0] * 100
     card('materie', 'Materie prime', 'Materie prime: petrolio, oro, argento', f_cm,
          _series(me, [('Petrolio', norm(oil), 'main'), ('Oro', norm(gold), 'second'), ('Argento', norm(silv), 'third')], ref=[{'y': 100, 'label': 'base 100'}]),
-         'Il petrolio guida l\'inflazione e quindi i tassi; oro e argento sono beni rifugio. Grafico in base 100 di 3 anni fa.',
+         'Il petrolio guida l\'inflazione e quindi i tassi; oro e argento sono beni rifugio. Grafico in base 100 di 5 anni fa.',
          'Variazione del petrolio in 3 mesi: verde se in calo, giallo fino a +10%, arancione fino a +25%, rosso oltre +25%.')
 
     # 14 cripto

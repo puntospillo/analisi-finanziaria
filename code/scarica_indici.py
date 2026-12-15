@@ -43,6 +43,7 @@ def build_rows(g, L, R):
         rows.append({'s': s, 'n': n, 'p': round(P[-1][1], 4), 'data': dt.datetime.fromtimestamp(P[-1][0], dt.timezone.utc).strftime('%Y-%m-%d'),
                      'g1': None if len(P) < 2 else round(P[-1][1] - P[-2][1], 3) if rate else round((P[-1][1] / P[-2][1] - 1) * 100, 2),
                      'm1': None if chg(P, 30) is None else (round(P[-1][1] - [c for t, c in P if t <= P[-1][0] - 30 * 86400][-1], 3) if rate else round(chg(P, 30), 1)),
+                     'm3': None if rate or len(P) < 64 else round((P[-1][1] / P[-64][1] - 1) * 100, 1),
                      'y0': None if not y0 else (round(P[-1][1] - y0[-1], 3) if rate else round((P[-1][1] / y0[-1] - 1) * 100, 1)),
                      'a1': None if chg(P, 364) is None else (round(P[-1][1] - [c for t, c in P if t <= P[-1][0] - 364 * 86400][-1], 3) if rate else round(chg(P, 364), 1)),
                      'dmax': round((P[-1][1] / hi - 1) * 100, 1), 'sd': [dt.datetime.fromtimestamp(t, dt.timezone.utc).strftime('%Y-%m-%d') for t, c in P][::-2][::-1], 'sp': [round(c, 3) for t, c in P][::-2][::-1]})
