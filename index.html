@@ -1521,7 +1521,14 @@ const shLeft = i => AV.shr[i] > 0 ? 'ancora per al massimo ' + AV.shr[i] + (AV.s
 function semaforo(i) {   // [stato, motivo completo, motivo breve per il riquadro]
   const q = QF.q[i], q5 = QF.q[back(i, 5)], q10 = QF.q[back(i, 10)], pt = x => Math.round(x * 100);
   if (AV.cap[i] <= AAV.emCap + 1e-9) return ['proteggi', 'emergenza: rischio interno o credito molto deboli, quota al massimo 20%', 'Emergenza: rischio interno o credito molto deboli'];
-  if (QF.st[i] === 'riduzione') return ['proteggi', 'segnali precoci confermati: la quota non supera il ' + QF.cap[i] * 10 + '% del tuo profilo', 'Segnali precoci confermati: quota al massimo ' + QF.cap[i] * 10 + '%'];
+  if (QF.st[i] === 'riduzione') {   // messaggio chiaro: prima la quota del giorno, poi il perché (il tetto si cita come motivo solo se è lui a decidere)
+    const tetto = QF.cap[i] * 10, now = pt(q), mine = MYEQ < 100 ? ' della tua quota massima (' + String(Math.round(q * MYEQ * 10) / 10).replace('.', ',') + '% del portafoglio)' : '';
+    if (now < tetto) {
+      const perche = AV.reg[i] === 'BEAR_STRESS' ? 'il mercato è in fase negativa' : 'il modello di base è prudente';
+      return ['proteggi', 'quota in azioni ' + now + '%' + mine + ' perché ' + perche + '. I segnali di peggioramento sono confermati e fissano anche un limite del ' + tetto + '% per il tuo profilo, che oggi non conta perché la quota è già più bassa', 'Quota in azioni ' + now + '%: ' + perche];
+    }
+    return ['proteggi', 'quota in azioni ' + now + '%' + mine + ': i segnali di peggioramento sono confermati e il tuo profilo non va oltre il ' + tetto + '%', 'Quota in azioni limitata al ' + now + '%: il mercato sta peggiorando'];
+  }
   if (AV.frz[i]) return ['proteggi', 'shock di mercato forte del ' + fmtDs(T[AV.shs[i]]) + ': aumenti sospesi ' + shLeft(i) + (shockAt(i).n ? '' : '; oggi nessuna nuova condizione di shock'), 'Shock di mercato forte del ' + fmtDs(T[AV.shs[i]]) + ': aumenti ancora sospesi'];
   if (q <= q5 - 0.1 + 1e-9) return ['proteggi', 'la quota è scesa di ' + (pt(q5) - pt(q)) + ' punti nelle ultime 5 sedute', 'Quota scesa di ' + (pt(q5) - pt(q)) + ' punti in 5 sedute'];
   if (AV.reg[i] === 'BEAR_STRESS') return ['proteggi', 'mercato in fase negativa (tendenza spenta o stress su credito o rischio): quota bassa', 'Mercato in fase negativa: quota bassa'];
