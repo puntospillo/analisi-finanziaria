@@ -565,7 +565,8 @@ details summary{cursor:pointer;font-weight:600;font-size:.85rem}
 .sema-now{display:grid;gap:2px;padding:8px 12px;border-radius:10px;border-left:6px solid var(--sc);background:color-mix(in srgb,var(--sc) 12%,var(--panel,#fff))}.sema-now b{color:var(--sc)}.sema-now span{font-size:.9rem}
 .adv-conv[data-help]{cursor:pointer}.adv-conv[data-help]:hover{border-color:var(--navy-2)}
 @container (max-width:300px){.adv-head{grid-template-columns:1fr}}
-@container (max-width:380px){.adv-card .adv-sema .sm-t{flex-basis:100%;order:3}}
+@container (max-width:380px){.adv-card .adv-sema .sm-t{flex-basis:100%;order:3}
+.adv-sema .sm-q{order:2;flex-basis:100%;display:flex;flex-wrap:wrap;align-items:center;gap:2px 8px;margin:2px 0}.adv-sema .sm-q big{font-size:1.9rem;font-weight:800;line-height:1.1;color:#fff;background:var(--qc);border-radius:8px;padding:1px 10px}.adv-sema .sm-q small{font-size:.8rem;font-weight:600}}
 .rule-head{align-items:center}
 .qp{grid-template-columns:10px 1fr}
 .qp em{grid-column:2}
@@ -1525,9 +1526,9 @@ function semaforo(i) {   // [stato, motivo completo, motivo breve per il riquadr
     const tetto = QF.cap[i] * 10, now = pt(q), mine = MYEQ < 100 ? ' della tua quota massima (' + String(Math.round(q * MYEQ * 10) / 10).replace('.', ',') + '% del portafoglio)' : '';
     if (now < tetto) {
       const perche = AV.reg[i] === 'BEAR_STRESS' ? 'il mercato è in fase negativa' : 'il modello di base è prudente';
-      return ['proteggi', 'quota in azioni ' + now + '%' + mine + ' perché ' + perche + '. I segnali di peggioramento sono confermati e fissano anche un limite del ' + tetto + '% per il tuo profilo, che oggi non conta perché la quota è già più bassa', 'Quota in azioni ' + now + '%: ' + perche];
+      return ['proteggi', 'quota in azioni ' + now + '%' + mine + ' perché ' + perche + '. I segnali di peggioramento sono confermati e fissano anche un limite del ' + tetto + '% per il tuo profilo, che oggi non conta perché la quota è già più bassa', cap1(perche) + '. Limite del tuo profilo: ' + tetto + '%'];
     }
-    return ['proteggi', 'quota in azioni ' + now + '%' + mine + ': i segnali di peggioramento sono confermati e il tuo profilo non va oltre il ' + tetto + '%', 'Quota in azioni limitata al ' + now + '%: il mercato sta peggiorando'];
+    return ['proteggi', 'quota in azioni ' + now + '%' + mine + ': i segnali di peggioramento sono confermati e il tuo profilo non va oltre il ' + tetto + '%', 'Il mercato sta peggiorando: sei al limite del tuo profilo'];
   }
   if (AV.frz[i]) return ['proteggi', 'shock di mercato forte del ' + fmtDs(T[AV.shs[i]]) + ': aumenti sospesi ' + shLeft(i) + (shockAt(i).n ? '' : '; oggi nessuna nuova condizione di shock'), 'Shock di mercato forte del ' + fmtDs(T[AV.shs[i]]) + ': aumenti ancora sospesi'];
   if (q <= q5 - 0.1 + 1e-9) return ['proteggi', 'la quota è scesa di ' + (pt(q5) - pt(q)) + ' punti nelle ultime 5 sedute', 'Quota scesa di ' + (pt(q5) - pt(q)) + ' punti in 5 sedute'];
@@ -2062,7 +2063,7 @@ function renderAdvice(i) {
   const r = Math.round(MYEQ * a.q / 100 * 10) / 10, real = box.querySelector('.adv-real');
   real.append('Azioni ', el('b', null, String(r).replace('.', ',') + '%'), el('span', null, ' (quota massima ' + MYEQ + '% × ' + a.q + '%)')); real.querySelector('b').style.color = qcol;
   box.querySelector('.adv-brief').textContent = inBreve(i);
-  const [sk, sw, sb2] = semaforo(i), sb = box.querySelector('.adv-sema'); sb.style.setProperty('--sc', `var(${SEMA[sk][1]})`); sb.append(el('em', null, 'Indicazione'), el('b', null, SEMA[sk][0]), el('span', 'sm-t', sb2), el('i', 'sm-i', 'ⓘ')); sb.title = SEMA[sk][0] + ': ' + sw + ' (clicca per la spiegazione)';
+  const [sk, sw, sb2] = semaforo(i), sb = box.querySelector('.adv-sema'); sb.style.setProperty('--sc', `var(${SEMA[sk][1]})`); sb.append(el('em', null, 'Indicazione'), el('b', null, SEMA[sk][0]), (() => { const q = QF.q[i], d = el('strong', 'sm-q'); d.style.setProperty('--qc', `var(${LVCOL[quotaLv(q)]})`); d.append(el('big', null, Math.round(q * 100) + '%'), el('small', null, 'in azioni · profilo ' + PROF[PRF.k].lab + (MYEQ < 100 ? ' (' + String(Math.round(q * MYEQ * 10) / 10).replace('.', ',') + '% del portafoglio)' : ''))); return d; })(), el('span', 'sm-t', sb2), el('i', 'sm-i', 'ⓘ')); sb.title = SEMA[sk][0] + ': ' + sw + ' (clicca per la spiegazione)';
   box.style.setProperty('--adv', `var(${col})`);
 }
 function renderSig(i) {
