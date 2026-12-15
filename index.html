@@ -43,6 +43,7 @@
 .mat-oil{color:#7c3aed}.mat-brent{color:#db2777}.mat-gold{color:#c98a00}.mat-silv{color:#0891b2}
 .mat-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr));gap:8px;width:100%}.mat-fig{margin:0;border:1px solid var(--line);border-top:4px solid currentColor;border-radius:10px;padding:6px;background:var(--panel)}.mat-fig figcaption{font-size:.74rem;font-weight:700}
 #esteri .est-card.est-wide .est-live>.tbl-wrap,#esteri .est-card.est-wide .est-live>.mat-grid{flex:1 0 100%;min-width:0}
+.tema-graf{display:grid;gap:8px}.tema-fig{color:var(--navy-2)}.segnews h4{margin:10px 0 4px}
 </style>
 </head>
 <body>
@@ -460,13 +461,18 @@ details summary{cursor:pointer;font-weight:600;font-size:.85rem}
 .rule-head{display:flex;justify-content:space-between;align-items:baseline;gap:6px 14px;flex-wrap:wrap}
 .rule-head .eyebrow b{color:var(--ink)}
 .rule-now{font:700 1.05rem var(--font-display)}
-.rbars{overflow-x:auto;padding-bottom:2px}
-.rbars-in{position:relative;display:grid;grid-template-columns:repeat(var(--n,25),minmax(0,1fr));gap:3px;min-width:calc(var(--n,25) * 26px);padding:0 3px}
-.rcol{display:grid;grid-template-rows:17px 110px 16px;justify-items:center;font-variant-numeric:tabular-nums;min-width:0}
-.rcol .rv{font-size:.7rem;font-weight:700;align-self:end}
-.rcol .rb{width:100%;height:110px;display:flex;align-items:flex-end;background:color-mix(in srgb,var(--panel-2) 70%,transparent);border-radius:5px 5px 2px 2px}
-.rcol .rb i{display:block;width:100%;border-radius:5px 5px 2px 2px;min-height:2px}
-.rcol .rm{font-size:.62rem;color:var(--muted);white-space:nowrap;align-self:end}
+.rbars{padding:0 10px}
+.ryr{display:grid;grid-template-columns:40px repeat(12,minmax(0,1fr));column-gap:6px;align-items:end;border-bottom:1px solid var(--line);padding:4px 0 0}
+.ryr.rhd{padding:0 0 2px;font-size:.68rem;color:var(--muted);text-align:center;text-transform:uppercase;letter-spacing:.04em}
+.ryr .ry{align-self:center;font:700 .9rem var(--font-display);color:var(--navy-2)}
+.rcol{display:grid;grid-template-rows:17px 52px;justify-items:center;row-gap:2px;border-radius:6px 6px 0 0;font-variant-numeric:tabular-nums;min-width:0}
+.rcol .rv{font-size:.76rem;font-weight:700;align-self:end;white-space:nowrap}
+.rcol .rb{width:100%;max-width:58px;height:52px;display:flex;align-items:flex-end}
+.rcol .rb i{display:block;width:100%;border-radius:5px 5px 0 0;min-height:3px}
+.rcol.cur{outline:2px solid var(--navy-2);background:color-mix(in srgb,#38bdf8 18%,transparent)}
+.rleg{display:flex;flex-wrap:wrap;gap:4px 14px;padding:6px 10px 0;font-size:.72rem;color:var(--muted)}
+.rleg i{display:inline-block;width:9px;height:9px;border-radius:2px;margin-right:5px}
+@media (max-width:640px){.rbars{padding:0 4px}.ryr{grid-template-columns:26px repeat(12,minmax(0,1fr));column-gap:2px}.ryr .ry{font-size:.68rem}.ryr.rhd{font-size:.56rem;letter-spacing:0}.rcol .rv{font-size:.6rem}.rcol .pc{display:none}}
 .rule-why{font-size:.82rem;font-weight:600}
 .qpil{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:6px}
 @media (max-width:1100px){.qpil{grid-template-columns:repeat(3,minmax(0,1fr))}}
@@ -476,8 +482,6 @@ details summary{cursor:pointer;font-weight:600;font-size:.85rem}
 .qp b{line-height:1.2}
 .qp i{width:9px;height:9px;border-radius:50%;display:inline-block}
 .qp em{font-style:normal;color:var(--muted);font-size:.7rem}
-.rcol.cur .rb{outline:2px solid var(--navy-2);outline-offset:1px}
-.rcol.cur .rm{color:var(--ink);font-weight:700}
 /* v2.0 fattori e pesi in un'unica tabella */
 .fw-bar{display:grid;grid-template-columns:minmax(0,1fr);gap:12px;align-items:start;margin:4px 0 10px}
 @media (max-width:900px){.fw-bar{grid-template-columns:1fr}}
@@ -886,9 +890,9 @@ body.tech-on .secnav .tl{display:inline-block}
 .hero #ruleCard{padding:8px 2px 6px!important}.hero #ruleCard .rule-head{padding:0 10px}
 .hero .rule-why{display:none}
 
-.ifi-row{display:flex;align-items:center;gap:12px;margin:2px 0}
+.ifi-row{display:flex;flex-direction:column;align-items:stretch;gap:2px;margin:2px 0}
 .ifi-row .big{flex:none;margin:0}
-.ifi-spark{flex:1;min-width:0;max-width:210px}
+.ifi-spark{min-width:0;width:100%}
 .ifi-spark svg{width:100%;height:auto;display:block}
 /* v2.5 notizie / idee */
 .giornale{display:grid;gap:16px}
@@ -1285,7 +1289,7 @@ const EVAL_TRIGGER_ID = "trig_01JUVzUSZf92iP2qE7fLPynn"; // compito "valutazione
 const APP_VERSION = '3.0';
 const DEF_GI = 0.5; // peso predefinito del gruppo «Grandi investitori istituzionali»
 const CHANGELOG = [
-  ['3.0', '16/12/2026', ['Riquadro «Quota del tuo portafoglio» con il profilo scelto, in azzurro e senza formule.', 'Grafico della quota mese per mese a tutta larghezza.', 'Tolto il riquadro «Indicazione del modello».', 'Materie prime: tabella con le stesse misure per petrolio, oro e argento, e un grafico per ciascuno con prezzi veri e colori diversi.', 'Segnali precoci: spiegata la differenza con l\'indice di rischio.', 'Elenco delle versioni: restano solo dalla 3.0.', 'Idee ricontrollate una per una; tolta la voce fissa «da evitare» sui semiconduttori.']]
+  ['3.0', '16/12/2026', ['Riquadro «Quota del tuo portafoglio» con il profilo scelto, in azzurro e senza formule.', 'Grafico della quota mese per mese: una riga per anno, leggibile anche su telefono.', 'Grafici dell\'indice di rischio fino ai margini.', 'Tolto il riquadro «Indicazione del modello».', 'Materie prime: tabella con le stesse misure per petrolio, oro e argento, e un grafico per ciascuno con prezzi veri e colori diversi.', 'Segnali precoci: spiegata la differenza con l\'indice di rischio.', 'Elenco delle versioni: restano solo dalla 3.0.', 'Temi del momento: al clic si vedono situazione, grafico e ultime notizie.', 'Idee ricontrollate una per una; tolta la voce fissa «da evitare» sui semiconduttori.']]
 ];
 const fmtIt = new Intl.NumberFormat('it-IT', {maximumFractionDigits: 0});
 const itLocale = d3.timeFormatLocale({dateTime:'%A %e %B %Y, %X',date:'%d/%m/%Y',time:'%H:%M:%S',periods:['AM','PM'],days:['domenica','lunedì','martedì','mercoledì','giovedì','venerdì','sabato'],shortDays:['dom','lun','mar','mer','gio','ven','sab'],months:['gennaio','febbraio','marzo','aprile','maggio','giugno','luglio','agosto','settembre','ottobre','novembre','dicembre'],shortMonths:['gen','feb','mar','apr','mag','giu','lug','ago','set','ott','nov','dic']});
@@ -1901,7 +1905,7 @@ function aavChips(i) {
 }
 function renderRule(i) {
   const box = document.getElementById('ruleCard'); if (!box) return;
-  const ms = ruleMonths(i), q = Math.round(QF.q[i] * 100) / 100, lvQ = quotaLv(q), latest = i === N - 1;
+  const ms = ruleMonths(i, 35), q = Math.round(QF.q[i] * 100) / 100, lvQ = quotaLv(q), latest = i === N - 1;
   box.replaceChildren();
   const h = document.createElement('div'); h.className = 'rule-head';
   const l = document.createElement('div'); l.className = 'eyebrow';
@@ -1911,21 +1915,28 @@ function renderRule(i) {
   r.style.color = css(LVCOL[lvQ]);
   h.append(l, r); box.append(h);
   const sc = document.createElement('div'); sc.className = 'rbars';
-  const g = document.createElement('div'); g.className = 'rbars-in'; g.style.setProperty('--n', ms.length);
-  for (const o of ms) {
-    const x = Math.round(QF.q[o.i] * 100) / 100, c = document.createElement('div'); c.className = 'rcol' + (o.cur ? ' cur' : '');
-    const yy = Math.floor(o.m / 12), mm = o.m % 12;
-    c.title = (o.cur ? (latest ? 'Oggi' : 'Data scelta') + ' (' + fmtDl(T[o.i]) + ')' : 'Fine ' + MESI3[mm] + ' ' + yy + ' (' + fmtDl(T[o.i]) + ')') + ': ' + Math.round(x * 100) + '% in azioni. ' + why2(o.i) + '.';
-    c.innerHTML = '<span class="rv"></span><span class="rb"><i></i></span><span class="rm"></span>';
-    c.children[0].textContent = Math.round(x * 100) + '%'; c.children[0].style.color = css(LVCOL[quotaLv(x)]);
-    const bi = c.children[1].firstChild; bi.style.height = Math.max(2, x * 100) + '%'; bi.style.background = css(LVCOL[quotaLv(x)]);
-    c.children[2].textContent = o.cur ? (latest ? 'oggi' : fmtDl(T[o.i]).split(' ').slice(0, 2).join(' ')) : MESI3[mm] + ' ' + String(yy).slice(2);
-    g.append(c);
+  const riga = (cls, testa) => { const g = document.createElement('div'); g.className = 'ryr ' + cls; const t = document.createElement('span'); t.className = 'ry'; t.textContent = testa; g.append(t); sc.append(g); return g; };
+  const hd = riga('rhd', ''); for (const n of MESI3) { const x = document.createElement('span'); x.textContent = n; hd.append(x); }
+  const anni = [...new Set(ms.map(o => Math.floor(o.m / 12)))];
+  for (const yy of anni) {
+    const g = riga('', String(yy));
+    for (let mm = 0; mm < 12; mm++) {
+      const o = ms.find(v => v.m === yy * 12 + mm);
+      if (!o) { g.append(document.createElement('span')); continue; }
+      const x = Math.round(QF.q[o.i] * 100) / 100, c = document.createElement('div'); c.className = 'rcol' + (o.cur ? ' cur' : '');
+      c.title = (o.cur ? (latest ? 'Oggi' : 'Data scelta') + ' (' + fmtDl(T[o.i]) + ')' : 'Fine ' + MESI3[mm] + ' ' + yy + ' (' + fmtDl(T[o.i]) + ')') + ': ' + Math.round(x * 100) + '% in azioni. ' + why2(o.i) + '.';
+      c.innerHTML = '<span class="rv">' + Math.round(x * 100) + '<span class="pc">%</span></span><span class="rb"><i></i></span>';
+      c.children[0].style.color = css(LVCOL[quotaLv(x)]);
+      const bi = c.children[1].firstChild; bi.style.height = Math.max(3, x * 100) + '%'; bi.style.background = css(LVCOL[quotaLv(x)]);
+      g.append(c);
+    }
   }
-  sc.append(g); box.append(sc);
+  box.append(sc);
+  const leg = document.createElement('div'); leg.className = 'rleg';
+  for (const [k, t] of [['--ok', 'da 90%'], ['--yel', '70–80%'], ['--amber', '50–60%'], ['--risk', 'fino a 40%']]) { const e = document.createElement('span'), q = document.createElement('i'); q.style.background = css(k); e.append(q, t); leg.append(e); }
+  const og = document.createElement('span'); og.textContent = 'Valore = fine mese · riquadro blu = ' + (latest ? 'oggi' : 'data scelta') + (matchMedia('(max-width:640px)').matches ? ' · numeri in %' : ''); leg.append(og); box.append(leg);
   const why = document.createElement('div'); why.className = 'rule-why'; why.textContent = 'I motivi della quota di oggi sono nel riquadro Consiglio; passa sopra una barra per il motivo di quel mese.'; why.style.fontWeight = 400; why.style.color = css('--muted');
   box.append(why); const ab = document.getElementById('aavBox'); if (ab) ab.replaceChildren(aavChips(i));
-  requestAnimationFrame(() => { sc.scrollLeft = sc.scrollWidth; });
 }
 // v3.0: consiglio sull'allocazione adattiva: quota di oggi contro la quota di fine mese precedente (barra precedente del grafico)
 const ADV = [['Esci', '--risk'], ['Riduci', '--amber'], ['Mantieni', '--sky'], ['Aumenta', '--yel'], ['Entra', '--ok']];
@@ -2106,6 +2117,41 @@ function setTech(on, scroll) {
 document.addEventListener('click', (ev) => { const b = ev.target.closest('[data-tech]'); if (!b) return; ev.preventDefault(); ev.stopPropagation(); const v = b.dataset.tech; setTech(v === 't' ? document.getElementById('tech').hidden : v === '1'); }, true);
 // ---- grafici piccoli della valutazione (sempre dai dati della pagina)
 let MK = null;
+// v3.0: al clic su un tema del momento: situazione, grafico, ultime notizie (poi la spiegazione)
+const TEMI = {};
+const TEMA_NEWS = [[/s&p/i, /S&P|Wall Street/], [/nasdaq/i, /Nasdaq|Nvidia|chip|semicondutt|intelligenza artificiale/i], [/ampiezza/i, /Wall Street|S&P/], [/volatil/i, /VIX|volatilit/i],
+  [/credito/i, /credito|high yield|obbligazion|bond|debito/i], [/settori/i, /settor|energetic|difensiv/i], [/tassi/i, /Fed\b|BCE|tass[io]|Treasury|Banche centrali/i], [/utili/i, /utile|utili|trimestr|conti/i],
+  [/petrolio|oro/i, /petrolio|Brent|greggio|\boro\b|argento|Energia|Materie prime/i], [/italia/i, /Piazza Affari|Ftse|Btp|italian/i], [/valute/i, /dollaro|cambio|\byen\b|sterlina|Valute/i], [/calendario/i, /BCE|Fed\b|attes[ao]|in programma|calendario/i]];
+const TEMA_SERIE = [[/tassi/i, [['^TNX', 'Rendimento del Treasury a 10 anni (%)']]], [/petrolio|oro/i, [['CL=F', 'Petrolio WTI ($ al barile)'], ['GC=F', 'Oro ($ l\'oncia)']]], [/italia/i, [['FTSEMIB.MI', 'Ftse Mib (punti)']]], [/valute/i, [['EURUSD=X', 'Euro / dollaro']]]];
+function lineSvg(sd, sp, nome) {
+  const W = 420, H = 130, D = sd.map(d => new Date(d + 'T00:00:00Z')), x = d3.scaleUtc().domain([D[0], D[D.length - 1]]).range([48, W - 8]), y = d3.scaleLinear().domain(d3.extent(sp)).nice().range([H - 18, 8]);
+  const svg = d3.create('svg').attr('viewBox', `0 0 ${W} ${H}`).attr('width', '100%').attr('role', 'img').attr('aria-label', nome + ': ultimo anno');
+  y.ticks(4).forEach(t => { svg.append('line').attr('x1', 48).attr('x2', W - 8).attr('y1', y(t)).attr('y2', y(t)).attr('stroke', css('--line')); svg.append('text').attr('x', 44).attr('y', y(t) + 3).attr('text-anchor', 'end').attr('font-size', 10).attr('fill', css('--muted')).text(t.toLocaleString('it-IT')); });
+  x.ticks(4).forEach(t => svg.append('text').attr('x', x(t)).attr('y', H - 4).attr('text-anchor', 'middle').attr('font-size', 10).attr('fill', css('--muted')).text(itLocale.utcFormat('%b %y')(t)));
+  svg.append('path').attr('d', d3.area().x((v, j) => x(D[j])).y0(H - 18).y1(v => y(v))(sp)).attr('fill', 'currentColor').attr('fill-opacity', 0.14);
+  svg.append('path').attr('d', d3.line().x((v, j) => x(D[j])).y(v => y(v))(sp)).attr('fill', 'none').attr('stroke', 'currentColor').attr('stroke-width', 2.2);
+  svg.append('circle').attr('cx', x(D[D.length - 1])).attr('cy', y(sp[sp.length - 1])).attr('r', 3.5).attr('fill', 'currentColor');
+  return svg.node();
+}
+function temaBox(k) {
+  const t = TEMI[k], d = el('div', 'segnews'); if (!t) return d;
+  const b = el('div', 'box'); b.append(el('h4', null, 'La situazione'), el('div', null, t.testo || '')); if (t.fonte) { const f = el('div', 'src'); f.append(link(t.fonte, t.url, (t.data || '').split('-').reverse().join('/'))); b.append(f); } d.append(b);
+  const gr = el('div', 'tema-graf'); d.append(el('h4', null, 'Il grafico'), gr);
+  const serie = (TEMA_SERIE.find(x => x[0].test(t.titolo)) || [])[1];
+  if (t.grafico && mkSeries()[t.grafico]) requestAnimationFrame(() => { const cb = el('div', 'mkt-chart'); gr.append(cb); if (miniChart(cb, t.grafico)) gr.append(el('div', 'ev-meta', mkSeries()[t.grafico].cap)); });
+  else if (serie) (async () => { try { if (!EST_IND) EST_IND = await (await fetch('indici.json?' + Date.now(), {cache: 'no-store'})).json(); const M = {}; EST_IND.gruppi.forEach(g => g.righe.forEach(r => M[r.s] = r));
+    serie.forEach(([sy, nome]) => { const r = M[sy]; if (!r) return; const f = el('figure', 'mat-fig tema-fig'); f.append(el('figcaption', null, nome + ' · ultimo anno · ultimo valore ' + r.p.toLocaleString('it-IT', {maximumFractionDigits: r.p < 10 ? 4 : 2})), lineSvg(r.sd, r.sp, nome)); gr.append(f); }); } catch (e) { gr.append(el('p', 'muted', 'Grafico non disponibile.')); } })();
+  else requestAnimationFrame(() => { const utili = /utili/i.test(t.titolo), key = utili ? 'spx' : 'vix', cb = el('div', 'mkt-chart'); gr.append(cb); if (miniChart(cb, key)) gr.append(el('div', 'ev-meta', (utili ? 'Per gli utili non c\'è una serie in dashboard: come riferimento, ' : 'Riferimento per gli appuntamenti in calendario: ') + mkSeries()[key].cap)); });
+  d.append(el('h4', null, 'Ultime notizie'));
+  const re = (TEMA_NEWS.find(x => x[0].test(t.titolo)) || [])[1], da = new Date(Date.parse(EVAL.data_as_of || EVAL.at.slice(0, 10)) - 7 * 864e5).toISOString().slice(0, 10);
+  const nel = x => String(x.data || x.visto) >= da, perTitolo = re && NEWS ? NEWS.voci.filter(x => nel(x) && re.test(x.titolo + ' ' + (x.tema || ''))) : [];
+  const voci = re && NEWS ? (perTitolo.length ? perTitolo : NEWS.voci.filter(x => nel(x) && re.test(x.sintesi || ''))).sort((p, q) => String(q.data || q.visto).localeCompare(String(p.data || p.visto))).slice(0, 5) : [];
+  const ul = el('ul', 'ext');
+  voci.forEach(x => { const li = el('li'); li.append(el('b', null, x.titolo)); const f = el('div', 'src'); f.append(link((NFONTI.find(n => n[0] === x.fonte) || [0, x.fonte])[1], x.abbonamento ? null : x.url, x.data ? x.data.split('-').reverse().join('/') : '')); li.append(f); ul.append(li); });
+  if (!voci.length) ul.append(el('li', null, 'Nessuna notizia su questo tema negli ultimi 7 giorni.'));
+  d.append(ul, el('h4', null, 'Come leggerlo'));
+  return d;
+}
 function mkSeries() {
   if (MK) return MK; const A = () => new Float64Array(N).fill(NaN);
   const sma = (x, k) => { const o = A(); let s = 0, n = 0; for (let i = 0; i < N; i++) { if (!isNaN(x[i])) { s += x[i]; n++; } if (i >= k && !isNaN(x[i - k])) { s -= x[i - k]; n--; } if (n === k) o[i] = s / k; } return o; };
@@ -2166,7 +2212,7 @@ function renderMkt() {
   const sec = el('div', 'mkt-sec'); sec.append(el('h3', null, 'La situazione')); (R.situazione && R.situazione.length ? R.situazione : (EVAL.in_breve || [])).forEach(t => sec.append(el('p', null, t))); body.append(sec);
   const temi = R.temi && R.temi.length ? R.temi : (EVAL.esterno || []).map(e => ({titolo: e.tema, testo: e.lettura, segno: e.segno, fonte: e.fonte, url: e.url, data: e.data}));
   if (temi.length) { const g = el('div', 'mkt-temi');
-    for (const t of temi) { const c = el('div', 'mkt-tema ' + (SEGCL[String(t.segno || '').toLowerCase()] || '')); c.dataset.help = t.grafico && HELP['mk_' + t.grafico] ? 'mk_' + t.grafico : 'mk_tema'; c.title = 'Clicca per la spiegazione';
+    for (const [ti, t] of temi.entries()) { const c = el('div', 'mkt-tema ' + (SEGCL[String(t.segno || '').toLowerCase()] || '')); const base = t.grafico && HELP['mk_' + t.grafico] ? 'mk_' + t.grafico : 'mk_tema', key = 'tm' + ti; HELP[key] = [t.titolo || 'Tema', ...HELP[base].slice(1)]; EX[key] = EX[base]; TEMI[key] = t; c.dataset.help = key; c.tabIndex = 0; c.addEventListener('keydown', e => { if (e.key === 'Enter') openHelp(key); }); c.title = 'Clicca per notizie, grafico e spiegazione';
       const h = el('h4'), dot = el('i'); dot.style.background = css(SEGNO[String(t.segno || '').toLowerCase()] || '--muted'); h.append(dot, t.titolo || ''); c.append(h, el('p', null, t.testo || ''));
       if (t.grafico) { const cb = el('div', 'mkt-chart'); c.append(cb); g.append(c); if (miniChart(cb, t.grafico)) { const S = mkSeries()[t.grafico]; c.append(el('div', 'cap', t.grafico === 'quota' ? 'Quota in azioni consigliata · ultimo anno' : S.cap)); } else cb.remove(); } else g.append(c);
       if (t.fonte) { const s = el('div', 'src'); s.append('Fonte: '); const u = safeUrl(t.url); if (u) { const an = el('a', null, t.fonte); an.href = u; an.target = '_blank'; an.rel = 'noopener noreferrer'; s.append(an); } else s.append(t.fonte); if (t.data) s.append(' · ' + t.data.split('-').reverse().join('/')); c.append(s); } }
@@ -2352,7 +2398,7 @@ function drawIfiSpark(i) {
   const sp = document.getElementById('ifiSpark'), n = 60, a = Math.max(0, i - n + 1), V = [];
   for (let k = a; k <= i; k++) V.push(IFI[k]);
   const ok = V.filter(x => !isNaN(x)); if (ok.length < 5) { sp.textContent = ''; return; }
-  const W = 170, H = 62, m = {l: 2, r: 6, t: 6, b: 14}, lo = Math.min(0, d3.min(ok) - 5) , hi = Math.max(100, d3.max(ok) + 5);
+  const W = Math.max(220, Math.round(sp.clientWidth || 320)), H = 100, m = {l: 2, r: 5, t: 6, b: 16}, lo = Math.min(0, d3.min(ok) - 5) , hi = Math.max(100, d3.max(ok) + 5);
   const lo2 = Math.max(0, d3.min(ok) - 8), hi2 = Math.min(100, d3.max(ok) + 8);
   const x = d3.scaleLinear().domain([0, V.length - 1]).range([m.l, W - m.r]), y = d3.scaleLinear().domain([lo2, hi2]).range([H - m.b, m.t]);
   const colr = getComputedStyle(document.getElementById('stateChip')).color || css('--navy');
@@ -2363,8 +2409,8 @@ function drawIfiSpark(i) {
   svg.append('path').attr('d', ln(V)).attr('fill', 'none').attr('stroke', colr).attr('stroke-width', 1.8).attr('stroke-linejoin', 'round');
   const lastK = V.length - 1; svg.append('circle').attr('cx', x(lastK)).attr('cy', y(V[lastK])).attr('r', 3).attr('fill', colr);
   const first = ok[0], d = V[lastK] - first;
-  svg.append('text').attr('x', m.l).attr('y', H - 2).attr('font-size', 9).attr('fill', css('--muted')).text('12 sett. fa ' + Math.round(first));
-  svg.append('text').attr('x', W - m.r).attr('y', H - 2).attr('text-anchor', 'end').attr('font-size', 9).attr('font-weight', 700).attr('fill', d > 1 ? css('--risk') : d < -1 ? css('--ok') : css('--muted')).text((d > 0 ? '+' : '') + Math.round(d));
+  svg.append('text').attr('x', m.l).attr('y', H - 3).attr('font-size', 11).attr('fill', css('--muted')).text('12 sett. fa ' + Math.round(first));
+  svg.append('text').attr('x', W - m.r).attr('y', H - 3).attr('text-anchor', 'end').attr('font-size', 11).attr('font-weight', 700).attr('fill', d > 1 ? css('--risk') : d < -1 ? css('--ok') : css('--muted')).text((d > 0 ? '+' : '') + Math.round(d));
   sp.replaceChildren(svg.node());
 }
 // ---- grafico dettagliato dell'indice di rischio (12 mesi) ----
@@ -2846,7 +2892,7 @@ function rangeStart() { if (!st.years) return 0; const t0 = new Date(T[N - 1]); 
 function drawMain() {
   const box = document.getElementById('mainChart'); if (!box) return;
   const W = Math.max(320, box.clientWidth), narrow = W < 560, tab = !narrow && W < 960; // tablet (iPad): più alto, per non apparire schiacciato
-  const m = {l: narrow ? 44 : 56, r: narrow ? 30 : 40, t: 10, b: 44}, gap = tab ? 22 : 18;
+  const m = {l: narrow ? 36 : 42, r: narrow ? 16 : 22, t: 10, b: 44}, gap = tab ? 22 : 18;
   const h1 = narrow ? 210 : tab ? 330 : 290, h2 = narrow ? 130 : tab ? 200 : 160, H = m.t + h1 + gap + h2 + m.b;
   box.style.minHeight = H + 'px';
   const i0 = rangeStart(), idx = d3.range(i0, N);
@@ -2872,7 +2918,7 @@ function drawMain() {
   svg.append('g').attr('class', 'axis').attr('transform', `translate(0,${H - m.b})`).call(xa).attr('font-size', null).attr('font-family', null);
   { const xl = x(T[N - 1]); // ultimo giorno sotto l'asse delle date
     svg.append('line').attr('x1', xl).attr('x2', xl).attr('y1', H - m.b).attr('y2', H - m.b + 22).attr('stroke', css('--navy-2')).attr('stroke-width', 1.5);
-    svg.append('text').attr('x', xl).attr('y', H - 6).attr('text-anchor', 'end').attr('font-size', 11.5).attr('font-weight', 700).attr('fill', css('--navy-2')).text('Ultimo giorno: ' + itLocale.utcFormat('%e %B %Y')(T[N - 1]));
+    svg.append('text').attr('x', xl).attr('y', H - 6).attr('text-anchor', 'end').attr('font-size', 11.5).attr('font-weight', 700).attr('fill', css('--navy-2')).text(narrow ? 'Ultimo: ' + itLocale.utcFormat('%d/%m/%y')(T[N - 1]) : 'Ultimo giorno: ' + itLocale.utcFormat('%e %B %Y')(T[N - 1]));
     svg.append('text').attr('x', x(T[i0])).attr('y', H - 6).attr('font-size', 11).attr('fill', css('--muted')).text('Dal ' + fmtDl(T[i0])); }
   // soglia
   svg.append('line').attr('x1', m.l).attr('x2', W - m.r).attr('y1', y2(st.th)).attr('y2', y2(st.th)).attr('stroke', css('--risk')).attr('stroke-dasharray', '4 4').attr('opacity', .7);
@@ -3341,7 +3387,7 @@ const SBMAP = { aav: 'consiglio', aav_reg: 'quota', aav_comp: 'quota', aav_tr: '
 // ------------------------------------------------------------------ v4.0: spiegazioni del modello 2.0
 Object.assign(HELP, {
   consiglio: ['Consiglio', 'Indica quanta parte di un portafoglio tutto azionario tenere in azioni oggi, e cosa fare rispetto alla seduta precedente. Esci = scesa di almeno 10 punti fino al 20% o meno; Riduci = scesa di almeno 10 punti; Mantieni = cambiata meno di 10 punti; Aumenta = salita di almeno 10 punti; Entra = salita partendo dal 20% o meno. Tutte le quote sono a passi del 10%.', 'La quota nasce in tre passi. 1) Il modello di base (allocazione adattiva) calcola una quota da tendenza, momento, ampiezza, rischio interno, credito e volatilità. 2) I segnali precoci, se confermati, mettono un tetto a quella quota secondo il tuo profilo. 3) Quando l\'allerta rientra, il tetto risale a tranche di 10 punti. Sotto la quota trovi lo stato e i tre motivi principali: clicca su ciascuno per la spiegazione.', 'Pesi e soglie sono fissi e uguali per tutti: l\'unica cosa che scegli è il tuo profilo. È un\'indicazione generale, non un consiglio personalizzato: non considera tasse, costi e la tua situazione. Il modello 2.0 è in prova: i risultati sul passato sono nella sezione "Prove del modello".'],
-  quota: ['Quota in azioni consigliata, mese per mese', 'Una barra per ogni fine mese degli ultimi 3 anni; l\'ultima è la situazione attuale. È la stessa quota del riquadro Consiglio, calcolata con il profilo scelto: se cambi profilo le barre si ricalcolano.', 'Passando sopra una barra vedi il motivo di quel mese. Verde da 90%, giallo 70–80%, arancione 50–60%, rosso fino a 40%.'],
+  quota: ['Quota in azioni consigliata, mese per mese', 'Una riga per anno e una barra per ogni fine mese; la barra nel riquadro blu è la situazione attuale. È la stessa quota del riquadro Consiglio, calcolata con il profilo scelto: se cambi profilo le barre si ricalcolano.', 'Passando sopra una barra vedi il motivo di quel mese. Verde da 90%, giallo 70–80%, arancione 50–60%, rosso fino a 40%.'],
   myeq: ['Per il tuo portafoglio', 'Il Consiglio parla di un portafoglio tutto in azioni. Nel tuo profilo indichi la quota massima in azioni che vuoi avere (per esempio 60%): qui vedi la quota reale da tenere, cioè quota massima × quota del Consiglio.', 'È una semplice proporzione: non considera tasse, costi e la tua situazione. Non è un consiglio personalizzato. Per cambiare la quota massima clicca su "Profilo" in alto nel riquadro.'],
   stato2: ['Stato dei segnali', 'Riassume in una parola cosa dicono i segnali precoci. Normale: nessun segnale, vale la quota del modello di base. Allerta: i segnali salgono (punteggio da 55) ma non sono confermati, la quota non cambia. Riduzione: segnali confermati, la quota scende di 10 punti per seduta fino al tetto del tuo profilo e non può aumentare. Rientro graduale: l\'allerta è finita e il tetto risale a tranche di 10 punti. Dati insufficienti: mancano troppe serie, la quota può solo scendere.', 'Lo stato non cambia per un solo giorno storto: per accendere la riduzione servono 3 chiusure su 5 con punteggio da 65 in su e almeno 2 famiglie di segnali in peggioramento; per spegnerla 3 chiusure su 5 sotto 55.'],
   segnali: ['Segnali precoci', 'Cercano i primi segni di deterioramento quando l\'indice è ancora vicino ai massimi, prima che scenda. Sono cinque famiglie, ognuna da 0 a 100 (100 = la situazione peggiore degli ultimi 5 anni): ampiezza in peggioramento 30%, indice che regge mentre i titoli medi cedono 20%, credito 20%, grandi titoli tecnologici 15%, rotazione verso i settori difensivi 15%. Il punteggio è la loro media pesata. Ogni valore usa solo i dati disponibili fino a quel giorno.', 'Quando il punteggio resta da 65 in su per 3 chiusure su 5 e almeno 2 famiglie sono in peggioramento scatta la riduzione: la quota non supera il tetto del tuo profilo (Prudente 40%, Bilanciato 50%, Dinamico 60%, Reattivo 70%). Il tetto conta solo se il modello di base è ancora sopra quel livello: non aggiunge un secondo taglio a una quota già bassa.', 'Limiti: dal 2000 il segnale si è acceso circa 60 volte, più di due l\'anno, e molte volte non è seguito un calo importante. Nelle prove sul passato ha ridotto un po\' la perdita massima sull\'intero periodo, ma dal 2010 non ha migliorato il risultato del modello di base. È una ricerca in prova, non un sistema validato.'],
@@ -3459,6 +3505,7 @@ function helpContent(k) {
     g.querySelector('.hi span').textContent = t.hi; g.querySelector('.lo span').textContent = t.lo; out.push(g);
   }
   if (/^seg\d+$/.test(k)) out.push(segBox(k));
+  if (/^tm\d+$/.test(k)) out.unshift(temaBox(k));
   if (/^tit\d+$/.test(k)) out.push(titBox(k));
   if (k === 'pesidist') out.push(pesiTable());
   if (k === 'semaforo' && QF) { const i = st.sel, [sk] = semaforo(i), b = el('div', 'sema-now'); b.style.setProperty('--sc', `var(${SEMA[sk][1]})`); b.append(el('b', null, SEMA[sk][0] + ' · ' + fmtDl(T[i]).trim()), el('span', null, inBreve(i))); out.unshift(b); }
