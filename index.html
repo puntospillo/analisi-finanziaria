@@ -1359,7 +1359,7 @@ const EVAL_TRIGGER_ID = "trig_01JUVzUSZf92iP2qE7fLPynn"; // compito "valutazione
 const APP_VERSION = '2.7';
 const DEF_GI = 0.5; // peso predefinito del gruppo «Grandi investitori istituzionali»
 const CHANGELOG = [
-  ['2.7', '16/12/2026', ['Sentiment, investitori, valutazione e macro: barre anno per anno con i numeri nei riquadri; medie mensili nelle finestre.']],
+  ['2.7', '16/12/2026', ['Sentiment, investitori, valutazione e macro: barre anno per anno con i numeri nei riquadri; medie mensili nelle finestre (giorno per giorno fino a 1 anno).']],
   ['2.6', '16/12/2026', ['Grandi investitori: barre «al rialzo / al ribasso» al posto del grafico a due linee.', 'Grafici: date sull\'asse mai sovrapposte.']],
   ['2.5', '16/12/2026', ['Sentiment, grandi investitori, valutazione e macro: riquadri più compatti e affiancati.']],
   ['2.4', '16/12/2026', ['Spread BTP-Bund: grafico a linea su 10 anni con scelta del periodo.', 'Borse e materie prime: spiegazione accanto al grafico, con tendenza positiva o negativa.', 'Calendario: elenco delle scadenze con data e spiegazione.', 'Sentiment, grandi investitori, valutazione e macro: riquadri raggruppati, nomi chiari, numeri e grafici.']],
@@ -2212,8 +2212,10 @@ function grafico(o) {
   function draw() {
     const W = Math.round(box.clientWidth); if (W < 60) return; last = W;
     const H = o.height || (W < 500 ? 230 : 310), m = {l: 4, r: W < 500 ? 50 : 62, t: 18, b: 24};
-    let i0 = 0; if (sel) { const t0 = D[n - 1] - sel * 864e5; i0 = Math.max(0, D.findIndex(d => d >= t0)); }
-    const X = D.slice(i0), S = o.series.map((q, k) => { let v = q.v.slice(i0).map(z => z == null || isNaN(z) ? null : z); if (o.rebase) { const f = v.find(z => z != null); if (f) v = v.map(z => z == null ? null : z / f * 100); } return Object.assign({}, q, {k, v}); });
+    // o.fine = stesse serie giorno per giorno, usate quando il periodo scelto è corto (fino a 1 anno)
+    const fine = o.fine && sel && sel <= 366 ? o.fine : null, DD = fine ? fine.dates : D;
+    let i0 = 0; if (sel) { const t0 = DD[DD.length - 1] - sel * 864e5; i0 = Math.max(0, DD.findIndex(d => d >= t0)); }
+    const X = DD.slice(i0), S = o.series.map((q, k) => { let v = (fine ? fine.v[k] : q.v).slice(i0).map(z => z == null || isNaN(z) ? null : z); if (o.rebase) { const f = v.find(z => z != null); if (f) v = v.map(z => z == null ? null : z / f * 100); } return Object.assign({}, q, {k, v}); });
     const V = S.filter(q => !hidden.has(q.k)), all = V.flatMap(q => q.v).filter(z => z != null); if (all.length < 2) return;
     let lo = d3.min(all), hi = d3.max(all); (o.refs || []).forEach(r => { if (!o.rebase) { lo = Math.min(lo, r.y); hi = Math.max(hi, r.y); } });
     const pad = (hi - lo) * 0.1 || 1, dom = o.dom || [null, null]; lo = dom[0] != null ? dom[0] : lo - pad; hi = dom[1] != null ? dom[1] : hi + pad;
@@ -2615,9 +2617,9 @@ function openConfCard(id) {
   para(pv, 'Ruolo nel modello: ' + (gk && st[gk] > 0 ? 'concorre al calcolo dell\'indice con il gruppo "' + grp[1] + '".' : 'oggi non entra nel calcolo dell\'indice di rischio (nei test non migliora la previsione o cambia segno nel tempo): serve come controllo e conferma.')).className = 'rnote';
   // 3) grafici
   const sa = sec('Anno per anno'); sa.append(barreAnni(a, id, c.name, idx));
-  const sc = sec('Andamento negli ultimi 5 anni (media di ogni mese)'); const b1 = document.createElement('div'); b1.className = 'chart-box'; sc.append(b1);
+  const sc = sec('Andamento (fino a 1 anno: giorno per giorno · oltre: media di ogni mese)'); const b1 = document.createElement('div'); b1.className = 'chart-box'; sc.append(b1);
   const i0 = Math.max(0, last - 1260), V = [], PP = []; for (let k = i0; k <= last; k++) { if (!isNaN(a[k])) V.push({t: T[k], v: a[k]}); if (pa && !isNaN(pa[k])) PP.push({t: T[k], v: pa[k]}); }
-  const sp = sec('Livello di rischio 0–100 (media di ogni mese)'); const b2 = document.createElement('div'); b2.className = 'chart-box'; sp.append(b2);
+  const sp = sec('Livello di rischio 0–100 (fino a 1 anno: giorno per giorno · oltre: media di ogni mese)'); const b2 = document.createElement('div'); b2.className = 'chart-box'; sp.append(b2);
   const lg = document.createElement('div'); lg.className = 'legend4'; lg.innerHTML = LEGEND4; sp.append(lg);
   para(sp, 'Il percentile dice quanto il valore di oggi è alto rispetto agli ultimi 5 anni: 78 vuol dire che solo il 22% dei giorni ha avuto un valore più rischioso. Le fasce di sfondo indicano il livello: verde, giallo, arancione, rosso.');
   // 4) cosa significa
@@ -2635,8 +2637,8 @@ function openConfCard(id) {
   dlg.querySelector('.help-in').scrollTop = 0;
   if (CINFO[id]) sb.after(Object.assign(el('p', 'cg-s', CINFO[id].f(a[last])), {}), el('div', 'ev-meta', CINFO[id].s + ' · nome tecnico: ' + c.name));
   const asse = v => nf(v, /cot|aaii/.test(id) ? 0 : id === 'cape' ? 1 : 2);
-  if (V.length > 5) { const m = mensili(V), media = d3.mean(V, x => x.v); b1.append(grafico({label: c.name, dates: m.map(x => x.t), series: [{name: CINFO[id] ? CINFO[id].t : c.name, v: m.map(x => x.v), color: '#1d4ed8'}], def: 0, change: false, height: 250, fmt: asse, refs: [{y: media, label: 'media 5 anni ' + asse(media)}]})); }
-  if (PP.length > 5) { const m = mensili(PP); b2.append(grafico({label: c.name + ', livello di rischio', dates: m.map(x => x.t), series: [{name: 'Rischio 0–100', v: m.map(x => x.v), color: '#111827', area: false}], def: 0, dom: [0, 100], change: false, ext: false, height: 230, fmt: v => String(Math.round(v)), zones: [[0, 40, css('--ok')], [40, 55, css('--yel')], [55, 70, css('--amber')], [70, 100, css('--risk')]]})); }
+  if (V.length > 5) { const m = mensili(V), media = d3.mean(V, x => x.v); b1.append(grafico({label: c.name, dates: m.map(x => x.t), series: [{name: CINFO[id] ? CINFO[id].t : c.name, v: m.map(x => x.v), color: '#1d4ed8'}], def: 0, change: false, height: 250, fmt: asse, fine: {dates: V.map(x => x.t), v: [V.map(x => x.v)]}, refs: [{y: media, label: 'media 5 anni ' + asse(media)}]})); }
+  if (PP.length > 5) { const m = mensili(PP); b2.append(grafico({label: c.name + ', livello di rischio', dates: m.map(x => x.t), series: [{name: 'Rischio 0–100', v: m.map(x => x.v), color: '#111827', area: false}], def: 0, dom: [0, 100], change: false, ext: false, height: 230, fine: {dates: PP.map(x => x.t), v: [PP.map(x => x.v)]}, fmt: v => String(Math.round(v)), zones: [[0, 40, css('--ok')], [40, 55, css('--yel')], [55, 70, css('--amber')], [70, 100, css('--risk')]]})); }
 }
 let FROWS = [];
 function buildWeights() {

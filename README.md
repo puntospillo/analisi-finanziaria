@@ -12,7 +12,7 @@ Dashboard sul rischio del mercato azionario americano (S&P 500): indice di risch
 `index.html` pagina · `lib/` librerie (d3, jsPDF, html-to-image) · `ifi_data.json` dati e indice · `extra_data.json` serie per i segnali precoci e S&P 500 con dividendi (`SPXTR`), agganciate per data · `valutazione.json` ultima valutazione · `update_status.json`, `valutazione_stato.json` stato · `archivio/` report mensili e opportunità · `cache/` dati riusati tra un aggiornamento e l'altro · `code/` calcolo · `tools/` comandi.
 
 ## Versione 2.7 (16/12/2026)
-- Indicatori esterni: barre annuali nei riquadri, medie mensili nelle finestre.
+- Indicatori esterni: barre annuali nei riquadri, medie mensili nelle finestre (dati giornalieri fino a 1 anno).
 
 ## Versione 2.6 (16/12/2026)
 - Grandi investitori: barre divergenti rialzo/ribasso; date degli assi non sovrapposte.
