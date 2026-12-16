@@ -1066,6 +1066,10 @@ body.tech-on .secnav .tl{display:inline-block}
 .hero #moreCard .tile .pill{font-size:.6rem;padding:1px 6px;justify-self:start}
 .hero #moreCard .tile>div:not(.eyebrow):not(.v):not(.s):not(.bar):not(.delta):not(.why){font-size:.68rem!important;line-height:1.3;display:-webkit-box;-webkit-box-orient:vertical;-webkit-line-clamp:5;overflow:hidden}
 }
+.mkt-upd{gap:2px 8px;padding:6px 10px;font-size:.78rem;line-height:1.3;border-radius:10px;border-left-width:4px}
+.mkt-upd b{font-size:.82rem}
+.mkt-upd .pill{font-size:.66rem;padding:1px 8px;margin:0}
+.mkt-upd .sub{font-size:.68rem;line-height:1.3}
 </style>
 
 
@@ -1338,9 +1342,10 @@ const EVAL_TRIGGER_ID = "trig_01JUVzUSZf92iP2qE7fLPynn"; // compito "valutazione
   sm.call(this);
   if (this.classList.contains('help')) { const top = () => { this.scrollTop = 0; const h = this.querySelector('.help-in'); if (h) h.scrollTop = 0; }; top(); requestAnimationFrame(top); setTimeout(top, 400); }
 }; })();
-const APP_VERSION = '2.2';
+const APP_VERSION = '2.3';
 const DEF_GI = 0.5; // peso predefinito del gruppo «Grandi investitori istituzionali»
 const CHANGELOG = [
+  ['2.3', '16/12/2026', ['Riquadro «Aggiornata» della valutazione di mercato più piccolo.']],
   ['2.2', '16/12/2026', ['Vista orizzontale (PC e iPad): Consiglio, indice di rischio e sei riquadri affiancati, compatti e alla stessa altezza.']],
   ['2.1', '16/12/2026', ['Indice di rischio e segnale di shock più compatti.']],
   ['2.0', '16/12/2026', ['Riquadro «Quota del tuo portafoglio» con il profilo scelto, in azzurro e senza formule.', 'Quota mese per mese su una sola riga con barre strette: si parte dai mesi recenti e si scorre a sinistra.', 'Grafici delle finestre al clic rifatti: scelta del periodo, lettura dei valori toccando il grafico, massimo e minimo, linee da mostrare o nascondere.', 'Materie prime: riquadro in pagina come prima; al clic tabella e un grafico per ciascuna con colori diversi.', 'Temi del momento: al clic si vedono situazione, grafico e ultime notizie.', 'Segnali precoci: spiegata la differenza con l\'indice di rischio.', 'Idee ricontrollate una per una; tolta la voce fissa «da evitare» sui semiconduttori.']]

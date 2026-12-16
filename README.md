@@ -2,7 +2,7 @@
 
 Dashboard sul rischio del mercato azionario americano (S&P 500): indice di rischio 0–100, quota in azioni consigliata per profilo (modello 2.0: allocazione adattiva + segnali precoci + rientro a tranche), valutazione di mercato con fonti, idee da approfondire, mercati esteri e materie prime, indicatori di sentiment e macro, prova sul passato.
 
-**Sito:** https://puntospillo.github.io/analisi-finanziaria/ · versione in fondo alla pagina (v2.2).
+**Sito:** https://puntospillo.github.io/analisi-finanziaria/ · versione in fondo alla pagina (v2.3).
 
 ## Come si aggiorna (solo su richiesta, con Claude)
 - **«aggiorna»** → `bash tools/aggiorna.sh`: scarica i dati di borsa, ricalcola, controlla che la pagina si apra, esegue `tools/verifica.py` (controlli di coerenza sui dati) e pubblica (circa 1 minuto e mezzo). Se qualcosa fallisce i file pubblicati restano invariati.
@@ -10,6 +10,9 @@ Dashboard sul rischio del mercato azionario americano (S&P 500): indice di risch
 
 ## File
 `index.html` pagina · `lib/` librerie (d3, jsPDF, html-to-image) · `ifi_data.json` dati e indice · `extra_data.json` serie per i segnali precoci e S&P 500 con dividendi (`SPXTR`), agganciate per data · `valutazione.json` ultima valutazione · `update_status.json`, `valutazione_stato.json` stato · `archivio/` report mensili e opportunità · `cache/` dati riusati tra un aggiornamento e l'altro · `code/` calcolo · `tools/` comandi.
+
+## Versione 2.3 (16/12/2026)
+Riquadro «Aggiornata» della valutazione di mercato più piccolo.
 
 ## Versione 2.2 (16/12/2026)
 Vista orizzontale (PC e iPad): Consiglio, indice di rischio e sei riquadri affiancati e alla stessa altezza.
