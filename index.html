@@ -135,11 +135,15 @@ button{cursor:pointer}
 .gp-nota{margin:6px 0 0;padding:8px 10px;border-radius:8px;background:#eef2ff;border-left:4px solid #1d4ed8;font-size:.82rem;line-height:1.45}
 .verd{display:grid;gap:3px;margin:0 0 10px;padding:10px 12px;border-radius:10px;border-left:6px solid var(--risk);background:var(--risk-soft);font-size:.88rem;line-height:1.45}.verd.su{border-color:var(--ok);background:var(--ok-soft)}.verd>b{font-size:1.02rem;color:var(--risk)}.verd.su>b{color:var(--ok)}.verd small{color:var(--muted);font-size:.76rem}
 .scad{list-style:none;margin:6px 0 0;padding:0;display:grid;gap:8px}.scad li{display:grid;grid-template-columns:62px 1fr;gap:10px;align-items:start;border:1px solid var(--line);border-radius:10px;padding:8px;background:var(--panel)}.scad li.past{opacity:.5}.scad-d{display:grid;justify-items:center;background:#1d4ed8;color:#fff;border-radius:8px;padding:5px 2px}.scad li.now .scad-d{background:#dc2626}.scad-d b{font-size:1.25rem;line-height:1.15;white-space:nowrap}.scad-d b.due{font-size:.95rem}.scad-d small{font-size:.68rem;text-transform:uppercase}.scad-c{display:grid;gap:6px;min-width:0}.scad-q{font-size:.68rem;font-weight:700;text-transform:uppercase;color:var(--muted)}.scad-e{display:grid;gap:1px}.scad-e b{font-size:.92rem}.scad-e span{font-size:.8rem;color:var(--muted);line-height:1.35}
-#confGrid{display:grid;gap:18px}.cg{--cg:#1d4ed8;display:grid;gap:8px;min-width:0}.cg-sen{--cg:#db2777}.cg-val{--cg:#c98a00}.cg-mac{--cg:#0f766e}
-.cg-h{display:flex;flex-wrap:wrap;gap:6px 12px;align-items:center;justify-content:space-between;background:var(--cg);color:#fff;border-radius:8px;padding:8px 12px}.cg-h h3{margin:0;font-size:1rem;color:#fff}.cg-w{font-size:.74rem;background:rgba(255,255,255,.22);border-radius:99px;padding:2px 9px}.cg-i{margin:0;font-size:.84rem;line-height:1.45;color:var(--muted)}
-.cg .sm{align-content:start;gap:6px}.cg-mini{min-height:120px;min-width:0;overflow:hidden}.cg .sm .t{font-size:.98rem;font-weight:800}.cg-v{display:flex;justify-content:space-between;align-items:baseline;gap:8px}.cg-v>b{font-size:1.55rem}.cg-tag{font-size:.66rem;font-weight:700;text-transform:uppercase;color:var(--cg);border:1px solid var(--cg);border-radius:99px;padding:1px 8px;white-space:nowrap}.cg-s{font-size:.84rem;line-height:1.45;margin:0}
-.cg-r{display:grid;gap:4px}.cg-r>span{font-size:.78rem;font-weight:700}.cg-bar{position:relative;height:9px;border-radius:99px;background:linear-gradient(90deg,var(--ok) 0 40%,var(--yel) 40% 55%,var(--amber) 55% 70%,var(--risk) 70%)}.cg-bar i{position:absolute;top:-3px;width:5px;height:15px;margin-left:-2.5px;border-radius:3px;background:#111827;box-shadow:0 0 0 2px #fff}
-.cg-n{display:grid;grid-template-columns:repeat(3,1fr);gap:4px}.cg-n div{display:grid;border:1px solid var(--line);border-radius:6px;padding:3px 5px;background:var(--panel);min-width:0}.cg-n em{font-style:normal;font-size:.64rem;color:var(--muted)}.cg-n b{font-size:.8rem}.cg-cmp{border:1px solid var(--line);border-radius:10px;padding:8px}
+#confGrid{display:grid;gap:10px;grid-template-columns:minmax(0,1fr)}.cg{--cg:#1d4ed8;display:grid;gap:6px;min-width:0;align-content:start}.cg-sen{--cg:#db2777}.cg-val{--cg:#c98a00}.cg-mac{--cg:#0f766e}
+.cg-h{display:flex;flex-wrap:wrap;gap:4px 10px;align-items:center;justify-content:space-between;background:var(--cg);color:#fff;border-radius:7px;padding:4px 10px}.cg-h h3{margin:0;font-size:.86rem;color:#fff}.cg-w{font-size:.66rem;background:rgba(255,255,255,.22);border-radius:99px;padding:1px 8px}.cg-i{margin:0;font-size:.72rem;line-height:1.3;color:var(--muted)}
+.cg .small-multi{gap:8px}.cg .sm{align-content:start;gap:3px;padding:7px 9px}.cg-mini{height:46px;min-width:0;overflow:hidden}
+.cg-v{display:flex;justify-content:space-between;align-items:baseline;gap:8px}.cg .sm .t{font-size:.84rem;font-weight:800;line-height:1.2}.cg-v>b{font-size:1.05rem;white-space:nowrap}.cg .sm .n{font-size:.67rem;line-height:1.3}.cg-tag{font-weight:800;text-transform:uppercase;color:var(--cg);font-size:.62rem}.cg-s{font-size:.74rem;line-height:1.32;margin:0}
+.cg-r{display:flex;align-items:center;gap:8px}.cg-r>span{font-size:.7rem;font-weight:700;white-space:nowrap}.cg-bar{flex:1;position:relative;height:6px;border-radius:99px;background:linear-gradient(90deg,var(--ok) 0 40%,var(--yel) 40% 55%,var(--amber) 55% 70%,var(--risk) 70%)}.cg-bar i{position:absolute;top:-3px;width:4px;height:12px;margin-left:-2px;border-radius:3px;background:#111827;box-shadow:0 0 0 1.5px #fff}
+.cg-n{display:flex;flex-wrap:wrap;justify-content:space-between;gap:0 8px;font-size:.67rem;border-top:1px solid var(--line);padding-top:3px}.cg-n em{font-style:normal;color:var(--muted)}
+.cg-cmp{border:1px solid var(--line);border-radius:8px;padding:6px;min-width:0}.cg-cmp .gp-per button{padding:2px 7px;font-size:.66rem;min-height:0}.cg-cmp figcaption{font-size:.74rem}
+@media(min-width:900px){#confGrid{grid-template-columns:repeat(2,minmax(0,1fr))}.cg-inv,.cg-mac{grid-column:1/-1}.cg-inv .small-multi{grid-template-columns:minmax(0,1.5fr) repeat(2,minmax(0,1fr))}.cg-mac .small-multi{grid-template-columns:repeat(4,minmax(0,1fr))}.cg-sen .small-multi,.cg-val .small-multi{align-content:stretch}.cg-sen,.cg-val{grid-template-rows:auto auto 1fr}}
+@media(max-width:599px){#confGrid{grid-template-columns:repeat(2,minmax(0,1fr));gap:8px 6px}.cg-inv,.cg-mac{grid-column:1/-1}.cg-inv .small-multi,.cg-mac .small-multi{grid-template-columns:repeat(2,minmax(0,1fr))}.cg-cmp{grid-column:1/-1}.cg .small-multi{gap:6px}.cg-i,.cg .sm .cg-s,.cg .sm .n:not(.stale),.cg-sen .cg-w,.cg-val .cg-w{display:none}.cg .sm{padding:6px 7px}.cg-v{flex-direction:column;gap:0}.cg .sm .t{font-size:.76rem;min-height:2.4em}.cg-r{flex-direction:column;align-items:stretch;gap:3px}.cg-bar{flex:none;margin:2px 0}.cg-n{display:grid;gap:0}.cg-n span:last-child{display:none}.cg-sen,.cg-val{grid-template-rows:auto 1fr}.cg-h{padding:4px 7px}.cg-h h3{font-size:.76rem}}
 .qleg{display:flex;flex-wrap:wrap;gap:4px 14px;font-size:.74rem;color:var(--muted);margin-bottom:10px}
 /* riquadro situazione colorato */
 .nowbox{transition:background .2s,border-color .2s}
@@ -1232,7 +1236,7 @@ body.tech-on .secnav .tl{display:inline-block}
   </section>
 
   <section class="card" id="conferma">
-    <div class="card-head"><div><h2>Sentiment, grandi investitori, valutazione e macro<button class="hb" type="button" data-help="conferma" aria-label="Spiegazione">?</button></h2><p>Quattro domande: cosa fanno i grandi investitori, che umore hanno i risparmiatori, se il mercato è caro, come stanno tassi e credito. Solo i grandi investitori entrano nell'indice di rischio; gli altri si leggono come controllo. «Rischio 0–100» confronta il valore di oggi con gli ultimi 5 anni: 0 = tra i più tranquilli, 100 = tra i più rischiosi. Clicca un riquadro per i dettagli.</p></div></div>
+    <div class="card-head"><div><h2>Sentiment, grandi investitori, valutazione e macro<button class="hb" type="button" data-help="conferma" aria-label="Spiegazione">?</button></h2><p>Clicca un riquadro per spiegazione e storico. Rischio 0–100: rispetto agli ultimi 5 anni (100 = massimo). Nell'indice entrano solo i grandi investitori.</p></div></div>
     <div class="qleg"><span><span class="legend-dot" style="background:var(--ok)"></span>verde: percentile sotto 40</span><span><span class="legend-dot" style="background:var(--yel)"></span>giallo: 40–54</span><span><span class="legend-dot" style="background:var(--amber)"></span>arancione: 55–69</span><span><span class="legend-dot" style="background:var(--risk)"></span>rosso: 70 e oltre</span></div>
     <div id="confGrid"></div>
   </section>
@@ -1350,9 +1354,10 @@ const EVAL_TRIGGER_ID = "trig_01JUVzUSZf92iP2qE7fLPynn"; // compito "valutazione
   sm.call(this);
   if (this.classList.contains('help')) { const top = () => { this.scrollTop = 0; const h = this.querySelector('.help-in'); if (h) h.scrollTop = 0; }; top(); requestAnimationFrame(top); setTimeout(top, 400); }
 }; })();
-const APP_VERSION = '2.4';
+const APP_VERSION = '2.5';
 const DEF_GI = 0.5; // peso predefinito del gruppo «Grandi investitori istituzionali»
 const CHANGELOG = [
+  ['2.5', '16/12/2026', ['Sentiment, grandi investitori, valutazione e macro: riquadri più compatti e affiancati.']],
   ['2.4', '16/12/2026', ['Spread BTP-Bund: grafico a linea su 10 anni con scelta del periodo.', 'Borse e materie prime: spiegazione accanto al grafico, con tendenza positiva o negativa.', 'Calendario: elenco delle scadenze con data e spiegazione.', 'Sentiment, grandi investitori, valutazione e macro: riquadri raggruppati, nomi chiari, numeri e grafici.']],
   ['2.3', '16/12/2026', ['Riquadro «Aggiornata» della valutazione di mercato più piccolo.']],
   ['2.2', '16/12/2026', ['Vista orizzontale (PC e iPad): Consiglio, indice di rischio e sei riquadri affiancati, compatti e alla stessa altezza.']],
@@ -3251,15 +3256,12 @@ function miniStorico(a, nome) {
   return box;
 }
 function miniSvg(a, nome, W) {
-  const i0 = Math.max(0, N - 1260), H = 120, m = {l: 4, r: 4, t: 14, b: 26}, xs = d3.range(i0, N).filter(k => !isNaN(a[k])); if (xs.length < 6) return null;
-  const media = d3.mean(xs, k => a[k]), x = d3.scaleUtc([T[i0], T[N - 1]], [m.l, W - m.r]), y = d3.scaleLinear(d3.extent(xs, k => a[k]), [H - m.b, m.t]);
-  const svg = d3.create('svg').attr('viewBox', `0 0 ${W} ${H}`).attr('width', W).attr('height', H).attr('role', 'img').attr('aria-label', nome + ', ultimi 5 anni');
-  const txt = (xx, yy, t, anc) => svg.append('text').attr('x', xx).attr('y', yy).attr('font-size', 10.5).attr('text-anchor', anc || 'start').attr('fill', css('--muted')).text(t);
-  x.ticks(d3.utcYear).forEach(t => { svg.append('line').attr('x1', x(t)).attr('x2', x(t)).attr('y1', m.t).attr('y2', H - m.b).attr('stroke', css('--line')); if (x(t) > 12 && x(t) < W - 12) txt(x(t), H - 15, t.getUTCFullYear(), 'middle'); });
-  svg.append('line').attr('x1', m.l).attr('x2', W - m.r).attr('y1', y(media)).attr('y2', y(media)).attr('stroke', css('--muted')).attr('stroke-dasharray', '4 3');
-  svg.append('path').attr('d', d3.line().x(k => x(T[k])).y(k => y(a[k]))(xs)).attr('fill', 'none').attr('stroke', '#1d4ed8').attr('stroke-width', 1.8);
-  const l = xs[xs.length - 1]; svg.append('circle').attr('cx', x(T[l])).attr('cy', y(a[l])).attr('r', 4).attr('fill', '#1d4ed8').attr('stroke', '#fff').attr('stroke-width', 1.5);
-  txt(m.l, H - 2, '- - media 5 anni'); txt(W - m.r, H - 2, 'min ' + nf(y.domain()[0], 1) + ' · max ' + nf(y.domain()[1], 1), 'end');
+  const i0 = Math.max(0, N - 1260), H = 46, xs = d3.range(i0, N).filter(k => !isNaN(a[k])); if (xs.length < 6) return null;
+  const media = d3.mean(xs, k => a[k]), x = d3.scaleUtc([T[i0], T[N - 1]], [2, W - 5]), y = d3.scaleLinear(d3.extent(xs, k => a[k]), [H - 4, 4]);
+  const svg = d3.create('svg').attr('viewBox', `0 0 ${W} ${H}`).attr('width', W).attr('height', H).attr('role', 'img').attr('aria-label', nome + ', ultimi 5 anni; linea tratteggiata = media');
+  svg.append('line').attr('x1', 0).attr('x2', W).attr('y1', y(media)).attr('y2', y(media)).attr('stroke', css('--muted')).attr('stroke-dasharray', '4 3').attr('opacity', .7);
+  svg.append('path').attr('d', d3.line().x(k => x(T[k])).y(k => y(a[k]))(xs)).attr('fill', 'none').attr('stroke', '#1d4ed8').attr('stroke-width', 1.4);
+  const l = xs[xs.length - 1]; svg.append('circle').attr('cx', x(T[l])).attr('cy', y(a[l])).attr('r', 3).attr('fill', '#1d4ed8');
   return svg.node();
 }
 function buildConfirm() {
@@ -3269,25 +3271,27 @@ function buildConfirm() {
     const g = el('div', 'cg cg-' + key), h = el('div', 'cg-h');
     h.append(el('h3', null, nome), el('span', 'cg-w', st[gk] > 0 ? 'entra nell\'indice con peso ' + nf(st[gk], 2) : 'fuori dall\'indice: solo da leggere'));
     g.append(h, el('p', 'cg-i', intro));
+    const sm = el('div', 'small-multi');
     if (key === 'inv' && items.length === 2) {
       const i0 = Math.max(0, lastIdx(COL.cot_am) - 1260), idx = d3.range(i0, lastIdx(COL.cot_am) + 1);
-      const cf = el('div', 'cg-cmp'); cf.append(grafico({title: 'Chi scommette al rialzo e chi al ribasso (% dei contratti aperti)', dates: idx.map(k => T[k]), series: [{name: 'Fondi tradizionali', v: idx.map(k => COL.cot_am[k]), color: '#1d4ed8', area: false}, {name: 'Hedge fund', v: idx.map(k => COL.cot_lev[k]), color: '#db2777', area: false}], def: 731, change: false, ext: false, refs: [{y: 0, label: 'sopra zero = al rialzo · sotto = al ribasso'}], fmt: v => (v > 0 ? '+' : '') + nf(v, 0)}));
-      g.append(cf);
+      const cf = el('div', 'cg-cmp'); cf.append(grafico({title: 'Al rialzo o al ribasso (% contratti)', dates: idx.map(k => T[k]), series: [{name: 'Fondi tradizionali', v: idx.map(k => COL.cot_am[k]), color: '#1d4ed8', area: false}, {name: 'Hedge fund', v: idx.map(k => COL.cot_lev[k]), color: '#db2777', area: false}], def: 731, height: 150, change: false, ext: false, refs: [{y: 0, label: 'zero'}], fmt: v => (v > 0 ? '+' : '') + nf(v, 0)}));
+      sm.append(cf);
     }
-    const sm = el('div', 'small-multi');
     for (const c of items) {
       const a = COL[c.id], last = lastIdx(a), pa = COL['p_' + c.id], p = pa ? pa[last] : NaN, q = livP(p), I = CINFO[c.id], fm = v => isNaN(v) ? '—' : (FMT[c.id] ? FMT[c.id](v) : nf(v, 2));
       const box = el('div', 'sm clickable' + (q == null ? '' : ' q-' + 'gyor'[q])); box.tabIndex = 0; box.title = 'Clicca per grafico grande e spiegazione';
       box.addEventListener('click', () => openConfCard(c.id)); box.addEventListener('keydown', e => { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); openConfCard(c.id); } });
-      const v = el('div', 'cg-v'); v.append(el('b', null, fm(a[last])), el('span', 'cg-tag', nome.split(':')[0]));
-      box.append(el('div', 't', I ? I.t : c.name), el('div', 'n', I ? I.s : c.desc), v, el('div', 'cg-s', I ? I.f(a[last]) : c.desc));
+      const hd = el('div', 'cg-v'); hd.append(el('div', 't', I ? I.t : c.name), el('b', null, fm(a[last])));
+      const sub = el('div', 'n'); sub.append(el('span', 'cg-tag', nome.split(':')[0]), document.createTextNode(' ' + (I ? I.s : c.desc)));
+      box.append(hd, sub);
       if (q != null) { const rb = el('div', 'cg-r'), tr = el('div', 'cg-bar'), mk = el('i'); mk.style.left = Math.max(1, Math.min(99, p)) + '%'; tr.append(mk);
-        const lb = el('span', null, 'Rischio ' + Math.round(p) + ' su 100 · ' + QN[q] + ', ' + QL[q]); lb.style.color = css(QV[q]); rb.append(tr, lb); box.append(rb); }
+        const lb = el('span', null, Math.round(p) + '/100 · ' + QL[q]); lb.style.color = css(QV[q]); rb.title = 'Rischio da 0 a 100 rispetto agli ultimi 5 anni'; rb.append(tr, lb); box.append(rb); }
+      box.append(el('div', 'cg-s', I ? I.f(a[last]) : c.desc));
       const nums = el('div', 'cg-n'), i0 = Math.max(0, N - 1260);
-      [['1 mese fa', fm(a[back(last, 21)])], ['1 anno fa', fm(a[back(last, 252)])], ['media 5 anni', fm(d3.mean(d3.range(i0, N).filter(k => !isNaN(a[k])), k => a[k]))]].forEach(([k, val]) => { const x = el('div'); x.append(el('em', null, k), el('b', null, val)); nums.append(x); });
+      [['1 mese fa', fm(a[back(last, 21)])], ['1 anno fa', fm(a[back(last, 252)])], ['media 5 anni', fm(d3.mean(d3.range(i0, N).filter(k => !isNaN(a[k])), k => a[k]))]].forEach(([k, val]) => { const x = el('span'); x.append(el('em', null, k + ' '), el('b', null, val)); nums.append(x); });
       let fermo = 0; while (last - fermo > 0 && a[last - fermo - 1] === a[last]) fermo++;
-      const ch = el('div', 'sp'); ch.append(miniStorico(a, I ? I.t : c.name));
-      box.append(nums, ch, el('div', 'n', 'Dato al ' + fmtDl(T[last]).trim() + (fermo >= 8 ? ' · fermo da ' + fermo + ' sedute: la fonte potrebbe non essere aggiornata' : '') + ' · clicca per i dettagli'));
+      box.append(miniStorico(a, I ? I.t : c.name), nums);
+      if (fermo >= 8) box.append(el('div', 'n stale', 'Fermo da ' + fermo + ' sedute'));
       sm.append(box);
     }
     g.append(sm); grid.append(g);
