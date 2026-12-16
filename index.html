@@ -2227,7 +2227,9 @@ function grafico(o) {
     y.ticks(5).forEach(t => { svg.append('line').attr('x1', m.l).attr('x2', W - m.r).attr('y1', y(t)).attr('y2', y(t)).attr('stroke', css('--line')); txt(W - m.r + 6, y(t) + 4, fmt(+t.toPrecision(8))); });
     const days = (X[X.length - 1] - X[0]) / 864e5, fx = itLocale.utcFormat(days > 1100 ? '%Y' : days > 200 ? '%b %y' : '%e %b');
     const nt = W < 500 ? 4 : 7; x.ticks(days > 1100 ? d3.utcYear : nt).filter((t, j, A) => j % Math.max(1, Math.ceil(A.length / Math.max(2, Math.floor((W - m.r) / 68)))) === 0).forEach(t => txt(Math.max(m.l + 14, Math.min(W - m.r - 14, x(t))), H - 6, fx(t).trim(), {'text-anchor': 'middle'}));
-    (o.refs || []).forEach(r => { if (r.y > lo && r.y < hi) { svg.append('line').attr('x1', m.l).attr('x2', W - m.r).attr('y1', y(r.y)).attr('y2', y(r.y)).attr('stroke', css('--muted')).attr('stroke-dasharray', '5 4'); if (r.label) txt(m.l + 4, y(r.y) - 4, r.label); } });
+    (o.refs || []).forEach(r => { if (r.y > lo && r.y < hi) { svg.append('line').attr('x1', m.l).attr('x2', W - m.r).attr('y1', y(r.y)).attr('y2', y(r.y)).attr('stroke', css('--muted')).attr('stroke-dasharray', '5 4'); if (r.label) { // la scritta non deve coprire «min» o «max»: se sono a sinistra e alla stessa altezza va al centro
+      const mv = o.series.length ? (hidden.has(0) ? [] : S[0].v) : [], vals = mv.filter(z => z != null), urta = o.ext !== false && vals.length && [d3.min(vals), d3.max(vals)].some(z => x(X[mv.indexOf(z)]) < m.l + 190 && Math.abs(y(z) - y(r.y)) < 30);
+      txt(urta ? m.l + (W - m.l - m.r) * 0.55 : m.l + 4, y(r.y) - 4, r.label); } } });
     const line = d3.line().defined(z => z != null).x((z, k) => x(X[k])).y(z => y(z)); if (o.step) line.curve(d3.curveStepAfter);
     const main = V[0];
     if (main.area !== false) { const id = 'gp' + Math.random().toString(36).slice(2, 8), g = svg.append('defs').append('linearGradient').attr('id', id).attr('x1', 0).attr('x2', 0).attr('y1', 0).attr('y2', 1);
