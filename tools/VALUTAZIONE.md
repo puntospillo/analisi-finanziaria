@@ -17,7 +17,7 @@ Non scrivere quota e azione (le calcola la pagina) né spiegazioni del metodo.
               "temi":[ {"titolo","testo" (2–3 frasi),"segno","grafico"?,"fonte"?,"url"?,"data"?} ],
               "nota": "solo se serve" } }
 ```
-`report.temi`: prima i sei con grafico, in quest'ordine: `spx`, `ndx`, `ampiezza`, `vix`, `credito`, `settori`; poi senza grafico: tassi e banche centrali, utili, petrolio e oro, Italia, valute, calendario.
+`report.temi`: prima i sei con grafico, in quest'ordine: `spx`, `ndx`, `ampiezza`, `vix`, `credito`, `settori`; poi senza grafico: tassi e banche centrali, utili, petrolio e oro, Italia, valute, calendario. Il tema Calendario ha in più `scadenze`: [{"data": "AAAA-MM-GG", "fine"?, "cosa", "perche" (una frase semplice)}], una voce per evento, solo date verificate: la pagina le mostra come elenco.
 Facoltativi (se mancano restano quelli precedenti): `idee_premessa`, `limiti`.
 
 Regola: «aggiorna tutto» NON usa il report del mese. Tutto (esteri, materie prime, cambi, tassi, cripto, indici) è calcolato all'ultima seduta da `aggiorna.sh`. `valutazione.py` aggiorna da solo i prezzi di riferimento delle idee (`code/prezzi_idee.py`, simboli in `code/simboli_idee.json`: aggiungi il simbolo Yahoo delle idee nuove).

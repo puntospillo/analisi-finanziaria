@@ -34,6 +34,9 @@ for k, a, b in [('precedente', 1, 4), ('cambiato', 3, 5), ('situazione', 3, 5)]:
 gr = [t.get('grafico') for t in rp.get('temi', []) if t.get('grafico')]
 req(gr == ['spx', 'ndx', 'ampiezza', 'vix', 'credito', 'settori'], 'report.temi: prima i sei temi con grafico, in ordine spx, ndx, ampiezza, vix, credito, settori')
 for t in rp.get('temi', []): req(t.get('titolo') and t.get('testo') and t.get('segno') in SEG, 'tema incompleto: ' + str(t.get('titolo')))
+for t in rp.get('temi', []):
+    if 'alendario' in str(t.get('titolo')):
+        req(t.get('scadenze') and all(x.get('data') and x.get('cosa') and x.get('perche') for x in t['scadenze']), 'tema Calendario: serve "scadenze": [{data (AAAA-MM-GG), fine?, cosa, perche}]')
 if E: print('ERRORI:', *E, sep='\n- '); sys.exit(1)
 now = dt.datetime.now(dt.timezone.utc); at = now.strftime('%Y-%m-%dT%H:%M:%SZ')
 def b36(x):

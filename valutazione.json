@@ -832,7 +832,50 @@
     "segno": "neutro",
     "fonte": "MLQ",
     "url": "https://mlq.ai/news/week-ahead-oracle-micron-us-retail-sales-and-three-rate-decisions/",
-    "data": "2026-12-11"
+    "data": "2026-12-11",
+    "scadenze": [
+     {
+      "data": "2026-12-16",
+      "cosa": "USA: vendite al dettaglio di novembre",
+      "perche": "Misurano quanto stanno spendendo le famiglie americane."
+     },
+     {
+      "data": "2026-12-17",
+      "cosa": "BCE: decisione sui tassi",
+      "perche": "Il mercato si attende un rialzo (CMC Markets, citata da MLQ). Conta per mutui, BTP e banche."
+     },
+     {
+      "data": "2026-12-17",
+      "cosa": "Bank of England: decisione sui tassi",
+      "perche": "Attesa anche qui una stretta (stessa fonte)."
+     },
+     {
+      "data": "2026-12-17",
+      "cosa": "Conti trimestrali Micron",
+      "perche": "Termometro della domanda di chip di memoria per l'intelligenza artificiale."
+     },
+     {
+      "data": "2026-12-17",
+      "cosa": "Conti trimestrali Nike",
+      "perche": "Indicazione sui consumi."
+     },
+     {
+      "data": "2026-12-18",
+      "cosa": "Banca del Giappone: decisione sui tassi",
+      "perche": "Un rialzo può muovere lo yen e i capitali presi a prestito in Giappone."
+     },
+     {
+      "data": "2026-12-21",
+      "cosa": "Anthropic entra nel Nasdaq 100",
+      "perche": "I fondi che replicano l'indice dovranno comprare il titolo."
+     },
+     {
+      "data": "2027-01-26",
+      "cosa": "Riunione della Federal Reserve",
+      "perche": "Prossima decisione sui tassi USA.",
+      "fine": "2027-01-27"
+     }
+    ]
    }
   ],
   "nota": "Idee ricontrollate il 16/12: entrano Air Liquide, iShares World Minimum Volatility, Salesforce e Inwit; escono l'ETF semiconduttori «da evitare», l'ETF banche europee, Terna, Snam, Nike e SAP."

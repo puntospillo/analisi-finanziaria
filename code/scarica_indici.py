@@ -65,6 +65,8 @@ yi, yd = fred('IRLTLT01ITM156N'), fred('IRLTLT01DEM156N'); ds = sorted(set(yi) &
 out['italia'] = {'titoli': it_rows, 'spread': {'d': ds, 'it': [yi[d] for d in ds], 'de': [yd[d] for d in ds], 'v': [round((yi[d] - yd[d]) * 100) for d in ds], 'fonte': 'OECD via FRED (IRLTLT01ITM156N, IRLTLT01DEM156N), media mensile'} if ds else None}
 # v2.5.2: spread BTP-Bund giornaliero recente (Teleborsa su Borsa Italiana: "Spread Btp/Bund chiude a +N punti" e "BTP, rendimento X%"). L'OECD e' mensile e in ritardo di 2-3 mesi.
 import re, os, html as _h
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+from spread import serie
 BI = 'https://www.borsaitaliana.it'
 def _get(u):
     try: return urllib.request.urlopen(urllib.request.Request(u, headers=UA), timeout=25).read().decode('utf8', 'ignore')
@@ -95,5 +97,10 @@ def spread_recente():
     ds = sorted(prec)[-60:]
     return {'d': ds, 'v': [prec[d][0] for d in ds], 'btp': [prec[d][1] for d in ds], 'url': [prec[d][2] for d in ds], 't': [prec[d][3] for d in ds], 'fonte': 'Teleborsa su Borsa Italiana, chiusura giornaliera'} if ds else None
 out['italia']['recente'] = spread_recente()
+# serie lunga (10 anni) per il grafico: se FRED non risponde si tiene quella precedente
+try:
+    if yi and yd: out['italia']['serie'] = serie(yi, yd, out['italia']['recente'])
+    else: out['italia']['serie'] = json.load(open(os.path.join(os.path.dirname(os.path.abspath(__file__)), '..', 'indici.json')))['italia'].get('serie')
+except Exception as e: print('WARN serie spread non aggiornata', type(e).__name__)
 json.dump(out, open(sys.argv[1], 'w'), ensure_ascii=False, separators=(',', ':'))
 print('INDICI: %d simboli su %d · Italia: %d titoli, spread %s' % (sum(len(x['righe']) for x in out['gruppi']), len(syms), len(it_rows), out['italia']['spread']['d'][-1] if out['italia']['spread'] else 'non disponibile'))

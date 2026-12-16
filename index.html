@@ -132,6 +132,14 @@ button{cursor:pointer}
 .sm.q-o{border-top:4px solid var(--amber);background:color-mix(in srgb,var(--amber-soft) 60%,var(--panel))}
 .sm.q-r{border-top:4px solid var(--risk);background:color-mix(in srgb,var(--risk-soft) 60%,var(--panel))}
 .sm .pq{font-weight:700}
+.gp-nota{margin:6px 0 0;padding:8px 10px;border-radius:8px;background:#eef2ff;border-left:4px solid #1d4ed8;font-size:.82rem;line-height:1.45}
+.verd{display:grid;gap:3px;margin:0 0 10px;padding:10px 12px;border-radius:10px;border-left:6px solid var(--risk);background:var(--risk-soft);font-size:.88rem;line-height:1.45}.verd.su{border-color:var(--ok);background:var(--ok-soft)}.verd>b{font-size:1.02rem;color:var(--risk)}.verd.su>b{color:var(--ok)}.verd small{color:var(--muted);font-size:.76rem}
+.scad{list-style:none;margin:6px 0 0;padding:0;display:grid;gap:8px}.scad li{display:grid;grid-template-columns:62px 1fr;gap:10px;align-items:start;border:1px solid var(--line);border-radius:10px;padding:8px;background:var(--panel)}.scad li.past{opacity:.5}.scad-d{display:grid;justify-items:center;background:#1d4ed8;color:#fff;border-radius:8px;padding:5px 2px}.scad li.now .scad-d{background:#dc2626}.scad-d b{font-size:1.25rem;line-height:1.15;white-space:nowrap}.scad-d b.due{font-size:.95rem}.scad-d small{font-size:.68rem;text-transform:uppercase}.scad-c{display:grid;gap:6px;min-width:0}.scad-q{font-size:.68rem;font-weight:700;text-transform:uppercase;color:var(--muted)}.scad-e{display:grid;gap:1px}.scad-e b{font-size:.92rem}.scad-e span{font-size:.8rem;color:var(--muted);line-height:1.35}
+#confGrid{display:grid;gap:18px}.cg{--cg:#1d4ed8;display:grid;gap:8px;min-width:0}.cg-sen{--cg:#db2777}.cg-val{--cg:#c98a00}.cg-mac{--cg:#0f766e}
+.cg-h{display:flex;flex-wrap:wrap;gap:6px 12px;align-items:center;justify-content:space-between;background:var(--cg);color:#fff;border-radius:8px;padding:8px 12px}.cg-h h3{margin:0;font-size:1rem;color:#fff}.cg-w{font-size:.74rem;background:rgba(255,255,255,.22);border-radius:99px;padding:2px 9px}.cg-i{margin:0;font-size:.84rem;line-height:1.45;color:var(--muted)}
+.cg .sm{align-content:start;gap:6px}.cg-mini{min-height:120px;min-width:0;overflow:hidden}.cg .sm .t{font-size:.98rem;font-weight:800}.cg-v{display:flex;justify-content:space-between;align-items:baseline;gap:8px}.cg-v>b{font-size:1.55rem}.cg-tag{font-size:.66rem;font-weight:700;text-transform:uppercase;color:var(--cg);border:1px solid var(--cg);border-radius:99px;padding:1px 8px;white-space:nowrap}.cg-s{font-size:.84rem;line-height:1.45;margin:0}
+.cg-r{display:grid;gap:4px}.cg-r>span{font-size:.78rem;font-weight:700}.cg-bar{position:relative;height:9px;border-radius:99px;background:linear-gradient(90deg,var(--ok) 0 40%,var(--yel) 40% 55%,var(--amber) 55% 70%,var(--risk) 70%)}.cg-bar i{position:absolute;top:-3px;width:5px;height:15px;margin-left:-2.5px;border-radius:3px;background:#111827;box-shadow:0 0 0 2px #fff}
+.cg-n{display:grid;grid-template-columns:repeat(3,1fr);gap:4px}.cg-n div{display:grid;border:1px solid var(--line);border-radius:6px;padding:3px 5px;background:var(--panel);min-width:0}.cg-n em{font-style:normal;font-size:.64rem;color:var(--muted)}.cg-n b{font-size:.8rem}.cg-cmp{border:1px solid var(--line);border-radius:10px;padding:8px}
 .qleg{display:flex;flex-wrap:wrap;gap:4px 14px;font-size:.74rem;color:var(--muted);margin-bottom:10px}
 /* riquadro situazione colorato */
 .nowbox{transition:background .2s,border-color .2s}
@@ -1224,9 +1232,9 @@ body.tech-on .secnav .tl{display:inline-block}
   </section>
 
   <section class="card" id="conferma">
-    <div class="card-head"><div><h2>Sentiment, grandi investitori, valutazione e macro<button class="hb" type="button" data-help="conferma" aria-label="Spiegazione">?</button></h2><p>Di base sono fuori dall'indice: nei test non migliorano la previsione o cambiano segno nel tempo. Qui sono solo da leggere: nel modello 2.0 i pesi sono fissi. Clicca un riquadro per la spiegazione.</p></div></div>
+    <div class="card-head"><div><h2>Sentiment, grandi investitori, valutazione e macro<button class="hb" type="button" data-help="conferma" aria-label="Spiegazione">?</button></h2><p>Quattro domande: cosa fanno i grandi investitori, che umore hanno i risparmiatori, se il mercato è caro, come stanno tassi e credito. Solo i grandi investitori entrano nell'indice di rischio; gli altri si leggono come controllo. «Rischio 0–100» confronta il valore di oggi con gli ultimi 5 anni: 0 = tra i più tranquilli, 100 = tra i più rischiosi. Clicca un riquadro per i dettagli.</p></div></div>
     <div class="qleg"><span><span class="legend-dot" style="background:var(--ok)"></span>verde: percentile sotto 40</span><span><span class="legend-dot" style="background:var(--yel)"></span>giallo: 40–54</span><span><span class="legend-dot" style="background:var(--amber)"></span>arancione: 55–69</span><span><span class="legend-dot" style="background:var(--risk)"></span>rosso: 70 e oltre</span></div>
-    <div class="small-multi" id="confGrid"></div>
+    <div id="confGrid"></div>
   </section>
 
   </div>
@@ -1342,9 +1350,10 @@ const EVAL_TRIGGER_ID = "trig_01JUVzUSZf92iP2qE7fLPynn"; // compito "valutazione
   sm.call(this);
   if (this.classList.contains('help')) { const top = () => { this.scrollTop = 0; const h = this.querySelector('.help-in'); if (h) h.scrollTop = 0; }; top(); requestAnimationFrame(top); setTimeout(top, 400); }
 }; })();
-const APP_VERSION = '2.3';
+const APP_VERSION = '2.4';
 const DEF_GI = 0.5; // peso predefinito del gruppo «Grandi investitori istituzionali»
 const CHANGELOG = [
+  ['2.4', '16/12/2026', ['Spread BTP-Bund: grafico a linea su 10 anni con scelta del periodo.', 'Borse e materie prime: spiegazione accanto al grafico, con tendenza positiva o negativa.', 'Calendario: elenco delle scadenze con data e spiegazione.', 'Sentiment, grandi investitori, valutazione e macro: riquadri raggruppati, nomi chiari, numeri e grafici.']],
   ['2.3', '16/12/2026', ['Riquadro «Aggiornata» della valutazione di mercato più piccolo.']],
   ['2.2', '16/12/2026', ['Vista orizzontale (PC e iPad): Consiglio, indice di rischio e sei riquadri affiancati, compatti e alla stessa altezza.']],
   ['2.1', '16/12/2026', ['Indice di rischio e segnale di shock più compatti.']],
@@ -2189,7 +2198,8 @@ function grafico(o) {
   const per = GPER.filter(q => q[1] < span * 0.93 && (!o.minDays || q[1] >= o.minDays)).concat([[span > 300 && span < 400 ? '1A' : 'Tutto', 0]]);
   let sel = per.find(q => q[1] === o.def) ? o.def : 0, last = 0; const hidden = new Set();
   if (per.length > 1) { for (const [lab, gg] of per) { const b = el('button', null, lab); b.type = 'button'; b.setAttribute('aria-pressed', String(gg === sel)); b.addEventListener('click', () => { sel = gg; bar.querySelectorAll('button').forEach(x => x.setAttribute('aria-pressed', String(x === b))); draw(); }); bar.append(b); } top.append(bar); }
-  root.append(top, read, box);
+  const nota = o.nota ? el('p', 'gp-nota') : null;
+  root.append(top, read, box); if (nota) root.append(nota);
   function draw() {
     const W = Math.round(box.clientWidth); if (W < 60) return; last = W;
     const H = o.height || (W < 500 ? 230 : 310), m = {l: 4, r: W < 500 ? 50 : 62, t: 18, b: 24};
@@ -2236,6 +2246,7 @@ function grafico(o) {
       .on('pointermove pointerdown', ev => { const k = Math.max(0, Math.min(X.length - 1, bis(X, x.invert(d3.pointer(ev)[0])))); cur.attr('display', null); vl.attr('x1', x(X[k])).attr('x2', x(X[k])); V.forEach((q, j) => dots[j].attr('display', q.v[k] == null ? 'none' : null).attr('cx', x(X[k])).attr('cy', q.v[k] == null ? 0 : y(q.v[k]))); show(k); })
       .on('pointerleave', ev => { if (ev.pointerType !== 'touch') { cur.attr('display', 'none'); show(end); } });
     show(end); box.replaceChildren(svg.node());
+    if (nota) nota.textContent = o.nota(S, X);
   }
   new ResizeObserver(() => { if (Math.round(box.clientWidth) !== last) requestAnimationFrame(draw); }).observe(box);
   return root;
@@ -2253,9 +2264,22 @@ function grafSerie(key) {
   return grafico({dates: idx.map(i => T[i]), series, def: Math.round(S.yrs * 366) === 366 ? 366 : 731, rebase: !!S.base, step: key === 'quota', dom: key === 'quota' ? [0, 105] : null,
     refs: S.ref != null ? [{y: S.ref, label: S.ref + suf}] : S.base ? [{y: 100, label: 'inizio = 100'}] : [], change: key === 'quota' || suf === '%' ? 'punti' : undefined, inverti: key === 'vix' || key === 'settori', fmt: suf ? v => gNum(Math.round(v * 10) / 10) + suf : gNum});
 }
+function elencoScadenze(L) {
+  const oggi = new Date().toLocaleDateString('sv-SE', {timeZone: 'Europe/Rome'}), ul = el('ul', 'scad');
+  const gruppi = {}; L.forEach(x => (gruppi[x.data + (x.fine || '')] = gruppi[x.data + (x.fine || '')] || []).push(x));
+  Object.values(gruppi).sort((a, b) => a[0].data.localeCompare(b[0].data)).forEach(v => {
+    const d = new Date(v[0].data + 'T00:00:00Z'), n = Math.round((Date.parse(v[0].data) - Date.parse(oggi)) / 864e5), fin = Date.parse(v[0].fine || v[0].data) < Date.parse(oggi);
+    const li = el('li', fin ? 'past' : n <= 0 ? 'now' : null), q = el('div', 'scad-d');
+    q.append(el('small', null, d.toLocaleDateString('it-IT', {weekday: 'short', timeZone: 'UTC'})), el('b', v[0].fine ? 'due' : null, v[0].fine ? d.getUTCDate() + '–' + +v[0].fine.slice(8) : String(d.getUTCDate())), el('small', null, MESI3[d.getUTCMonth()] + (d.getUTCFullYear() !== +oggi.slice(0, 4) ? ' ' + d.getUTCFullYear() : '')));
+    const c = el('div', 'scad-c'); c.append(el('span', 'scad-q', fin ? 'passata' : n <= 0 ? 'oggi' : n === 1 ? 'domani' : 'tra ' + n + ' giorni'));
+    v.forEach(x => { const r = el('div', 'scad-e'); r.append(el('b', null, x.cosa), el('span', null, x.perche || '')); c.append(r); });
+    li.append(q, c); ul.append(li);
+  });
+  return ul;
+}
 function temaBox(k) {
   const t = TEMI[k], d = el('div', 'segnews'); if (!t) return d;
-  const b = el('div', 'box'); b.append(el('h4', null, 'La situazione'), el('div', null, t.testo || '')); if (t.fonte) { const f = el('div', 'src'); f.append(link(t.fonte, t.url, (t.data || '').split('-').reverse().join('/'))); b.append(f); } d.append(b);
+  const b = el('div', 'box'); b.append(el('h4', null, t.scadenze ? 'Le prossime scadenze' : 'La situazione'), t.scadenze ? elencoScadenze(t.scadenze) : el('div', null, t.testo || '')); if (t.fonte) { const f = el('div', 'src'); f.append(link(t.fonte, t.url, (t.data || '').split('-').reverse().join('/'))); b.append(f); } d.append(b);
   const gr = el('div', 'tema-graf'); d.append(el('h4', null, 'Il grafico'), gr);
   const serie = (TEMA_SERIE.find(x => x[0].test(t.titolo)) || [])[1];
   const serieT = key => { const g = grafSerie(key); if (g) gr.append(g); return !!g; };
@@ -2566,7 +2590,7 @@ function openConfCard(id) {
   const sec = (title, cls) => { const d = document.createElement('div'); d.className = 'rsec' + (cls ? ' ' + cls : ''); const h = document.createElement('h4'); h.textContent = title; d.append(h); body.append(d); return d; };
   const para = (b, tx) => { const p = document.createElement('p'); p.textContent = tx; b.append(p); return p; };
   document.getElementById('repDlgLab').textContent = (grp ? grp[1] : 'Indicatore') + ' · dato al ' + fmtDl(T[last]).trim();
-  document.getElementById('repDlgTitle').textContent = c.name;
+  document.getElementById('repDlgTitle').textContent = CINFO[id] ? CINFO[id].t : c.name;
   // 1) situazione
   const j4 = back(last, 21), j13 = back(last, 63), j52 = back(last, 252), pcs = k => pa ? pa[k] : NaN;
   const sb = document.createElement('div'); sb.className = 'sitbox ' + cl; sb.innerHTML = '<div class="t"></div><div></div>';
@@ -2585,7 +2609,7 @@ function openConfCard(id) {
   const i0 = Math.max(0, last - 1260), V = [], PP = []; for (let k = i0; k <= last; k++) { if (!isNaN(a[k])) V.push({t: T[k], v: a[k]}); if (pa && !isNaN(pa[k])) PP.push({t: T[k], v: pa[k]}); }
   const sp = sec('Livello di rischio nel tempo (percentile 0–100)'); const b2 = document.createElement('div'); b2.className = 'chart-box'; sp.append(b2);
   const lg = document.createElement('div'); lg.className = 'legend4'; lg.innerHTML = LEGEND4; sp.append(lg);
-  para(sp, 'Il percentile dice quanto il valore di oggi è alto rispetto agli ultimi 5 anni: 78 vuol dire che solo il 22% dei giorni ha avuto un valore più rischioso. Il colore della linea segue il livello di rischio del giorno.');
+  para(sp, 'Il percentile dice quanto il valore di oggi è alto rispetto agli ultimi 5 anni: 78 vuol dire che solo il 22% dei giorni ha avuto un valore più rischioso. Le fasce di sfondo indicano il livello: verde, giallo, arancione, rosso.');
   // 4) cosa significa
   const hp = HELP[id]; if (hp || c.desc) { const cm = sec('Cosa misura e cosa significa per il mercato'); para(cm, c.desc + '.'); if (hp) hp.slice(1).forEach(x => para(cm, x)); if (EX[id]) body.append(exBox(typeof EX[id] === 'function' ? EX[id]() : EX[id])); }
   // 5) storico
@@ -2599,10 +2623,9 @@ function openConfCard(id) {
   const nt = para(body, 'Indicazione generale basata sui dati di questo indicatore: va letta insieme agli altri riquadri e al proprio profilo di rischio. Non è una consulenza personalizzata.'); nt.className = 'rnote';
   if (typeof dlg.showModal === 'function' && !dlg.open) dlg.showModal(); else dlg.setAttribute('open', '');
   dlg.querySelector('.help-in').scrollTop = 0;
-  requestAnimationFrame(() => {
-    if (V.length > 5) confLineChart(b1, V, {fmt, label: c.name + ', ultimi 5 anni'});
-    if (PP.length > 5) confLineChart(b2, PP, {fmt: v => Math.round(v), min: 0, max: 100, bands: [[0, 40, '--ok'], [40, 55, '--yel'], [55, 70, '--amber'], [70, 100, '--risk']], color: v => css(QV[v >= 70 ? 3 : v >= 55 ? 2 : v >= 40 ? 1 : 0]), label: c.name + ', livello di rischio', h: 200});
-  });
+  if (CINFO[id]) sb.after(Object.assign(el('p', 'cg-s', CINFO[id].f(a[last])), {}), el('div', 'ev-meta', CINFO[id].s + ' · nome tecnico: ' + c.name));
+  if (V.length > 5) b1.append(grafico({label: c.name, dates: V.map(x => x.t), series: [{name: CINFO[id] ? CINFO[id].t : c.name, v: V.map(x => x.v), color: '#1d4ed8'}], def: 0, change: false, fmt}));
+  if (PP.length > 5) b2.append(grafico({label: c.name + ', livello di rischio', dates: PP.map(x => x.t), series: [{name: 'Rischio 0–100', v: PP.map(x => x.v), color: '#334155', area: false}], def: 0, dom: [0, 100], change: false, ext: false, height: 220, fmt: v => String(Math.round(v)), zones: [[0, 40, css('--ok')], [40, 55, css('--yel')], [55, 70, css('--amber')], [70, 100, css('--risk')]]}));
 }
 let FROWS = [];
 function buildWeights() {
@@ -2807,27 +2830,15 @@ async function italyDeep(body) {
     s4.append(el('p', 'it-note', 'Prezzi di Yahoo Finance alla chiusura del ' + fmtDl(new Date(T0[0].data + 'T00:00:00Z')).trim() + '. Elenco scelto tra le società più grandi del FTSE MIB: non è l\'indice completo e non indica i pesi.'));
   }
   // 5) spread BTP-Bund
-  const SP = I.spread;
-  if ((I.recente && I.recente.v && I.recente.v.length) || (SP && SP.v && SP.v.length > 3)) { const n = SP.v.length, last = SP.v[n - 1], y1 = n > 12 ? SP.v[n - 13] : null, lv = last >= 250 ? 's-risk' : last >= 180 ? 's-warn' : last >= 120 ? 's-yel' : 's-ok';
-    const s5 = sec('Spread BTP-Bund a 10 anni'), kp = el('div', 'it-kpi'), dLab = d => { const t = new Date(d + 'T00:00:00Z'); return MESI3[t.getUTCMonth()] + ' ' + t.getUTCFullYear(); };
-    [['Ultimo (' + dLab(SP.d[n - 1]) + ')', last + ' punti', lv], ['Un anno prima', y1 == null ? '—' : y1 + ' punti', null], ['Rendimento BTP 10 anni', nf(SP.it[n - 1], 2) + '%', null], ['Rendimento Bund 10 anni', nf(SP.de[n - 1], 2) + '%', null]].forEach(([k, v, l]) => { const c = el('div', 'it-k'); const b = el('b', null, v); if (l) b.style.color = css(LVCOL[l]); c.append(el('em', null, k), b); kp.append(c); });
-    const RC = I.recente, nr = RC && RC.v ? RC.v.length : 0, dGi = d => fmtDl(new Date(d + 'T00:00:00Z')).trim();
-    if (nr) { const rl = RC.v[nr - 1], rlv = rl >= 250 ? 's-risk' : rl >= 180 ? 's-warn' : rl >= 120 ? 's-yel' : 's-ok', rb = RC.btp && RC.btp[nr - 1];
-      const kr = el('div', 'it-kpi'); [['Oggi (' + dGi(RC.d[nr - 1]) + ')', nf(rl, rl % 1 ? 1 : 0) + ' punti', rlv], ['Rendimento BTP 10 anni', rb ? nf(rb, 2) + '%' : '—', null], ['Fonte', 'Teleborsa / Borsa Italiana', null]].forEach(([k, v, l]) => { const c = el('div', 'it-k'); const b = el('b', null, v); if (l) b.style.color = css(LVCOL[l]); if (k === 'Fonte') b.style.fontSize = '.8em'; c.append(el('em', null, k), b); kr.append(c); }); s5.append(kr); }
-    if (nr) {
-      const lo = Math.floor((Math.min(...RC.v) - 10) / 10) * 10, hi = Math.max(Math.max(...RC.v), 120) + 6, pc = v => ((v - lo) / (hi - lo) * 100) + '%', fv = v => nf(v, v % 1 ? 1 : 0);
-      const sc = el('div', 'sp-chart'), pl = el('div', 'sp-plot'), dr = el('div', 'sp-dates');
-      const th = el('div', 'sp-th'); th.style.bottom = pc(120); th.append(el('span', null, 'soglia 120')); pl.append(th);
-      RC.v.forEach((v, j) => { const col = el('div', 'sp-c'), b = el('i'), lb = el('span', null, fv(v)), lv = v >= 250 ? 's-risk' : v >= 180 ? 's-warn' : v >= 120 ? 's-yel' : 's-ok';
-        b.style.height = pc(v); b.style.background = css(LVCOL[lv]); b.title = dGi(RC.d[j]) + ': ' + nf(v, v % 1 ? 2 : 0) + ' punti' + (RC.btp && RC.btp[j] ? ' · BTP ' + nf(RC.btp[j], 2) + '%' : '');
-        if (j === nr - 1) col.classList.add('now'); b.append(lb); col.append(b); pl.append(col); dr.append(el('span', j === nr - 1 ? 'now' : null, RC.d[j].slice(8, 10) + '/' + RC.d[j].slice(5, 7))); });
-      sc.append(pl, dr); s5.append(sc);
-      s5.append(el('p', 'it-note', 'Differenza tra il rendimento dei titoli di Stato italiani e tedeschi a 10 anni, in punti base (100 = 1%). Più è basso, più i mercati considerano sicuro il debito italiano: aiuta banche e BTP. Sotto 120 tranquillo, 120–180 nella norma, 180–250 attenzione, oltre 250 tensione. Barre: chiusure giornaliere (Teleborsa / Borsa Italiana); la scala parte da '+lo+' punti per rendere visibili le differenze, il valore è scritto sopra ogni barra. La serie si allunga a ogni aggiornamento.'));
-    } else {
-      s5.append(kp); const bars = el('div', 'it-bars'), mx = Math.max(...SP.v, 1);
-      SP.v.forEach((v, j) => { const b = el('i'); b.style.height = Math.max(3, v / mx * 100) + '%'; b.title = dLab(SP.d[j]) + ': ' + v + ' punti (media mensile OECD)'; if (j === n - 1) b.className = 'now'; bars.append(b); }); s5.append(bars);
-      s5.append(el('p', 'it-note', 'Differenza tra il rendimento dei titoli di Stato italiani e tedeschi a 10 anni, in punti base (100 = 1%). Dato mensile OECD (fonte FRED), pubblicato con 2–3 mesi di ritardo: serve a vedere la tendenza, non il valore di oggi.'));
-    }
+  const SR = I.serie;
+  if (SR && SR.v && SR.v.length > 20) {
+    const n = SR.d.length, last = SR.v[n - 1], gg = d => fmtDl(new Date(d + 'T00:00:00Z')).trim(), lvS = v => v >= 250 ? 's-risk' : v >= 180 ? 's-warn' : v >= 120 ? 's-yel' : 's-ok';
+    const prima = k => { const lim = new Date(Date.parse(SR.d[n - 1]) - k * 864e5).toISOString().slice(0, 10); let j = n - 1; while (j > 0 && SR.d[j] > lim) j--; return SR.v[j]; };
+    let mx = 0; SR.v.forEach((v, j) => { if (v > SR.v[mx]) mx = j; });
+    const s5 = sec('Spread BTP-Bund a 10 anni'), kp = el('div', 'it-kpi'), pti = v => nf(v, 0) + ' punti';
+    [['Ultimo (' + gg(SR.d[n - 1]) + ')', pti(last), lvS(last)], ['Un mese prima', pti(prima(30)), null], ['Un anno prima', pti(prima(365)), null], ['Massimo della serie (' + gg(SR.d[mx]).replace(/^\d+ /, '') + ')', pti(SR.v[mx]), lvS(SR.v[mx])]].forEach(([k, v, l]) => { const c = el('div', 'it-k'), b = el('b', null, v); if (l) b.style.color = css(LVCOL[l]); c.append(el('em', null, k), b); kp.append(c); });
+    s5.append(kp, grafico({dates: SR.d, series: [{name: 'Spread (punti)', v: SR.v, color: '#1d4ed8'}], label: 'Spread BTP-Bund a 10 anni', def: 366, height: 280, change: 'punti', inverti: true, fmt: v => nf(v, 0), refs: [{y: 120, label: 'soglia 120'}], zones: [[0, 120, css('--ok')], [120, 180, css('--yel')], [180, 250, css('--amber')], [250, 1000, css('--risk')]]}));
+    s5.append(el('p', 'it-note', 'Differenza tra il rendimento dei titoli di Stato italiani e tedeschi a 10 anni, in punti base (100 = 1%). Più è basso, più i mercati considerano sicuro il debito italiano. Fasce: verde sotto 120, gialla 120–180, arancione 180–250, rossa oltre 250. Dati: dal ' + gg(SR.giornaliero_dal) + ' chiusure giornaliere (Investing.com, poi Teleborsa / Borsa Italiana); prima, medie mensili OECD via FRED, che smussano i picchi. La serie si allunga a ogni aggiornamento.'));
   }
   const s6 = sec('Come si legge'); s6.append(el('p', null, 'Il colore del riquadro Italia segue le stesse regole degli altri mercati (segnale sulla media di 10 mesi, rendimento a 6 mesi, forza rispetto alla borsa mondiale, media a 200 giorni). Questo approfondimento aggiunge il quadro in euro, i settori e i titoli più importanti: sono informazioni per capire, non indicazioni di acquisto o vendita.'));
 }
@@ -2872,10 +2883,25 @@ function fillRepCard(k, body, labEl, titleEl) {
     chn.textContent = 'Scegli il periodo in alto; tocca o passa sopra il grafico per leggere i valori' + (c.chart.series.length > 1 ? '; tocca un nome per nascondere o mostrare la sua linea' : '') + '.' + (c.chart.band ? ' La fascia colorata è il mese del report.' : '') + (c.chart.marks && c.chart.marks.length ? ' Triangoli verdi = segnale Buy, rossi = Sell (prezzo di fine mese contro la media di 10 mesi).' : '') + (c.id === 'materie' ? ' Valori in base 100 all\'inizio del periodo scelto.' : '');
     const COL4 = {main: '#1d4ed8', second: '#f59e0b', third: '#7c3aed', ma: '#64748b'}, NOMI = {Petrolio: MATCOL.oil, Oro: MATCOL.gold, Argento: MATCOL.silv};
     ch.style.minHeight = '0';
-    ch.replaceChildren(grafico({title: c.id === 'materie' ? 'Confronto di lungo periodo' : '', label: c.title, dates: c.chart.dates, series: c.chart.series.map(q => ({name: q.name, v: q.values, color: NOMI[q.name] || COL4[q.role] || '#1d4ed8', dash: q.role === 'ma', area: c.id === 'materie' ? false : undefined})),
+    const BORSE = {m_it: 'della borsa italiana', m_eu: 'della borsa europea', m_cn: 'della borsa cinese', m_jp: 'della borsa giapponese', m_em: 'delle borse emergenti'}, borsa = BORSE[c.id];
+    const materieNota = (S, X) => 'Come si legge: le tre materie partono tutte da 100 il ' + fmtDl(X[0]).trim() + ' (inizio del periodo scelto): non sono prezzi in dollari, ma quanto è cresciuto ciascuno. 150 = +50%, 80 = −20%. Nel periodo: ' + S.map(q => { const v = [...q.v].reverse().find(z => z != null); return q.name + ' ' + (v >= 100 ? '+' : '−') + nf(Math.abs(v - 100), 0) + '%'; }).join(' · ') + '. I prezzi in dollari sono nei grafici qui sotto.';
+    ch.replaceChildren(grafico({title: c.id === 'materie' ? 'Chi è salito di più: confronto con partenza = 100' : borsa ? 'Prezzo ' + borsa + ' a confronto con la sua media: la tendenza è positiva o negativa?' : '', nota: c.id === 'materie' ? materieNota : undefined, label: c.title, dates: c.chart.dates, series: c.chart.series.map(q => ({name: q.name, v: q.values, color: NOMI[q.name] || COL4[q.role] || '#1d4ed8', dash: q.role === 'ma', area: c.id === 'materie' ? false : undefined})),
       def: c.chart.dates.length > 200 ? 731 : 0, minDays: c.chart.dates.length > 200 ? 0 : 183, rebase: c.id === 'materie', refs: c.id === 'materie' ? [{y: 100, label: 'inizio = 100'}] : c.chart.ref, band: c.chart.band ? [c.chart.band[0], c.chart.band[1], css(QV[c.status])] : null, marks: c.chart.marks, log: c.chart.log, step: c.chart.step_line, dom: [c.chart.ymin, c.chart.ymax], change: c.chart.series.length === 1 && c.chart.ymin != null ? 'punti' : undefined, ext: c.id !== 'materie'}));
     if (c.id === 'materie') matDetail(ch);
+    if (borsa) ch.prepend(borsaVerdetto(c, borsa));
   };
+}
+// prezzo di una borsa contro la sua media di 10 mesi: spiegazione e risposta secca
+function borsaVerdetto(c, borsa) {
+  const q = c.chart.series, p = q.find(x => x.role !== 'ma').values, ma = q.find(x => x.role === 'ma').values, d = c.chart.dates;
+  let i = d.length - 1; while (i > 0 && (p[i] == null || ma[i] == null)) i--;
+  const lim = new Date(Date.parse(d[i]) - 91 * 864e5).toISOString().slice(0, 10); let j = i; while (j > 0 && d[j] > lim) j--;
+  const sopra = p[i] >= ma[i], diff = Math.abs(p[i] / ma[i] - 1) * 100, sale = ma[j] != null && ma[i] >= ma[j];
+  const box = el('div', 'verd ' + (sopra ? 'su' : 'giu'));
+  box.append(el('b', null, 'Tendenza ' + (sopra ? 'POSITIVA' : 'NEGATIVA')),
+    el('span', null, 'Al ' + fmtDl(new Date(d[i] + 'T00:00:00Z')).trim() + ' il prezzo è ' + nf(p[i], 2) + ' $ e la media ' + nf(ma[i], 2) + ' $: il prezzo sta ' + (sopra ? 'sopra' : 'sotto') + ' la media (' + (sopra ? '+' : '−') + nf(diff, 1) + '%).' + (sopra === sale ? ' Anche la media ' + (sale ? 'sale' : 'scende') + ' (ultimi 3 mesi): il segnale è confermato.' : ' La media però negli ultimi 3 mesi ' + (sale ? 'sale ancora: il calo è recente.' : 'scende ancora: il recupero è recente e va confermato.'))),
+    el('small', null, 'Come si legge: linea blu = prezzo (ETF quotato in dollari), linea tratteggiata = media degli ultimi 10 mesi. Prezzo sopra la media = tendenza positiva; sotto = negativa. È una fotografia della direzione, non una previsione.'));
+  return box;
 }
 function drawRepChart(box, C, stIdx) {
   const W = Math.max(300, box.clientWidth || 600), H = W < 500 ? 260 : 360, m = {l: 54, r: 16, t: 26, b: 30};
@@ -3200,36 +3226,71 @@ function drawCal() {
 }
 
 // ------------------------------------------------------------------ pannello conferma
+// gruppi e spiegazioni in parole semplici degli indicatori esterni
+const CGRUPPI = [
+  ['inv', 'Grandi investitori', ['cot_am', 'cot_lev'], 'gI', 'Come sono posizionati i professionisti sui future dell\'S&P 500. La CFTC (l\'autorità USA sui future) pubblica ogni settimana le posizioni per categoria, non per singolo nome.'],
+  ['sen', 'Sentiment dei risparmiatori', ['aaii'], 'gSe', 'L\'umore dei piccoli investitori americani. L\'euforia spesso precede i cali, il pessimismo spesso i recuperi.'],
+  ['val', 'Valutazione: il mercato è caro?', ['cape'], 'gM', 'Quanto si paga oggi per gli utili delle società dell\'S&P 500.'],
+  ['mac', 'Macro: tassi e credito', ['curve', 'nfci', 'baa63', 'tnx63'], 'gM', 'Il contesto economico: tassi di interesse e facilità di ottenere credito.']];
+const piu = v => (v >= 0 ? '+' : '−') + nf(Math.abs(v), 2);
+const CINFO = {
+  cot_am: {t: 'Grandi fondi tradizionali', s: 'Fondi pensione, fondi comuni, assicurazioni (CFTC: «asset manager»)', f: v => 'Le loro scommesse al ' + (v >= 0 ? 'rialzo superano quelle al ribasso' : 'ribasso superano quelle al rialzo') + ' di ' + nf(Math.abs(v), 1) + ' contratti ogni 100 aperti. Più sono sbilanciati al rialzo, meno compratori restano.'},
+  cot_lev: {t: 'Hedge fund e fondi speculativi', s: 'Hedge fund e CTA, che usano la leva (CFTC: «leveraged funds»)', f: v => 'Hanno posizioni nette al ' + (v >= 0 ? 'rialzo' : 'ribasso') + ' pari a ' + nf(Math.abs(v), 1) + ' contratti ogni 100. Una parte del ribasso è di solito copertura o arbitraggio, non solo una scommessa sul calo.'},
+  aaii: {t: 'Ottimisti meno pessimisti', s: 'Sondaggio settimanale AAII tra i risparmiatori USA', f: v => 'Gli ottimisti ' + (v >= 0 ? 'superano' : 'sono meno de') + (v >= 0 ? ' i pessimisti di ' : 'i pessimisti di ') + nf(Math.abs(v), 1) + ' punti su 100 risposte.'},
+  cape: {t: 'Prezzo su utili (CAPE di Shiller)', s: 'Prezzo dell\'S&P 500 diviso gli utili medi reali di 10 anni', f: v => 'Si pagano ' + nf(v, 1) + ' dollari per ogni dollaro di utile medio degli ultimi 10 anni.'},
+  curve: {t: 'Curva dei tassi (10 anni − 3 mesi)', s: 'Titoli di Stato USA', f: v => 'I titoli a 10 anni rendono ' + nf(Math.abs(v), 2) + ' punti percentuali ' + (v >= 0 ? 'più' : 'meno') + ' di quelli a 3 mesi.' + (v < 0 ? ' Curva invertita: in passato ha spesso preceduto le recessioni.' : ' Curva normale (non invertita).')},
+  nfci: {t: 'Condizioni finanziarie', s: 'Indice NFCI della Federal Reserve di Chicago', f: v => 'Vale ' + nf(v, 2) + ': 0 è la media storica. ' + (v < 0 ? 'Sotto zero = credito più facile della media.' : 'Sopra zero = credito più difficile della media.')},
+  baa63: {t: 'Costo del debito delle aziende', s: 'Spread obbligazioni BAA − Treasury, variazione in 3 mesi', f: v => 'In 3 mesi il sovrapprezzo pagato dalle aziende rispetto allo Stato è ' + (v >= 0 ? 'salito' : 'sceso') + ' di ' + nf(Math.abs(v), 2) + ' punti percentuali.' + (v > 0 ? ' Se sale, il mercato teme di più i fallimenti.' : ' Se scende, il mercato è più tranquillo.')},
+  tnx63: {t: 'Velocità dei tassi a 10 anni', s: 'Rendimento del Treasury, variazione in 3 mesi', f: v => 'Il rendimento a 10 anni in 3 mesi è ' + (v >= 0 ? 'salito' : 'sceso') + ' di ' + nf(Math.abs(v), 2) + ' punti percentuali. Rialzi rapidi pesano sulle azioni.'}
+};
+const lastIdx = a => { let k = N - 1; while (k > 0 && isNaN(a[k])) k--; return k; };
+const livP = p => isNaN(p) ? null : p >= 70 ? 3 : p >= 55 ? 2 : p >= 40 ? 1 : 0;
+function miniStorico(a, nome) {
+  const box = el('div', 'cg-mini'); let last = 0;
+  new ResizeObserver(() => { const W = Math.round(box.clientWidth); if (W > 60 && W !== last) { last = W; requestAnimationFrame(() => { const n = miniSvg(a, nome, W); if (n) box.replaceChildren(n); }); } }).observe(box);
+  return box;
+}
+function miniSvg(a, nome, W) {
+  const i0 = Math.max(0, N - 1260), H = 120, m = {l: 4, r: 4, t: 14, b: 26}, xs = d3.range(i0, N).filter(k => !isNaN(a[k])); if (xs.length < 6) return null;
+  const media = d3.mean(xs, k => a[k]), x = d3.scaleUtc([T[i0], T[N - 1]], [m.l, W - m.r]), y = d3.scaleLinear(d3.extent(xs, k => a[k]), [H - m.b, m.t]);
+  const svg = d3.create('svg').attr('viewBox', `0 0 ${W} ${H}`).attr('width', W).attr('height', H).attr('role', 'img').attr('aria-label', nome + ', ultimi 5 anni');
+  const txt = (xx, yy, t, anc) => svg.append('text').attr('x', xx).attr('y', yy).attr('font-size', 10.5).attr('text-anchor', anc || 'start').attr('fill', css('--muted')).text(t);
+  x.ticks(d3.utcYear).forEach(t => { svg.append('line').attr('x1', x(t)).attr('x2', x(t)).attr('y1', m.t).attr('y2', H - m.b).attr('stroke', css('--line')); if (x(t) > 12 && x(t) < W - 12) txt(x(t), H - 15, t.getUTCFullYear(), 'middle'); });
+  svg.append('line').attr('x1', m.l).attr('x2', W - m.r).attr('y1', y(media)).attr('y2', y(media)).attr('stroke', css('--muted')).attr('stroke-dasharray', '4 3');
+  svg.append('path').attr('d', d3.line().x(k => x(T[k])).y(k => y(a[k]))(xs)).attr('fill', 'none').attr('stroke', '#1d4ed8').attr('stroke-width', 1.8);
+  const l = xs[xs.length - 1]; svg.append('circle').attr('cx', x(T[l])).attr('cy', y(a[l])).attr('r', 4).attr('fill', '#1d4ed8').attr('stroke', '#fff').attr('stroke-width', 1.5);
+  txt(m.l, H - 2, '- - media 5 anni'); txt(W - m.r, H - 2, 'min ' + nf(y.domain()[0], 1) + ' · max ' + nf(y.domain()[1], 1), 'end');
+  return svg.node();
+}
 function buildConfirm() {
   const grid = document.getElementById('confGrid'); grid.replaceChildren();
-  const i = N - 1, aucN = DATA.stats.auc_near, aucA = DATA.stats.auc;
-  for (const c of DATA.confirm) {
-    const a = COL[c.id]; if (!a) continue;
-    let last = N - 1; while (last > 0 && isNaN(a[last])) last--;
-    if (last <= 0) continue;
-    const box = document.createElement('div'); box.className = 'sm clickable'; box.tabIndex = 0; box.title = 'Clicca per grafico e indicazioni'; box.addEventListener('click', () => openConfCard(c.id)); box.addEventListener('keydown', e => { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); openConfCard(c.id); } });
-    box.innerHTML = '<div class="t"></div><div class="n"></div><div class="sp"></div><div class="n"></div>';
-    box.children[0].textContent = c.name;
-    const p = COL['p_' + c.id] ? COL['p_' + c.id][last] : NaN;
-    const q = isNaN(p) ? null : p >= 70 ? ['q-r', 'rosso · rischio', '--risk'] : p >= 55 ? ['q-o', 'arancione · attenzione', '--amber'] : p >= 40 ? ['q-y', 'giallo · nella media', '--yel'] : ['q-g', 'verde · tranquillo', '--ok'];
-    if (q) box.classList.add(q[0]);
-    box.children[1].textContent = 'Ultimo: ' + (FMT[c.id] ? FMT[c.id](a[last]) : nf(a[last], 2)) + ' · percentile rischio ';
-    const pq = document.createElement('span'); pq.className = 'pq'; pq.textContent = isNaN(p) ? '—' : Math.round(p) + ' (' + q[1] + ')'; if (q) pq.style.color = css(q[2]); box.children[1].append(pq);
-    const an = aucN[c.id], aa = aucA[c.id];
-    box.children[3].textContent = c.desc + '. AUC ' + (aa == null ? '—' : nf(aa, 2)) + ' (vicino ai massimi ' + (an == null ? '—' : nf(an, 2)) + ').';
-    // sparkline 5 anni
-    const i0 = Math.max(0, N - 1260), W = 260, H = 60;
-    const xs = d3.range(i0, N).filter(k => !isNaN(a[k]));
-    if (xs.length > 5) {
-      const x = d3.scaleUtc([T[i0], T[N - 1]], [2, W - 2]), y = d3.scaleLinear(d3.extent(xs, k => a[k]), [H - 4, 4]);
-      const svg = d3.create('svg').attr('viewBox', `0 0 ${W} ${H}`).attr('width', '100%').attr('preserveAspectRatio', 'none').attr('role', 'img').attr('aria-label', c.name + ', ultimi 5 anni');
-      if (y.domain()[0] < 0 && y.domain()[1] > 0) svg.append('line').attr('x1', 0).attr('x2', W).attr('y1', y(0)).attr('y2', y(0)).attr('stroke', css('--line'));
-      svg.append('path').attr('d', d3.line().x(k => x(T[k])).y(k => y(a[k]))(xs)).attr('fill', 'none').attr('stroke', css('--navy-2')).attr('stroke-width', 1.4).attr('vector-effect', 'non-scaling-stroke');
-      svg.append('circle').attr('cx', x(T[xs[xs.length - 1]])).attr('cy', y(a[xs[xs.length - 1]])).attr('r', 3).attr('fill', css('--navy'));
-      box.children[2].append(svg.node());
+  for (const [key, nome, ids, gk, intro] of CGRUPPI) {
+    const items = ids.map(id => DATA.confirm.find(c => c.id === id)).filter(c => c && COL[c.id] && lastIdx(COL[c.id]) > 0); if (!items.length) continue;
+    const g = el('div', 'cg cg-' + key), h = el('div', 'cg-h');
+    h.append(el('h3', null, nome), el('span', 'cg-w', st[gk] > 0 ? 'entra nell\'indice con peso ' + nf(st[gk], 2) : 'fuori dall\'indice: solo da leggere'));
+    g.append(h, el('p', 'cg-i', intro));
+    if (key === 'inv' && items.length === 2) {
+      const i0 = Math.max(0, lastIdx(COL.cot_am) - 1260), idx = d3.range(i0, lastIdx(COL.cot_am) + 1);
+      const cf = el('div', 'cg-cmp'); cf.append(grafico({title: 'Chi scommette al rialzo e chi al ribasso (% dei contratti aperti)', dates: idx.map(k => T[k]), series: [{name: 'Fondi tradizionali', v: idx.map(k => COL.cot_am[k]), color: '#1d4ed8', area: false}, {name: 'Hedge fund', v: idx.map(k => COL.cot_lev[k]), color: '#db2777', area: false}], def: 731, change: false, ext: false, refs: [{y: 0, label: 'sopra zero = al rialzo · sotto = al ribasso'}], fmt: v => (v > 0 ? '+' : '') + nf(v, 0)}));
+      g.append(cf);
     }
-    const fn = document.createElement('div'); fn.className = 'n'; fn.textContent = 'Dato al ' + fmtDl(T[last]) + ' · ultimi 5 anni'; box.append(fn);
-    grid.append(box);
+    const sm = el('div', 'small-multi');
+    for (const c of items) {
+      const a = COL[c.id], last = lastIdx(a), pa = COL['p_' + c.id], p = pa ? pa[last] : NaN, q = livP(p), I = CINFO[c.id], fm = v => isNaN(v) ? '—' : (FMT[c.id] ? FMT[c.id](v) : nf(v, 2));
+      const box = el('div', 'sm clickable' + (q == null ? '' : ' q-' + 'gyor'[q])); box.tabIndex = 0; box.title = 'Clicca per grafico grande e spiegazione';
+      box.addEventListener('click', () => openConfCard(c.id)); box.addEventListener('keydown', e => { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); openConfCard(c.id); } });
+      const v = el('div', 'cg-v'); v.append(el('b', null, fm(a[last])), el('span', 'cg-tag', nome.split(':')[0]));
+      box.append(el('div', 't', I ? I.t : c.name), el('div', 'n', I ? I.s : c.desc), v, el('div', 'cg-s', I ? I.f(a[last]) : c.desc));
+      if (q != null) { const rb = el('div', 'cg-r'), tr = el('div', 'cg-bar'), mk = el('i'); mk.style.left = Math.max(1, Math.min(99, p)) + '%'; tr.append(mk);
+        const lb = el('span', null, 'Rischio ' + Math.round(p) + ' su 100 · ' + QN[q] + ', ' + QL[q]); lb.style.color = css(QV[q]); rb.append(tr, lb); box.append(rb); }
+      const nums = el('div', 'cg-n'), i0 = Math.max(0, N - 1260);
+      [['1 mese fa', fm(a[back(last, 21)])], ['1 anno fa', fm(a[back(last, 252)])], ['media 5 anni', fm(d3.mean(d3.range(i0, N).filter(k => !isNaN(a[k])), k => a[k]))]].forEach(([k, val]) => { const x = el('div'); x.append(el('em', null, k), el('b', null, val)); nums.append(x); });
+      let fermo = 0; while (last - fermo > 0 && a[last - fermo - 1] === a[last]) fermo++;
+      const ch = el('div', 'sp'); ch.append(miniStorico(a, I ? I.t : c.name));
+      box.append(nums, ch, el('div', 'n', 'Dato al ' + fmtDl(T[last]).trim() + (fermo >= 8 ? ' · fermo da ' + fermo + ' sedute: la fonte potrebbe non essere aggiornata' : '') + ' · clicca per i dettagli'));
+      sm.append(box);
+    }
+    g.append(sm); grid.append(g);
   }
 }
 function buildSplit() {
@@ -3318,7 +3379,7 @@ const HELP = {
   trend: ['Filtro di tendenza', 'Aggiunge una seconda condizione: va in difesa anche quando l\'S&P è sotto la media degli ultimi 200 giorni. Serve per i ribassi lenti (come 2000–2002) che l\'indice di fragilità da solo non vede.'],
   calibrazione: ['Quanto pesa un livello alto', 'Per ogni fascia dell\'indice conta in quanti giorni del passato è arrivato poi un calo di almeno il 10% entro 3 mesi. Se le barre crescono da sinistra a destra, l\'indice "funziona": più è alto, più spesso è arrivato un calo. La linea tratteggiata è la media di tutti i giorni.'],
   auc: ['Capacità di previsione (AUC)', 'Un voto da 0,5 a 1 su quanto l\'indice distingue i giorni prima di un calo dai giorni tranquilli. 0,5 = come tirare una moneta; 0,7 = discreto; 0,8 = buono; 1 = perfetto. È calcolato separatamente per tre periodi per vedere se regge nel tempo.'],
-  conferma: ['Sentiment, investitori, valutazione, macro', 'Sono indicatori che molti usano per prevedere i crolli. Li ho testati sui dati dal 1999: nessuno migliora l\'indice in modo stabile, per questo di base sono esclusi. Puoi includerli dal riquadro Pesi (gruppo sperimentale) e vedere subito l\'effetto sul backtest.'],
+  conferma: ['Sentiment, investitori, valutazione, macro', 'Sono indicatori che molti usano per prevedere i crolli. Li ho testati sui dati dal 1999: nessuno migliora l\'indice in modo stabile, per questo sentiment, valutazione e macro sono esclusi. Fanno eccezione i grandi investitori istituzionali, che entrano nell\'indice con peso 0,50. Ogni riquadro mostra valore, rischio da 0 a 100, confronto con il passato e grafico.'],
   gruppo: ['Peso del gruppo', 'Decide quanto conta l\'intero gruppo nell\'indice finale. Se fragilità e stress hanno entrambi 1, contano metà ciascuno. Se metti fragilità a 2 e stress a 1, la fragilità conta due terzi. 0 = gruppo escluso.', 'I cursori sotto il peso del gruppo decidono invece come si dividono il peso i singoli fattori dentro quel gruppo.'],
   INST: ['Grandi investitori istituzionali', 'Ogni settimana l\'autorità americana dei mercati (CFTC) pubblica quanto sono comprati o venduti sui future dell\'S&P 500 i grandi gestori (fondi pensione, assicurazioni) e i fondi speculativi. L\'idea: se i grandi sono già tutti molto investiti, resta poco denaro nuovo per spingere i prezzi.', 'Limiti: il dato arriva con 3 giorni di ritardo, riguarda solo i future (non le azioni comprate direttamente) e nei test dal 2006 non ha anticipato i cali in modo stabile. Per questo parte da 0.'],
   SENT: ['Sentiment dei risparmiatori', 'Un sondaggio settimanale chiede ai risparmiatori americani se si aspettano rialzi o ribassi. Molti lo usano "al contrario": quando tutti sono ottimisti, il mercato sarebbe vicino a un massimo.', 'Nei test funziona soprattutto sui minimi (pessimismo estremo = occasione di acquisto), poco per prevedere i crolli. Per questo parte da 0.'],
