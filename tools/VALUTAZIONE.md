@@ -9,7 +9,9 @@ Non scrivere quota e azione (le calcola la pagina) né spiegazioni del metodo.
   "in_breve": ["Rischio: …", "Cosa fare: indicazione generale del modello …"],
   "esterno": [ {"tema","lettura" (1–2 frasi con numeri),"segno":"più rischio|neutro|meno rischio","fonte","url","data":"AAAA-MM-GG"} ],   // 5–7
   "concordanza": "2–3 frasi: dove dashboard e fonti concordano o no",
-  "monitorare": [ {"cosa","perche","soglia","guardare" (1–2 frasi), "notizie":[{"testo","fonte","url","data"}]} ],   // 4–6 voci, 2–4 notizie ciascuna
+  "monitorare": [ {"cosa","perche","soglia","guardare" (1–2 frasi), "notizie":[{"testo","fonte","url","data"}],
+                   "approfondimento":[2–4 paragrafi semplici con numeri verificati], "scenari":[{"se","allora"} ×2], "chiavi": "regex per pescare le notizie di notizie.json",
+                   "livelli":[{"serie": "rischio"|"spx"|"spread"|simbolo Yahoo, "nome", "soglie":[{"y": numero, "verso": "sopra"|"sotto", "label"}]}]} ],   // 4–6 voci, 2–4 notizie ciascuna; soglie coerenti con "soglia"
   "idee": [ {"riusa":"<nome esatto della precedente>"}                                   // tesi ancora valida: costa pochissimo
             | {"categoria":"azione|etf|materia prima|obbligazioni","mercato","nome","ticker","direzione":"interessante|da evitare|opportunità rischiosa",
                "tesi","perche_ora","rischi","orizzonte","prezzo_rif","fonte","url","data"} ],   // 8–24; sostituisci solo quelle superate dai fatti

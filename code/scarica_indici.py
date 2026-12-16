@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Scarica da Yahoo Finance gli indici mondiali, materie prime, cambi, tassi e cripto: ultimo prezzo, variazioni e serie 1 anno.
 Uso: scarica_indici.py <file_uscita.json>. Non blocca l'aggiornamento: se un simbolo manca, resta fuori."""
-import sys, json, urllib.request, urllib.parse, concurrent.futures as cf, datetime as dt
+import os, sys, json, urllib.request, urllib.parse, concurrent.futures as cf, datetime as dt
 UA = {'User-Agent': 'Mozilla/5.0'}
 G = [('Stati Uniti', [('^GSPC', 'S&P 500'), ('^IXIC', 'Nasdaq Composite'), ('^NDX', 'Nasdaq 100'), ('^DJI', 'Dow Jones'), ('^RUT', 'Russell 2000'), ('^VIX', 'VIX (paura)')]),
      ('Europa', [('FTSEMIB.MI', 'FTSE MIB (Italia)'), ('^GDAXI', 'DAX (Germania)'), ('^FCHI', 'CAC 40 (Francia)'), ('^FTSE', 'FTSE 100 (Regno Unito)'), ('^STOXX50E', 'Euro Stoxx 50'), ('^IBEX', 'IBEX 35 (Spagna)'), ('^SSMI', 'SMI (Svizzera)')]),
@@ -49,6 +49,13 @@ def build_rows(g, L, R):
                      'dmax': round((P[-1][1] / hi - 1) * 100, 1), 'sd': [dt.datetime.fromtimestamp(t, dt.timezone.utc).strftime('%Y-%m-%d') for t, c in P][::-2][::-1], 'sp': [round(c, 3) for t, c in P][::-2][::-1]})
     return rows
 for g, L in G: out['gruppi'].append({'g': g, 'righe': build_rows(g, L, R)})
+# serie di un anno per i livelli «Da seguire» (valutazione.json) che non sono già tra gli indici
+try:
+    qui = os.path.dirname(os.path.abspath(__file__)) if '__file__' in globals() else '.'
+    V = json.load(open(os.path.join(qui, '..', 'valutazione.json')))
+    extra = sorted({l['serie'] for m in V.get('monitorare', []) for l in m.get('livelli', [])} - {'rischio', 'spx', 'spread'} - set(syms))
+    out['seguiti'] = {s: {'sd': [dt.datetime.fromtimestamp(t, dt.timezone.utc).strftime('%Y-%m-%d') for t, c in P], 'sp': [round(c, 3) for t, c in P]} for s, P in map(one, extra) if P}
+except Exception as e: print('WARN serie «da seguire» non aggiornate', type(e).__name__)
 # v2.4: approfondimento Italia - principali titoli del FTSE MIB (settore) e spread BTP-Bund a 10 anni (OECD via FRED, mensile)
 IT = [('ISP.MI', 'Intesa Sanpaolo', 'Banche'), ('UCG.MI', 'UniCredit', 'Banche'), ('BAMI.MI', 'Banco BPM', 'Banche'), ('BMPS.MI', 'Monte dei Paschi', 'Banche'), ('BPE.MI', 'BPER Banca', 'Banche'), ('FBK.MI', 'FinecoBank', 'Banche'),
       ('G.MI', 'Generali', 'Assicurazioni'), ('PST.MI', 'Poste Italiane', 'Servizi finanziari'), ('ENEL.MI', 'Enel', 'Energia elettrica'), ('ENI.MI', 'Eni', 'Petrolio e gas'), ('TRN.MI', 'Terna', 'Reti elettriche'), ('SRG.MI', 'Snam', 'Reti gas'),

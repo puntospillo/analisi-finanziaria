@@ -17,6 +17,8 @@ req(4 <= len(n['monitorare']) <= 6, 'monitorare: 4–6 voci')
 for m in n['monitorare']:
     req(m.get('cosa') and m.get('perche') and m.get('soglia') and m.get('guardare'), 'monitorare incompleto: ' + str(m.get('cosa')))
     req(len(m.get('notizie') or []) >= 2, 'servono almeno 2 notizie per: ' + str(m.get('cosa')))
+    req(len(m.get('approfondimento') or []) >= 2 and len(m.get('scenari') or []) >= 2 and m.get('livelli') and m.get('chiavi'), 'da seguire senza approfondimento, scenari, livelli o chiavi: ' + str(m.get('cosa')))
+    req(all(l.get('serie') and l.get('nome') and l.get('soglie') and all(isinstance(t.get('y'), (int, float)) and t.get('verso') in ('sopra', 'sotto') and t.get('label') for t in l['soglie']) for l in m.get('livelli') or []), 'livelli incompleti: ' + str(m.get('cosa')))
     for x in m.get('notizie') or []: req(x.get('testo') and (not x.get('fonte') or url(x.get('url'))), 'notizia senza testo o con fonte senza url: ' + str(m.get('cosa')))
 prev = {i['nome']: i for i in old.get('idee', [])}; idee = []
 for i in n['idee']:

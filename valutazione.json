@@ -87,7 +87,41 @@
      "url": "https://fred.stlouisfed.org/series/BAMLH0A0HYM2",
      "data": "2026-12-14"
     }
-   ]
+   ],
+   "livelli": [
+    {
+     "serie": "rischio",
+     "nome": "Indice di rischio (0–100)",
+     "soglie": [
+      {
+       "y": 70,
+       "verso": "sopra",
+       "label": "70: alto"
+      },
+      {
+       "y": 55,
+       "verso": "sotto",
+       "label": "55: moderato"
+      }
+     ]
+    }
+   ],
+   "approfondimento": [
+    "L’indice è salito a 62 (ieri 59; quattro settimane fa 54). Le due componenti non sono uguali: lo stress di mercato è a 78, la fragilità interna a 58.",
+    "Il peggioramento è diffuso: solo il 44% dei titoli dell’S&P 500 è sopra la propria media a 200 giorni e il 15/12 sono scesi tutti gli undici settori. Il VIX a 25,4 segnala tensione, ma resta sotto 30.",
+    "La tendenza è negativa, quindi il modello resta in difesa: 10% in azioni per tutti i profili. L’indice misura la probabilità di un periodo difficile, non prevede di quanto scenderà il mercato."
+   ],
+   "scenari": [
+    {
+     "se": "L’indice supera 70",
+     "allora": "Il livello diventa «alto»: stress e fragilità insieme. Conferma la difesa e rende più lontano un ritorno graduale."
+    },
+    {
+     "se": "L’indice scende sotto 55",
+     "allora": "Torna «moderato». Da solo non basta: per risalire il modello guarda anche la tendenza dell’S&P 500."
+    }
+   ],
+   "chiavi": "VIX|volatil|stress|ampiezza|credito"
   },
   {
    "cosa": "S&P 500: rotto il minimo di novembre",
@@ -107,7 +141,41 @@
      "url": "https://finance.yahoo.com/markets/world-indices/articles/major-us-stock-indexes-fared-211621873.html",
      "data": "2026-12-15"
     }
-   ]
+   ],
+   "livelli": [
+    {
+     "serie": "spx",
+     "nome": "S&P 500",
+     "soglie": [
+      {
+       "y": 6600,
+       "verso": "sotto",
+       "label": "6.600"
+      },
+      {
+       "y": 7375,
+       "verso": "sopra",
+       "label": "7.375: media 200 giorni"
+      }
+     ]
+    }
+   ],
+   "approfondimento": [
+    "L’S&P 500 ha chiuso il 15/12 a 6.893 (−1,30%): sotto il minimo del 20/11 (6.910), 11,8% sotto il massimo e 6,5% sotto la media a 200 giorni.",
+    "La pressione viene soprattutto da tassi e intelligenza artificiale: la Fed ha alzato il 9/12 e crescono i dubbi su come viene finanziata la spesa per i data center.",
+    "Il quadro non è univoco. Gli utili attesi restano forti (4° trimestre +29,4% per FactSet) e il rapporto prezzo/utili a 12 mesi, 16,6, è sotto la media di 10 anni (19,1). Attese così alte possono però essere riviste."
+   ],
+   "scenari": [
+    {
+     "se": "Chiude sotto 6.600",
+     "allora": "Sarebbe un altro calo di oltre il 4% da qui: la discesa si estenderebbe oltre una normale correzione."
+    },
+    {
+     "se": "Chiude due volte sopra 7.375",
+     "allora": "Torna sopra la media a 200 giorni: la tendenza migliora e il modello può ricominciare ad aumentare la quota."
+    }
+   ],
+   "chiavi": "S&P 500|Wall Street|Nasdaq|Dow "
   },
   {
    "cosa": "Nvidia e finanziamento dell’IA",
@@ -133,7 +201,36 @@
      "url": "https://mlq.ai/news/week-ahead-oracle-micron-us-retail-sales-and-three-rate-decisions/",
      "data": "2026-12-11"
     }
-   ]
+   ],
+   "livelli": [
+    {
+     "serie": "NVDA",
+     "nome": "Nvidia (dollari)",
+     "soglie": [
+      {
+       "y": 115,
+       "verso": "sotto",
+       "label": "115 $"
+      }
+     ]
+    }
+   ],
+   "approfondimento": [
+    "Nvidia ha chiuso il 15/12 a 119,22 $ (−3,6%): circa −27% in un mese e −50% dal massimo dell’anno.",
+    "I dubbi sono tre: restrizioni sulle vendite in Cina, governance dopo i cambi al vertice e finanziamento dei clienti. Secondo il Financial Times, citato in anteprima, Nvidia concede ad Amazon fino a un anno per pagare i processori.",
+    "Conta per tutto il mercato perché pesa circa il 5% dell’S&P 500. I conti restano in crescita (ricavi trimestrali 115,8 miliardi $, +103%): il mercato discute quanto durerà, non quanto si vende oggi."
+   ],
+   "scenari": [
+    {
+     "se": "Chiude sotto 115 $",
+     "allora": "Nuovo minimo dell’anno: il timore sul ciclo dell’intelligenza artificiale si rafforzerebbe, con effetto su semiconduttori e Nasdaq 100."
+    },
+    {
+     "se": "Micron (17/12) conferma la domanda",
+     "allora": "Se la guida sui chip di memoria è solida, si allenta il timore di un rallentamento. Micron aveva indicato 61,5 miliardi $ di ricavi trimestrali."
+    }
+   ],
+   "chiavi": "Nvidia|Micron|semiconduttor|chip"
   },
   {
    "cosa": "Banche centrali e tassi",
@@ -153,7 +250,41 @@
      "url": "https://mlq.ai/news/week-ahead-oracle-micron-us-retail-sales-and-three-rate-decisions/",
      "data": "2026-12-11"
     }
-   ]
+   ],
+   "livelli": [
+    {
+     "serie": "^TNX",
+     "nome": "Treasury 10 anni (%)",
+     "soglie": [
+      {
+       "y": 5.25,
+       "verso": "sopra",
+       "label": "5,25%"
+      },
+      {
+       "y": 4.6,
+       "verso": "sotto",
+       "label": "4,60%"
+      }
+     ]
+    }
+   ],
+   "approfondimento": [
+    "Il rendimento del Treasury a 10 anni è al 4,84% e quello a 2 anni al 4,67%. La Fed ha portato i tassi al 4,00-4,25% il 9/12.",
+    "Questa settimana decidono BCE e Bank of England (17/12) e Banca del Giappone (18/12). Per la stampa citata il mercato si attende rialzi: BCE al 2,75%, Giappone all’1,5%.",
+    "Perché interessa alle azioni: con rendimenti alti le obbligazioni fanno concorrenza e il denaro costa di più, soprattutto a chi deve finanziare grandi investimenti."
+   ],
+   "scenari": [
+    {
+     "se": "Sale sopra il 5,25%",
+     "allora": "Pressione forte sulle azioni care e sulle società molto indebitate."
+    },
+    {
+     "se": "Scende sotto il 4,60%",
+     "allora": "Sollievo sui tassi. Va però capito il motivo: se scende per paura di recessione non è una buona notizia."
+    }
+   ],
+   "chiavi": "\\bFed\\b|BCE|Banca del Giappone|Bank of England|tassi|Treasury"
   },
   {
    "cosa": "Piazza Affari, spread e banche",
@@ -179,7 +310,52 @@
      "url": "https://www.borsaitaliana.it/borsa/notizie/teleborsa/finanza/opas-mps-le-adesioni-salgono-all-116-231_2026-12-15_TLB.html?lang=it",
      "data": "2026-12-15"
     }
-   ]
+   ],
+   "livelli": [
+    {
+     "serie": "FTSEMIB.MI",
+     "nome": "Ftse Mib (punti)",
+     "soglie": [
+      {
+       "y": 48000,
+       "verso": "sotto",
+       "label": "48.000"
+      },
+      {
+       "y": 47600,
+       "verso": "sotto",
+       "label": "47.600"
+      }
+     ]
+    },
+    {
+     "serie": "spread",
+     "nome": "Spread BTP-Bund (punti)",
+     "soglie": [
+      {
+       "y": 120,
+       "verso": "sopra",
+       "label": "120 punti"
+      }
+     ]
+    }
+   ],
+   "approfondimento": [
+    "Il Ftse Mib ha perso l’1,16% a 48.686, con banche ed energia in calo: Intesa −2,4%, UniCredit −1,6%, Eni −2,8%.",
+    "I livelli 48.000 e 47.600 sono sostegni grafici indicati dall’ufficio studi di Milano Finanza; sotto, la stessa analisi indica circa 47.250, mentre sopra 50.600 ci sarebbe nuova forza.",
+    "Lo spread a 101 punti è il lato tranquillo: il debito italiano non è sotto pressione. Le banche pesano molto sul listino, quindi BCE e spread sono le due cose da guardare insieme."
+   ],
+   "scenari": [
+    {
+     "se": "Il Ftse Mib chiude sotto 48.000",
+     "allora": "Il primo obiettivo dell’analisi grafica diventa 47.600-47.550."
+    },
+    {
+     "se": "Lo spread supera 120 punti",
+     "allora": "Primo segnale di tensione sull’Italia: di solito le banche sono le prime a risentirne."
+    }
+   ],
+   "chiavi": "Ftse Mib|Piazza Affari|spread|BTP|Intesa|UniCredit|MPS"
   }
  ],
  "idee_premessa": "Logica d’insieme: rischio elevato (62) e tendenza negativa. Prevalgono qualità, difesa e diversificazione: consumi poco ciclici, sanità, reti, gas industriali, fondi a pesi uguali o a bassa oscillazione e titoli di Stato brevi. Le opportunità ad alto rischio sono scommesse su una piccola parte del capitale. Nessuna idea «da evitare» oggi: la voce fissa sui semiconduttori è stata tolta. Tutte le idee sono da approfondire.",
