@@ -3953,8 +3953,213 @@
    "abbonamento": false,
    "agg": 26,
    "visto": "2026-12-15"
+  },
+  {
+   "fonte": "web",
+   "sito": "The Company Chronicle",
+   "titolo": "Wall Street rimbalza con i chip: S&P 500 +1,17%",
+   "sintesi": "L'S&P 500 chiude a 6.974,08 (+80,62 punti), il Nasdaq Composite a 23.448,50 (+1,48%), il Dow a 47.916,42 (+0,43%). L'indice dei semiconduttori sale del 6%, Micron del 7,9% e Nvidia del 3,4%. Il VIX scende da 25,40 a 23,77. L'S&P resta il 10,8% sotto il record del 6 ottobre.",
+   "url": "https://thecompanychronicle.com/story/stocks-close-chips-jump-6-percent-10-year-4-90-december-16-2026",
+   "data": "2026-12-16",
+   "tema": "Mercati",
+   "agg": 27,
+   "visto": "2026-12-16"
+  },
+  {
+   "fonte": "web",
+   "sito": "Archyde",
+   "titolo": "Il Treasury a 10 anni sale a 4,90% dopo le vendite al dettaglio",
+   "sintesi": "Il rendimento decennale USA sale di 6 punti base a 4,899%, il 30 anni a 5,30%. Le vendite al dettaglio di novembre sono invariate sul mese. Secondo CME FedWatch la probabilità di un altro rialzo Fed a gennaio è intorno all'80-82%.",
+   "url": "https://www.archyde.com/10-year-treasury-yield-rises-to-4-899-on-flat-retail-sales-fed-rate-outlook/",
+   "data": "2026-12-16",
+   "tema": "Tassi",
+   "agg": 27,
+   "visto": "2026-12-16"
+  },
+  {
+   "fonte": "web",
+   "sito": "SoldiOnline",
+   "titolo": "Ftse Mib −0,87% a 48.261, Stellantis −9% e STM +6,3%",
+   "sintesi": "Milano chiude in calo dello 0,87% con spread BTP-Bund a 103 punti e BTP decennale al 4,13%. Stellantis perde il 9% sulle indiscrezioni di pagamenti ritardati ai fornitori, Cucinelli l'8,9%. STMicroelectronics guadagna il 6,3% grazie all'accordo con Amazon Web Services.",
+   "url": "https://www.soldionline.it/notizie/azioni-italia/ftse-mib-087-perche-stellantis-e-cucinelli-affondano-a-milano",
+   "data": "2026-12-16",
+   "tema": "Piazza Affari",
+   "agg": 27,
+   "visto": "2026-12-16"
+  },
+  {
+   "fonte": "web",
+   "sito": "Invezz",
+   "titolo": "Chip in rialzo sulle parole di Pechino dopo la cena Trump-Xi",
+   "sintesi": "Secondo Xinhua, Trump e Xi hanno parlato di cooperazione sui chip. La Casa Bianca non ha pubblicato un resoconto e non risultano modifiche alle regole di export. AMD sale, insieme a Micron e Intel.",
+   "url": "https://invezz.com/news/2026/12/16/why-are-intel-and-amd-stocks-rising-on-wednesday/",
+   "data": "2026-12-16",
+   "tema": "Tecnologia",
+   "agg": 27,
+   "visto": "2026-12-16"
+  },
+  {
+   "fonte": "web",
+   "sito": "24/7 Wall St.",
+   "titolo": "Oracle sale dopo i conti, ma il flusso di cassa è negativo",
+   "sintesi": "Nel trimestre i ricavi di Oracle sono 22,09 miliardi di dollari (+38%), il cloud infrastrutturale +146%. Il flusso di cassa libero è negativo per 24,4 miliardi. La società indica investimenti annui di 90-95 miliardi.",
+   "url": "https://247wallst.com/investing/2026/12/16/oracle-is-rising-after-earnings-is-the-worst-over-for-a-stock-down-46-this-year/",
+   "data": "2026-12-16",
+   "tema": "Tecnologia",
+   "agg": 27,
+   "visto": "2026-12-16"
+  },
+  {
+   "fonte": "milanofinanza",
+   "titolo": "Stellantis −9% per i ritardi nei pagamenti ai fornitori",
+   "sintesi": "Secondo Bloomberg almeno quattro fornitori attenderanno il 2027 per pagamenti previsti entro fine anno, uno oltre 50 milioni di euro. Il titolo chiude a −9,02% con minimo storico a 2,52 euro. Renault vale ora più di Stellantis (8,1 miliardi contro 7,5).",
+   "url": "https://www.milanofinanza.it/news/stellantis-crolla-in-borsa-8-ritardi-nei-pagamenti-dei-fornitori-202612161601176446",
+   "data": "2026-12-16",
+   "tema": "Piazza Affari",
+   "agg": 27,
+   "visto": "2026-12-16"
+  },
+  {
+   "fonte": "milanofinanza",
+   "titolo": "Inwit: OPA a 7,30 euro di Ardian e Vantage Towers per il delisting",
+   "sintesi": "Daphne 3 (Ardian) e Central Tower Holding (Vantage Towers), con il 72,09% del capitale, lanceranno un'offerta obbligatoria a 7,30 euro. Il prezzo è il 5,1% sotto la chiusura del 15 dicembre. L'obiettivo è togliere il titolo dal listino.",
+   "url": "https://www.milanofinanza.it/news/inwit-daphne-e-vantage-towers-lanciano-opa-a-7-30-euro-e-puntano-al-delisting-202612160703539335",
+   "data": "2026-12-16",
+   "tema": "Piazza Affari",
+   "agg": 27,
+   "visto": "2026-12-16"
+  },
+  {
+   "fonte": "milanofinanza",
+   "titolo": "STM lancia ST Lumiere e amplia l'intesa con Amazon",
+   "sintesi": "STMicroelectronics presenta la piattaforma ST Lumiere per collegamenti ottici nel cloud e annuncia un nuovo contratto multimiliardario con Amazon Web Services. La produzione di sorgenti laser sarà ampliata a Tours. Il titolo sale del 6,29%.",
+   "url": "https://www.milanofinanza.it/news/stm-lancia-la-piattaforma-st-lumiere-e-amplia-l-intesa-con-amazon-web-services-202612160823205522",
+   "data": "2026-12-16",
+   "tema": "Tecnologia",
+   "agg": 27,
+   "visto": "2026-12-16"
+  },
+  {
+   "fonte": "milanofinanza",
+   "titolo": "Armani: ceduto il primo 15%, L'Oréal prende il 10%",
+   "sintesi": "La Fondazione Armani cede una prima quota del 15%: 10% a L'Oréal, che entra nel consiglio della Fondazione, 2% a EssilorLuxottica e 3% agli eredi.",
+   "url": "https://www.milanofinanza.it/news/cos-e-successo-oggi-sui-mercati-dal-nuovo-ko-di-stellantis-sui-ritardi-di-pagamenti-ai-fornitori-alla-202612161826139557",
+   "data": "2026-12-16",
+   "tema": "Piazza Affari",
+   "agg": 27,
+   "visto": "2026-12-16"
+  },
+  {
+   "fonte": "milanofinanza",
+   "titolo": "Lusso, Inditex vale più di Lvmh in Borsa",
+   "sintesi": "Inditex supera i 181 miliardi di euro di capitalizzazione contro i 179 di Lvmh, in calo di oltre il 43% da inizio anno. Il paniere lusso di Goldman tocca i minimi da luglio 2022. Arrivano tagli ai giudizi e ai prezzi obiettivo di Moncler e Ferragamo.",
+   "url": "https://www.milanofinanza.it/news/inditex-ora-vale-piu-di-lvmh-in-borsa-l-anno-nero-del-lusso-202612161302197318",
+   "data": "2026-12-16",
+   "tema": "Mercati",
+   "agg": 27,
+   "visto": "2026-12-16"
+  },
+  {
+   "fonte": "scenarieconomici",
+   "titolo": "Stellantis ferma dieci stabilimenti tra Nord America e Melfi",
+   "sintesi": "Melfi sospende le linee dal 21 dicembre al 10 febbraio 2027. Nel primo trimestre 2027 nove impianti tra Usa, Canada e Messico si fermeranno. La liquidità industriale a fine terzo trimestre è di 43 miliardi di euro; RBC abbassa l'obiettivo a 2 euro.",
+   "url": "https://scenarieconomici.it/stellantis-ferma-10-fabbriche-e-crolla-ai-minimi-storici-e-la-fine-del-gruppo-e-i-marchi-e-le-fabbriche-italiane/",
+   "data": "2026-12-15",
+   "tema": "Mercati",
+   "agg": 27,
+   "visto": "2026-12-16"
+  },
+  {
+   "fonte": "scenarieconomici",
+   "titolo": "Oracle: 24 miliardi di cassa assorbiti in un trimestre",
+   "sintesi": "I ricavi salgono del 38% a 22,09 miliardi di dollari, ma il flusso di cassa libero è negativo per 24,4 miliardi. Il portafoglio ordini scende a 638 miliardi contro i 681 attesi. Il debito finanziario sale a 134,9 miliardi.",
+   "url": "https://scenarieconomici.it/oracle-brucia-24-miliardi-in-90-giorni-ordini-in-calo-per-la-cina-e-allarme-rosso-sul-debito-qutazione-sulle-montagne-russe/",
+   "data": "2026-12-15",
+   "tema": "Tecnologia",
+   "agg": 27,
+   "visto": "2026-12-16"
+  },
+  {
+   "fonte": "scenarieconomici",
+   "titolo": "La banca centrale australiana vende quasi metà del suo oro",
+   "sintesi": "La Reserve Bank of Australia ha venduto circa 36 tonnellate tra fine settembre e inizio dicembre, incassando circa 4,6 miliardi di dollari USA a un prezzo medio di 4.140 dollari l'oncia. Restano circa 44 tonnellate.",
+   "url": "https://scenarieconomici.it/clamoroso-in-australia-la-banca-centrale-vende-meta-del-suo-oro-nel-pieno-del-crollo",
+   "data": "2026-12-15",
+   "tema": "Materie prime",
+   "agg": 27,
+   "visto": "2026-12-16"
+  },
+  {
+   "fonte": "scenarieconomici",
+   "titolo": "Cina: il credito rallenta al minimo storico",
+   "sintesi": "A novembre i nuovi prestiti netti sono 220 miliardi di yuan e la crescita annua dello stock scende al 4,6%. I prestiti alle famiglie calano di 340 miliardi nel mese e di 1,8 trilioni da gennaio.",
+   "url": "https://scenarieconomici.it/cina-le-famiglie-fuggono-dai-debiti-e-le-imprese-tappano-i-buchi-persino-pechino-ammette-la-crisi-dei-consumi/",
+   "data": "2026-12-14",
+   "tema": "Macro",
+   "agg": 27,
+   "visto": "2026-12-16"
+  },
+  {
+   "fonte": "scenarieconomici",
+   "titolo": "Mosca blocca l'export di GPL fino ad aprile 2027",
+   "sintesi": "Il divieto vale fino al 30 aprile 2027 per il GPL da autotrazione venduto da soggetti non produttori, salvo accordi intergovernativi e aiuti. I Paesi dell'Asia centrale sono i più esposti.",
+   "url": "https://scenarieconomici.it/mosca-blocca-lexport-di-gpl-fino-ad-aprile-2027-problemi-per-lasia-centrale",
+   "data": "2026-12-15",
+   "tema": "Energia",
+   "agg": 27,
+   "visto": "2026-12-16"
+  },
+  {
+   "fonte": "zerohedge",
+   "titolo": "Stellantis crolla tra ritardi ai fornitori e stop agli impianti",
+   "sintesi": "Bloomberg riporta ritardi di pagamento ad almeno quattro fornitori, con un importo di oltre 50 milioni di euro che slitta al 2027. La società sospende la produzione in dieci stabilimenti. Secondo l'articolo il costo di copertura del debito è ai massimi dalla crisi Covid.",
+   "url": "https://www.zerohedge.com/markets/stellantis-shares-crash-supplier-payment-delays-and-auto-plant-shutdown-fuel-liquidity",
+   "data": "2026-12-16",
+   "tema": "Mercati",
+   "agg": 27,
+   "visto": "2026-12-16"
+  },
+  {
+   "fonte": "zerohedge",
+   "titolo": "Vendite al dettaglio USA piatte, ma il gruppo di controllo sale",
+   "sintesi": "A novembre le vendite sono invariate a 748,7 miliardi di dollari, +6,2% sull'anno. Le stazioni di servizio fanno −5,3%. Il gruppo di controllo sale dello 0,7% contro lo 0,4% atteso.",
+   "url": "https://www.zerohedge.com/personal-finance/gas-price-plunge-masks-strongest-control-group-growth-2022-us-retail-sales",
+   "data": "2026-12-16",
+   "tema": "Macro",
+   "agg": 27,
+   "visto": "2026-12-16"
+  },
+  {
+   "fonte": "zerohedge",
+   "titolo": "Banche caute sull'aumento del credito a OpenAI",
+   "sintesi": "Secondo un servizio Reuters ripreso dal sito, alcune banche esitano ad aumentare la linea di credito da 5,2 miliardi di dollari. Il CDS a 5 anni di Oracle è a 373 punti base e quello di SoftBank a 605.",
+   "url": "https://www.zerohedge.com/markets/funding-channels-are-closing-banks-balk-expanding-openais-52-billion-credit-line-ahead-its",
+   "data": "2026-12-16",
+   "tema": "Tecnologia",
+   "agg": 27,
+   "visto": "2026-12-16"
+  },
+  {
+   "fonte": "zerohedge",
+   "titolo": "Argento: segnali tecnici di possibile rimbalzo",
+   "sintesi": "Un video di GoldFix riprende una previsione di BTIG: ETF SLV da 38,73 a 50 dollari (+29%). Il commentatore ritiene troppo stretto lo stop indicato a 37 dollari.",
+   "url": "https://www.zerohedge.com/news/2026-12-16/technicals-silver-due-big-bounce",
+   "data": "2026-12-16",
+   "tema": "Materie prime",
+   "agg": 27,
+   "visto": "2026-12-16"
+  },
+  {
+   "fonte": "zerohedge",
+   "titolo": "Riepilogo del 15/12: il mercato ridimensiona le attese di rialzo Fed",
+   "sintesi": "Il 15 dicembre l'S&P 500 ha chiuso a 6.895 e il Nasdaq 100 a 25.728. I prezzi alla produzione di novembre scendono dello 0,1% sul mese; il core sale dello 0,4% contro 0,2% atteso. Il Treasury a 10 anni chiude a 4,839%.",
+   "url": "https://www.zerohedge.com/markets/equity-weakness-sees-traders-unwind-hawkish-fed-bets-steepening-curve-newsquawk-us-market",
+   "data": "2026-12-15",
+   "tema": "Tassi",
+   "agg": 27,
+   "visto": "2026-12-16"
   }
  ],
- "aggiornato": "2026-12-15",
- "ultimo_agg": 26
+ "aggiornato": "2026-12-16",
+ "ultimo_agg": 27
 }
