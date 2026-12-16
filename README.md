@@ -2,7 +2,7 @@
 
 Dashboard sul rischio del mercato azionario americano (S&P 500): indice di rischio 0–100, quota in azioni consigliata per profilo (modello 2.0: allocazione adattiva + segnali precoci + rientro a tranche), valutazione di mercato con fonti, idee da approfondire, mercati esteri e materie prime, indicatori di sentiment e macro, prova sul passato.
 
-**Sito:** https://puntospillo.github.io/analisi-finanziaria/ · versione in fondo alla pagina (v3.1).
+**Sito:** https://puntospillo.github.io/analisi-finanziaria/ · versione in fondo alla pagina (v2.0).
 
 ## Come si aggiorna (solo su richiesta, con Claude)
 - **«aggiorna»** → `bash tools/aggiorna.sh`: scarica i dati di borsa, ricalcola, controlla che la pagina si apra, esegue `tools/verifica.py` (controlli di coerenza sui dati) e pubblica (circa 1 minuto e mezzo). Se qualcosa fallisce i file pubblicati restano invariati.
@@ -11,11 +11,8 @@ Dashboard sul rischio del mercato azionario americano (S&P 500): indice di risch
 ## File
 `index.html` pagina · `lib/` librerie (d3, jsPDF, html-to-image) · `ifi_data.json` dati e indice · `extra_data.json` serie per i segnali precoci e S&P 500 con dividendi (`SPXTR`), agganciate per data · `valutazione.json` ultima valutazione · `update_status.json`, `valutazione_stato.json` stato · `archivio/` report mensili e opportunità · `cache/` dati riusati tra un aggiornamento e l'altro · `code/` calcolo · `tools/` comandi.
 
-## Versione 3.1 (16/12/2026)
-Quota mese per mese su una sola riga con barre strette: si apre sui mesi più recenti e si scorre a sinistra per i precedenti.
-
-## Versione 3.0 (16/12/2026)
-Quota del portafoglio in evidenza senza formule; grafico mese per mese più leggibile; grafico dell'indice di rischio a tutta larghezza; i temi del momento si aprono al clic con situazione, grafico e notizie; materie prime con tabella a misure uguali e grafici in prezzi veri; spiegata la differenza tra segnali precoci e indice di rischio; idee ricontrollate (nessuna «da evitare» fissa). La pagina elenca le versioni solo dalla 3.0 (quelle prima restano nella storia di git).
+## Versione 2.0 (16/12/2026)
+Numerazione ripartita da 2.0 (solo il numero). Grafici interattivi nelle finestre al clic; materie prime in pagina come prima con il dettaglio al clic; quota mese per mese su una riga scorrevole. Le sezioni qui sotto usano la numerazione precedente.
 
 ## Versione 2.7.6 (15/12/2026)
 Indicazione riscritta quando i segnali precoci sono confermati (quota di oggi e motivo; il limite del profilo è a parte); percentuale del profilo in evidenza in tutti i punti dello schermo; la scheda «Modello di rischio» usa lo stesso indice mostrato in alto. Tolte alcune regole CSS non usate (confronto pixel per pixel: cambia solo il numero di versione).
