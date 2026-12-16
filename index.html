@@ -141,7 +141,8 @@ button{cursor:pointer}
 .cg-v{display:flex;justify-content:space-between;align-items:baseline;gap:8px}.cg .sm .t{font-size:.84rem;font-weight:800;line-height:1.2}.cg-v>b{font-size:1.05rem;white-space:nowrap}.cg .sm .n{font-size:.67rem;line-height:1.3}.cg-tag{font-weight:800;text-transform:uppercase;color:var(--cg);font-size:.62rem}.cg-s{font-size:.74rem;line-height:1.32;margin:0}
 .cg-r{display:flex;align-items:center;gap:8px}.cg-r>span{font-size:.7rem;font-weight:700;white-space:nowrap}.cg-bar{flex:1;position:relative;height:6px;border-radius:99px;background:linear-gradient(90deg,var(--ok) 0 40%,var(--yel) 40% 55%,var(--amber) 55% 70%,var(--risk) 70%)}.cg-bar i{position:absolute;top:-3px;width:4px;height:12px;margin-left:-2px;border-radius:3px;background:#111827;box-shadow:0 0 0 1.5px #fff}
 .cg-n{display:flex;flex-wrap:wrap;justify-content:space-between;gap:0 8px;font-size:.67rem;border-top:1px solid var(--line);padding-top:3px}.cg-n em{font-style:normal;color:var(--muted)}
-.cg-cmp{border:1px solid var(--line);border-radius:8px;padding:6px;min-width:0}.cg-cmp .gp-per button{padding:2px 7px;font-size:.66rem;min-height:0}.cg-cmp figcaption{font-size:.74rem}
+.cg-cmp{border:1px solid var(--line);border-radius:8px;padding:6px;min-width:0}
+.chi{display:grid;gap:5px;align-content:start;padding:8px 10px}.chi-t{margin:0;font-size:.82rem;font-weight:800;text-transform:none;letter-spacing:0;color:var(--ink)}.chi-g{display:grid;gap:2px}.chi-g>b{font-size:.76rem}.chi-r{display:grid;grid-template-columns:62px minmax(0,1fr) 32px;gap:6px;align-items:center}.chi-capi{display:flex;justify-content:space-between;gap:6px;font-size:.66rem;font-weight:700;color:var(--muted)}.chi-tr{position:relative;height:7px;background:#e8ebf3;border-radius:3px}.chi-tr:after{content:'';position:absolute;left:50%;top:-2px;bottom:-2px;width:2px;margin-left:-1px;background:#111827}.chi-tr i{position:absolute;top:0;bottom:0;opacity:.4;border-radius:3px}.chi-r.oggi .chi-tr{height:13px}.chi-r.oggi .chi-tr i{opacity:1}.chi-q,.chi-v{font-size:.66rem;color:var(--muted);white-space:nowrap}.chi-v{text-align:right}.chi-r.oggi .chi-q,.chi-r.oggi .chi-v{font-weight:800;color:var(--ink);font-size:.76rem}.chi-l{margin:2px 0 0;padding:6px 8px;border-radius:6px;background:#eef2ff;font-size:.76rem;line-height:1.4}.chi-n{margin:0;font-size:.66rem;line-height:1.35;color:var(--muted)}.cg-cmp .gp-per button{padding:2px 7px;font-size:.66rem;min-height:0}.cg-cmp figcaption{font-size:.74rem}
 @media(min-width:900px){#confGrid{grid-template-columns:repeat(2,minmax(0,1fr))}.cg-inv,.cg-mac{grid-column:1/-1}.cg-inv .small-multi{grid-template-columns:minmax(0,1.5fr) repeat(2,minmax(0,1fr))}.cg-mac .small-multi{grid-template-columns:repeat(4,minmax(0,1fr))}.cg-sen .small-multi,.cg-val .small-multi{align-content:stretch}.cg-sen,.cg-val{grid-template-rows:auto auto 1fr}}
 @media(max-width:599px){#confGrid{grid-template-columns:repeat(2,minmax(0,1fr));gap:8px 6px}.cg-inv,.cg-mac{grid-column:1/-1}.cg-inv .small-multi,.cg-mac .small-multi{grid-template-columns:repeat(2,minmax(0,1fr))}.cg-cmp{grid-column:1/-1}.cg .small-multi{gap:6px}.cg-i,.cg .sm .cg-s,.cg .sm .n:not(.stale),.cg-sen .cg-w,.cg-val .cg-w{display:none}.cg .sm{padding:6px 7px}.cg-v{flex-direction:column;gap:0}.cg .sm .t{font-size:.76rem;min-height:2.4em}.cg-r{flex-direction:column;align-items:stretch;gap:3px}.cg-bar{flex:none;margin:2px 0}.cg-n{display:grid;gap:0}.cg-n span:last-child{display:none}.cg-sen,.cg-val{grid-template-rows:auto 1fr}.cg-h{padding:4px 7px}.cg-h h3{font-size:.76rem}}
 .qleg{display:flex;flex-wrap:wrap;gap:4px 14px;font-size:.74rem;color:var(--muted);margin-bottom:10px}
@@ -1354,9 +1355,10 @@ const EVAL_TRIGGER_ID = "trig_01JUVzUSZf92iP2qE7fLPynn"; // compito "valutazione
   sm.call(this);
   if (this.classList.contains('help')) { const top = () => { this.scrollTop = 0; const h = this.querySelector('.help-in'); if (h) h.scrollTop = 0; }; top(); requestAnimationFrame(top); setTimeout(top, 400); }
 }; })();
-const APP_VERSION = '2.5';
+const APP_VERSION = '2.6';
 const DEF_GI = 0.5; // peso predefinito del gruppo «Grandi investitori istituzionali»
 const CHANGELOG = [
+  ['2.6', '16/12/2026', ['Grandi investitori: barre «al rialzo / al ribasso» al posto del grafico a due linee.', 'Grafici: date sull\'asse mai sovrapposte.']],
   ['2.5', '16/12/2026', ['Sentiment, grandi investitori, valutazione e macro: riquadri più compatti e affiancati.']],
   ['2.4', '16/12/2026', ['Spread BTP-Bund: grafico a linea su 10 anni con scelta del periodo.', 'Borse e materie prime: spiegazione accanto al grafico, con tendenza positiva o negativa.', 'Calendario: elenco delle scadenze con data e spiegazione.', 'Sentiment, grandi investitori, valutazione e macro: riquadri raggruppati, nomi chiari, numeri e grafici.']],
   ['2.3', '16/12/2026', ['Riquadro «Aggiornata» della valutazione di mercato più piccolo.']],
@@ -2220,7 +2222,7 @@ function grafico(o) {
     if (o.band) { const a = new Date(o.band[0] + 'T00:00:00Z'), b = new Date(o.band[1] + 'T00:00:00Z'); if (b >= X[0]) svg.append('rect').attr('x', x(Math.max(a, X[0]))).attr('width', Math.max(3, x(b) - x(Math.max(a, X[0])))).attr('y', m.t).attr('height', H - m.t - m.b).attr('fill', o.band[2]).attr('opacity', .16); }
     y.ticks(5).forEach(t => { svg.append('line').attr('x1', m.l).attr('x2', W - m.r).attr('y1', y(t)).attr('y2', y(t)).attr('stroke', css('--line')); txt(W - m.r + 6, y(t) + 4, fmt(+t.toPrecision(8))); });
     const days = (X[X.length - 1] - X[0]) / 864e5, fx = itLocale.utcFormat(days > 1100 ? '%Y' : days > 200 ? '%b %y' : '%e %b');
-    const nt = W < 500 ? 4 : 7; x.ticks(days > 1100 ? d3.utcYear : nt).forEach(t => txt(Math.max(m.l + 14, Math.min(W - m.r - 14, x(t))), H - 6, fx(t).trim(), {'text-anchor': 'middle'}));
+    const nt = W < 500 ? 4 : 7; x.ticks(days > 1100 ? d3.utcYear : nt).filter((t, j, A) => j % Math.max(1, Math.ceil(A.length / Math.max(2, Math.floor((W - m.r) / 68)))) === 0).forEach(t => txt(Math.max(m.l + 14, Math.min(W - m.r - 14, x(t))), H - 6, fx(t).trim(), {'text-anchor': 'middle'}));
     (o.refs || []).forEach(r => { if (r.y > lo && r.y < hi) { svg.append('line').attr('x1', m.l).attr('x2', W - m.r).attr('y1', y(r.y)).attr('y2', y(r.y)).attr('stroke', css('--muted')).attr('stroke-dasharray', '5 4'); if (r.label) txt(m.l + 4, y(r.y) - 4, r.label); } });
     const line = d3.line().defined(z => z != null).x((z, k) => x(X[k])).y(z => y(z)); if (o.step) line.curve(d3.curveStepAfter);
     const main = V[0];
@@ -3264,6 +3266,30 @@ function miniSvg(a, nome, W) {
   const l = xs[xs.length - 1]; svg.append('circle').attr('cx', x(T[l])).attr('cy', y(a[l])).attr('r', 3).attr('fill', '#1d4ed8');
   return svg.node();
 }
+// grandi investitori: chi punta al rialzo e chi al ribasso, a barre da uno zero centrale
+function chiPunta() {
+  const last = lastIdx(COL.cot_am), quando = [['oggi', last], ['3 mesi fa', back(last, 63)], ['1 anno fa', back(last, 252)]];
+  const G = [['Fondi tradizionali', COL.cot_am, '#1d4ed8'], ['Hedge fund', COL.cot_lev, '#db2777']];
+  const max = Math.max(50, Math.ceil(d3.max(G.flatMap(g => quando.map(q => Math.abs(g[1][q[1]]) || 0))) / 10) * 10);
+  const box = el('div', 'cg-cmp chi'), testa = el('div', 'chi-r chi-h'), capi = el('div', 'chi-capi');
+  capi.append(el('span', null, '◀ puntano al ribasso'), el('span', null, 'puntano al rialzo ▶')); testa.append(el('span'), capi, el('span'));
+  box.append(el('h4', 'chi-t', 'Chi punta su un rialzo e chi su un ribasso dell\'S&P 500'), testa);
+  for (const [nome, a, col] of G) {
+    const g = el('div', 'chi-g'), n = el('b', null, nome); n.style.color = col; g.append(n);
+    for (const [lab, k] of quando) {
+      const v = a[k]; if (isNaN(v)) continue;
+      const r = el('div', 'chi-r' + (k === last ? ' oggi' : '')), tr = el('div', 'chi-tr'), bar = el('i'), w = Math.min(50, Math.abs(v) / max * 50);
+      bar.style.width = w + '%'; bar.style.left = (v >= 0 ? 50 : 50 - w) + '%'; bar.style.background = col; tr.append(bar);
+      r.append(el('span', 'chi-q', lab), tr, el('span', 'chi-v', (v >= 0 ? '+' : '−') + nf(Math.abs(v), 0))); g.append(r);
+    }
+    box.append(g);
+  }
+  const frase = (soggetto, a, sing) => { const v = a[last], w = a[back(last, 63)], lato = v >= 0 ? 'rialzo' : 'ribasso', d = Math.abs(v) - Math.abs(w);
+    return soggetto + ' puntano al ' + lato + (isNaN(w) ? '' : (v >= 0) !== (w >= 0) ? ': 3 mesi fa puntavano al contrario' : Math.abs(d) < 2 ? ', come 3 mesi fa' : d > 0 ? ', più di 3 mesi fa' : ', meno di 3 mesi fa') + '.'; };
+  box.append(el('p', 'chi-l', 'Oggi: ' + frase('i fondi tradizionali', COL.cot_am) + ' ' + frase('Gli hedge fund', COL.cot_lev)),
+    el('p', 'chi-n', 'Il numero è il saldo ogni 100 contratti aperti (scommesse al rialzo meno al ribasso). Dati settimanali CFTC. L\'andamento di 5 anni è nella finestra di ciascun riquadro.'));
+  return box;
+}
 function buildConfirm() {
   const grid = document.getElementById('confGrid'); grid.replaceChildren();
   for (const [key, nome, ids, gk, intro] of CGRUPPI) {
@@ -3272,11 +3298,7 @@ function buildConfirm() {
     h.append(el('h3', null, nome), el('span', 'cg-w', st[gk] > 0 ? 'entra nell\'indice con peso ' + nf(st[gk], 2) : 'fuori dall\'indice: solo da leggere'));
     g.append(h, el('p', 'cg-i', intro));
     const sm = el('div', 'small-multi');
-    if (key === 'inv' && items.length === 2) {
-      const i0 = Math.max(0, lastIdx(COL.cot_am) - 1260), idx = d3.range(i0, lastIdx(COL.cot_am) + 1);
-      const cf = el('div', 'cg-cmp'); cf.append(grafico({title: 'Al rialzo o al ribasso (% contratti)', dates: idx.map(k => T[k]), series: [{name: 'Fondi tradizionali', v: idx.map(k => COL.cot_am[k]), color: '#1d4ed8', area: false}, {name: 'Hedge fund', v: idx.map(k => COL.cot_lev[k]), color: '#db2777', area: false}], def: 731, height: 150, change: false, ext: false, refs: [{y: 0, label: 'zero'}], fmt: v => (v > 0 ? '+' : '') + nf(v, 0)}));
-      sm.append(cf);
-    }
+    if (key === 'inv' && items.length === 2) sm.append(chiPunta());
     for (const c of items) {
       const a = COL[c.id], last = lastIdx(a), pa = COL['p_' + c.id], p = pa ? pa[last] : NaN, q = livP(p), I = CINFO[c.id], fm = v => isNaN(v) ? '—' : (FMT[c.id] ? FMT[c.id](v) : nf(v, 2));
       const box = el('div', 'sm clickable' + (q == null ? '' : ' q-' + 'gyor'[q])); box.tabIndex = 0; box.title = 'Clicca per grafico grande e spiegazione';
