@@ -1041,6 +1041,35 @@ body.tech-on .secnav .tl{display:inline-block}
 .est-live .lv-chip i{font-style:normal;font-size:.78rem;font-weight:700}
 .est-live .lv-cap{flex:1 0 100%;font-size:.66rem;color:var(--muted)}
 .est-card .est-chart{min-height:112px}
+/* v2.2: in orizzontale (PC e iPad) Consiglio, indice di rischio e sei riquadri affiancati, compatti e alla stessa altezza */
+@media (min-width:960px){
+.hero{grid-template-columns:minmax(0,1.15fr) minmax(0,1fr) minmax(0,1.25fr)!important;align-items:stretch}
+.hero #advCard{grid-area:1/1}.hero #gaugeCard{grid-area:1/2;border-left:1px solid var(--line)!important}.hero #moreCard{grid-area:1/3;border-top:0!important;border-left:1px solid var(--line)!important}.hero #ruleCard{grid-area:2/1/3/-1}
+.hero #gaugeCard{align-content:space-between!important}
+.hero #advCard{gap:4px;padding-top:8px;padding-bottom:8px;align-content:space-between}
+.hero #advCard .adv-head{gap:6px}
+.hero #advCard .adv-g{width:min(100%,150px)}
+.hero #advCard .adv-chg{margin-top:0;line-height:1.2}
+.hero #advCard .adv-sema{padding:4px 8px}
+.hero #advCard .adv-sema .sm-t{font-size:.7rem;line-height:1.25;flex:1 1 100%;order:3}
+.hero #advCard .adv-conv{padding:4px 8px;gap:2px 8px}
+.hero #advCard .adv-conv .adv-me{font-size:.74rem}
+.hero #advCard .adv-real{font-size:.8rem}
+.hero #advCard .adv-spark{margin-top:0}
+.hero #advCard .adv-spark svg{max-height:42px;width:100%}
+.hero #advCard .adv-how{padding:3px 10px;font-size:.72rem}
+.hero #moreCard{display:grid;grid-template-rows:minmax(0,1fr);padding:8px}
+.hero #moreCard .tiles{grid-template-columns:repeat(3,minmax(0,1fr))!important;grid-template-rows:repeat(2,minmax(0,1fr))!important;grid-auto-rows:auto;gap:6px;height:100%}
+.hero #moreCard .tile{padding:6px 7px;gap:2px;align-content:start;overflow:hidden}
+.hero #moreCard .tile .eyebrow{font-size:.58rem;letter-spacing:.04em}
+.hero #moreCard .tile .v{font-size:1.15rem}
+.hero #moreCard .tile .pill{font-size:.6rem;padding:1px 6px;justify-self:start}
+.hero #moreCard .tile>div:not(.eyebrow):not(.v):not(.s):not(.bar):not(.delta):not(.why){font-size:.68rem!important;line-height:1.3;display:-webkit-box;-webkit-box-orient:vertical;-webkit-line-clamp:5;overflow:hidden}
+}
+@media (min-width:960px) and (max-width:1365px){
+.hero #gaugeCard .shockbar .tile.shock-wide>.v{grid-area:2/1/3/-1}
+.hero #gaugeCard .shockbar .tile.shock-wide>.s{grid-area:3/1/4/-1}
+}
 </style>
 
 
@@ -1313,9 +1342,10 @@ const EVAL_TRIGGER_ID = "trig_01JUVzUSZf92iP2qE7fLPynn"; // compito "valutazione
   sm.call(this);
   if (this.classList.contains('help')) { const top = () => { this.scrollTop = 0; const h = this.querySelector('.help-in'); if (h) h.scrollTop = 0; }; top(); requestAnimationFrame(top); setTimeout(top, 400); }
 }; })();
-const APP_VERSION = '2.1';
+const APP_VERSION = '2.2';
 const DEF_GI = 0.5; // peso predefinito del gruppo «Grandi investitori istituzionali»
 const CHANGELOG = [
+  ['2.2', '16/12/2026', ['Vista orizzontale (PC e iPad): Consiglio, indice di rischio e sei riquadri affiancati, compatti e alla stessa altezza.']],
   ['2.1', '16/12/2026', ['Indice di rischio e segnale di shock più compatti.']],
   ['2.0', '16/12/2026', ['Riquadro «Quota del tuo portafoglio» con il profilo scelto, in azzurro e senza formule.', 'Quota mese per mese su una sola riga con barre strette: si parte dai mesi recenti e si scorre a sinistra.', 'Grafici delle finestre al clic rifatti: scelta del periodo, lettura dei valori toccando il grafico, massimo e minimo, linee da mostrare o nascondere.', 'Materie prime: riquadro in pagina come prima; al clic tabella e un grafico per ciascuna con colori diversi.', 'Temi del momento: al clic si vedono situazione, grafico e ultime notizie.', 'Segnali precoci: spiegata la differenza con l\'indice di rischio.', 'Idee ricontrollate una per una; tolta la voce fissa «da evitare» sui semiconduttori.']]
 ];
