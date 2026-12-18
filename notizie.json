@@ -4345,8 +4345,216 @@
    "abbonamento": true,
    "agg": 0,
    "visto": "2026-12-15"
+  },
+  {
+   "fonte": "web",
+   "sito": "The Company Chronicle",
+   "titolo": "Wall Street chiude in rialzo per il terzo giorno: S&P 500 +1,46% a 7.301,33",
+   "sintesi": "L'S&P 500 sale di 104,73 punti (+1,46%) a 7.301,33, il Nasdaq Composite dell'1,92% a 24.888,18 e il Dow Jones dell'1,23% a 49.574,63. In settimana l'S&P 500 guadagna il 3,33% e il Nasdaq il 5,51%. Il VIX scende a 17,39, contro 25,40 di martedì. Micron cede il 6,2% dopo i conti, mentre Apple, Microsoft e Nvidia salgono.",
+   "url": "https://thecompanychronicle.com/story/stocks-close-nasdaq-up-1-9-percent-sp500-3-3-percent-week-micron-falls-6-2-percent-december-18-2026",
+   "data": "2026-12-18",
+   "tema": "Mercati",
+   "agg": 29,
+   "visto": "2026-12-18"
+  },
+  {
+   "fonte": "web",
+   "sito": "Reuters (via Investing.com)",
+   "titolo": "Rally ampio a Wall Street, ma l'avvertimento di Micron frena i chip",
+   "sintesi": "Il volume sulle borse USA è di 26,99 miliardi di azioni contro una media di 20,23 sulle ultime 20 sedute. Sul NYSE salgono 2,62 titoli per ogni titolo in calo; nuovi massimi a 52 settimane 6 contro 3 minimi per l'S&P 500, 83 contro 126 per il Nasdaq. In tre sedute l'S&P 500 sale del 5,9% e il Nasdaq del 7,7%, i rialzi più ampi da aprile 2025. Il VIX a 17,39 è ai minimi di chiusura dal 4 novembre. Scadevano circa 8,3 trilioni di dollari di opzioni su azioni, stima di Asym Research citata dall'agenzia.",
+   "url": "https://www.investing.com/news/stock-market-news/equities-climb-in-broad-rally-but-micron-warning-weighs-on-semis-5095535",
+   "data": "2026-12-18",
+   "tema": "Mercati",
+   "agg": 29,
+   "visto": "2026-12-18"
+  },
+  {
+   "fonte": "web",
+   "sito": "Reuters (via Investing.com)",
+   "titolo": "Micron: conti record ma il titolo perde il 6,2% a 806,37 dollari",
+   "sintesi": "Micron ha riportato ricavi record di 63,61 miliardi di dollari per il primo trimestre fiscale e indica 68,0 miliardi (±1,5) per il trimestre successivo. Il titolo scende del 6,22% a 806,37 $. Secondo Reuters pesano le restrizioni all'export USA, la debolezza in Cina e regole più dure per i data center; TheStreet cita anche margini piatti per il resto dell'anno. Sandisk cede il 4,38% e Western Digital il 3,93%.",
+   "url": "https://www.investing.com/news/stock-market-news/equities-climb-in-broad-rally-but-micron-warning-weighs-on-semis-5095535",
+   "data": "2026-12-18",
+   "tema": "Tecnologia",
+   "agg": 29,
+   "visto": "2026-12-18"
+  },
+  {
+   "fonte": "web",
+   "sito": "Motley Fool",
+   "titolo": "Nike cade del 6,6% a 31,75 dollari: ricavi e utili in calo anche nel secondo trimestre",
+   "sintesi": "Nike chiude a 31,75 $ (−6,64%) dopo ricavi di 11,02 miliardi di dollari (−11% annuo, attese 11,11-11,15) e utile netto di 543 milioni (−31%). Le vendite in Grande Cina calano di circa il 29-32% secondo le fonti. UBS porta il target da 33 a 32 $ con giudizio Neutral. La capitalizzazione è di circa 50,5 miliardi di dollari (Fool, 18/12).",
+   "url": "https://fool.com/coverage/stock-market-today/2026/12/18/stock-market-today-dec-18-nike-falls-as-revenue-and-eps-continue-to-slide",
+   "data": "2026-12-18",
+   "tema": "USA",
+   "agg": 29,
+   "visto": "2026-12-18"
+  },
+  {
+   "fonte": "web",
+   "sito": "TheStreet Pro",
+   "titolo": "Fed: Williams vede tassi «un po' più alti»; la Banca del Giappone alza all'1,5%",
+   "sintesi": "Il presidente della Fed di New York John Williams dice che servono tassi «somewhat higher» perché l'IA spinge la domanda sopra l'offerta. A giovedì il CME FedWatch dava l'85% di probabilità di un rialzo a gennaio e circa altri due entro fine 2027. La Banca del Giappone ha alzato i tassi di 25 punti base all'1,5% con voto 7-2.",
+   "url": "https://pro.thestreet.com/stock-market-today/2026-12-18",
+   "data": "2026-12-18",
+   "tema": "Tassi",
+   "agg": 29,
+   "visto": "2026-12-18"
+  },
+  {
+   "fonte": "web",
+   "sito": "ANSA",
+   "titolo": "Lo spread tra Btp e Bund chiude stabile a 100 punti base",
+   "sintesi": "ANSA indica la chiusura dello spread a 100 punti base, lo stesso livello dell'avvio, con il rendimento del Btp a 10 anni al 4,18%. Teleborsa riporta invece +101,52 punti nella chiusura (titolo della pagina) e il widget di Milano Finanza 100,82: i dati variano per fonte e orario.",
+   "url": "https://www.ansa.it/sito/notizie/topnews/2026/12/18/lo-spread-tra-btp-e-bund-chiude-stabile-a-100-punti-base_c83c285d-6183-42bc-a201-31e5683efcb6.html",
+   "data": "2026-12-18",
+   "tema": "Obbligazioni",
+   "agg": 29,
+   "visto": "2026-12-18"
+  },
+  {
+   "fonte": "web",
+   "sito": "Teleborsa",
+   "titolo": "Positiva la giornata per la Borsa di Milano, allineata ai mercati europei",
+   "sintesi": "Il Ftse Mib chiude a 49.774 punti (+1,08%), il Ftse Italia All-Share sale dell'1,07%, il Mid Cap dello 0,90% e lo Star dello 0,69%. Nello stesso orario Francoforte è a 25.465 (+1,15%) e Londra a 10.685 (+0,84%). Fincantieri sale del 4,16%, Tenaris del 3,21% e Telecom Italia del 2,75%; A2A scende del 4,71%.",
+   "url": "https://www.teleborsa.it/News/2026/12/18/positiva-la-giornata-per-la-borsa-di-milano-allineata-ai-mercati-europei-149.html",
+   "data": "2026-12-18",
+   "tema": "Piazza Affari",
+   "agg": 29,
+   "visto": "2026-12-18"
+  },
+  {
+   "fonte": "milanofinanza",
+   "titolo": "Borsa, commento di chiusura: Piazza Affari +1,08% a 49.773 punti",
+   "sintesi": "Piazza Affari chiude in rialzo l'ultima seduta della settimana, con il Ftse Mib a 49.773 punti (+1,08%). Dagli USA il Conference Board segna −0,5% a novembre contro −0,1% atteso, mentre la fiducia Michigan di dicembre è rivista a 56,4 da 55,7. In Germania la fiducia dei consumatori GfK scende a −31,2 per gennaio (da −30,1). A2A cede il 4,71% per l'emendamento sull'idroelettrico, Stellantis chiude a +2,45% dopo cali iniziali, Rai Way sale del 3,84% e Fincantieri del 4,16%.",
+   "url": "https://www.milanofinanza.it/news/borsa-commento-di-chiusura-202612181828027353",
+   "data": "2026-12-18",
+   "tema": "Piazza Affari",
+   "agg": 29,
+   "visto": "2026-12-18"
+  },
+  {
+   "fonte": "milanofinanza",
+   "titolo": "Cos'è successo oggi sui mercati: dal contratto di Fincantieri con la Us Navy alla nuova frenata di Nike",
+   "sintesi": "Fincantieri incassa un contratto da circa 1,2 miliardi di dollari per quattro navi dalla US Navy tramite TOTE Services, con opzione per altre tre e un valore fino a 2 miliardi di dollari (1,85 miliardi di euro). Prysmian ottiene una commessa da circa 700 milioni di euro per l'interconnessione di Maiorca. Le utility sono in calo dopo l'emendamento sull'idroelettrico: A2A −4,71%, Enel −1,48%, Iren −1,31%. Negli USA Nike perde oltre il 4% dopo un trimestre sotto le attese: ricavi 11,02 miliardi di dollari e utile netto di 543 milioni contro 792 attesi.",
+   "url": "https://www.milanofinanza.it/news/cos-e-successo-oggi-sui-mercati-dal-contratto-di-fincantieri-con-la-us-navy-aila-nuova-frenata-di-202612181809037618",
+   "data": "2026-12-18",
+   "tema": "Piazza Affari",
+   "agg": 29,
+   "visto": "2026-12-18"
+  },
+  {
+   "fonte": "milanofinanza",
+   "titolo": "Tassi Bce, ora tocca a de Cos. Lagarde lascia aperta ogni opzione",
+   "sintesi": "La Bce alza il tasso di riferimento al 2,75%, terza stretta del 2026 dopo giugno e settembre e probabilmente l'ultima dell'era Lagarde. Le proiezioni di inflazione per il 2027 salgono al 3,1% (dal 2,5%) e il 2% torna solo nel 2029; il Pil 2026 è rivisto a +1,1%. L'inflazione dell'area euro scende al 3,7% a novembre dal 4% di ottobre. Lagarde presiede la riunione del 4 febbraio e poi lascia a Pablo Hernández de Cos; gli economisti sono divisi tra chi vede un altro rialzo a marzo e chi ritiene chiusa la fase.",
+   "url": "https://www.milanofinanza.it/news/bce-alza-i-tassi-al-2-75-ora-tocca-a-de-cos-lagarde-lascia-aperte-tutte-le-opzioni-per-il-futuro-202612171917553090",
+   "data": "2026-12-18",
+   "tema": "Tassi",
+   "agg": 29,
+   "visto": "2026-12-18"
+  },
+  {
+   "fonte": "milanofinanza",
+   "titolo": "Le 10 azioni di Piazza Affari che possono beneficiare del nuovo rialzo dei tassi Bce",
+   "sintesi": "Dopo il rialzo dal 2,5% al 2,75%, l'articolo osserva che nel 2026 le banche hanno frenato: l'Euro Stoxx Banks sale di circa il 5%, circa 4,5 punti meno dello Stoxx 600. Intesa Sanpaolo è in calo del 7% da gennaio, UniCredit in rialzo del 9%, Banco Bpm e Bper poco sopra la pari. Come possibili beneficiari indica anche il risparmio gestito e le assicurazioni (Generali +23%, Unipol +35% da inizio anno); tra gli sfavoriti utility (A2A −4,7%, Italgas −6%), tecnologia e lusso.",
+   "url": "https://www.milanofinanza.it/news/quali-azioni-di-piazza-affari-possono-essere-favorite-dal-nuovo-rialzo-dei-tassi-bce-202612171618539644",
+   "data": "2026-12-17",
+   "tema": "Banche",
+   "agg": 29,
+   "visto": "2026-12-18"
+  },
+  {
+   "fonte": "milanofinanza",
+   "titolo": "Borse oggi in diretta: Europa attesa in calo, future sul Nasdaq −1%, pesa Micron",
+   "sintesi": "Alle 7:40 il future sull'Eurostoxx 50 è a −0,18% e quello sul Nasdaq 100 a −1,06% dopo i conti di Micron, che cede il 7,22% nell'overnight. La Banca del Giappone ha alzato i tassi all'1,5%, massimo da 31 anni, e il dollaro/yen è a 160,80. Il Brent è a 89,42 dollari e il Wti a 80,62, con una settimana in rialzo di oltre il 5%; le scorte USA calano di 2,1 milioni di barili a 422,5. Stellantis smentisce un aumento di capitale dopo il minimo storico di 2,40 euro del 17/12.",
+   "url": "https://www.milanofinanza.it/news/borse-oggi-diretta-18-dicembre-2026-chiusura-apertura-europee-borsa-milano-ftse-mib-piazza-affari-202612180745216516",
+   "data": "2026-12-18",
+   "tema": "Mercati",
+   "agg": 29,
+   "visto": "2026-12-18"
+  },
+  {
+   "fonte": "milanofinanza",
+   "titolo": "Patuanelli (M5S): il mercato non ha fiducia nell'ex Fiat",
+   "sintesi": "Intervista all'ex ministro Stefano Patuanelli sulle difficoltà di Stellantis in Italia: a suo giudizio il calo del titolo segnala sfiducia di medio periodo e non solo una fase congiunturale. Il governo ha convocato un tavolo sull'automotive per il 22 gennaio e la commissione Attività produttive sentirà i vertici dopo Natale. Il dato sulla perdita del 70% da inizio anno compare nella domanda dell'intervistatore, non come cifra verificata.",
+   "url": "https://www.milanofinanza.it/news/l-ex-ministro-patuanelli-m5s-il-mercato-non-ha-fiducia-nell-ex-fiat-202612182016347095",
+   "data": "2026-12-18",
+   "tema": "Piazza Affari",
+   "agg": 29,
+   "visto": "2026-12-18"
+  },
+  {
+   "fonte": "scenarieconomici",
+   "titolo": "La BCE colpisce ancora: tassi al 2,75% nel «canto del cigno» di Lagarde",
+   "sintesi": "Il 17 dicembre la Bce ha alzato di 25 punti base i tassi: depositi al 2,75%, rifinanziamento principale al 2,90%, marginale al 3,15%. L'inflazione dell'area euro è al 3,7% a novembre e quella di base al 2,4% (Eurostat); il Pil del terzo trimestre è +1,3% annuo. Secondo l'articolo ING e Bank of America vedono questo come ultimo rialzo, mentre mercati, Commerzbank e UniCredit Research mettono in conto un ritocco finale al 3%. Sono opinioni dell'autore la definizione di «canto del cigno» e la tesi che alzare i tassi non risolva un problema energetico.",
+   "url": "https://scenarieconomici.it/la-bce-colpisce-ancora-tassi-al-275-nel-canto-del-cigno-di-lagarde-famiglie-e-imprese-pagano-il-conto-del-petrolio/",
+   "data": "2026-12-18",
+   "tema": "Tassi",
+   "agg": 29,
+   "visto": "2026-12-18"
+  },
+  {
+   "fonte": "scenarieconomici",
+   "titolo": "Inflazione USA: i prezzi calano dello 0,1% grazie alla benzina, ma la Fed guarda già al 2027",
+   "sintesi": "Il Cpi di novembre scende dello 0,1% su base mensile, primo calo da giugno, e resta al 3,7% annuo; il dato di base sale dello 0,2% (2,9% annuo). L'energia cala del 4,6% mensile, con la benzina a −8,6%, ma resta a +13,9% annuo. Gli alimentari salgono dello 0,5% mensile. L'articolo ricorda che dopo il rialzo a 4,00-4,25% la Fed potrebbe servire altri ritocchi nel 2027.",
+   "url": "https://scenarieconomici.it/inflazione-usa-i-prezzi-calano-dello-01-grazie-alla-benzina-ma-la-fed-guarda-gia-al-2027/",
+   "data": "2026-12-10",
+   "tema": "Macro",
+   "agg": 0,
+   "visto": "2026-12-10"
+  },
+  {
+   "fonte": "zerohedge",
+   "titolo": "Micron scende nonostante un trimestre record e altri 36 miliardi di buyback: i «beat» si fanno più piccoli",
+   "sintesi": "Micron ha chiuso il primo trimestre fiscale con ricavi adjusted di 63,61 miliardi di dollari (stime 62,16) ed EPS adjusted di 39,93 (stime 38,38), con margine lordo adjusted dell'87%. La guidance per il trimestre successivo è di 66,5-69,5 miliardi, con punto medio 68,0 contro 67,26 attesi. Il segmento Mobile and Client delude (13,49 miliardi contro 14,16) mentre Cloud Memory e Core Data Center battono le stime. L'autorizzazione al riacquisto sale di 36 miliardi. L'articolo osserva che il margine del beat sui ricavi è sceso al 3% rispetto al punto medio della guidance, contro il 24% di due trimestri prima.",
+   "url": "https://www.zerohedge.com/markets/micron-slides-despite-record-quarter-and-another-36-billion-buybacks-beats-keep-getting",
+   "data": "2026-12-17",
+   "tema": "Tecnologia",
+   "agg": 29,
+   "visto": "2026-12-18"
+  },
+  {
+   "fonte": "zerohedge",
+   "titolo": "Il cable crolla: la BoE sorprende con un 5-4 per il mantenimento e poi dice che potrebbe alzare a febbraio",
+   "sintesi": "La Bank of England lascia il tasso al 4,00% con voto 5-4, mentre il mercato dava circa l'80% di probabilità a un rialzo. Votano per l'aumento a 4,25% Greene, Lombardelli, Mann e Pill. La sterlina cede i guadagni a 1,2747 dollari ed EUR/GBP sale a 0,8414. Bailey dice che un rialzo a febbraio è possibile e i trader prezzano 21 punti base per quella riunione. La BoE vede il picco dell'inflazione intorno al 4% a metà 2027; il CPI di novembre è 3,6% contro 3,7% atteso.",
+   "url": "https://www.zerohedge.com/markets/cable-snaps-boe-shocks-markets-5-4-hold-then-says-it-may-hike-february-anyway",
+   "data": "2026-12-17",
+   "tema": "Valute",
+   "agg": 29,
+   "visto": "2026-12-18"
+  },
+  {
+   "fonte": "zerohedge",
+   "titolo": "Nvidia vuole possedere la miniera d'oro, non solo vendere le pale",
+   "sintesi": "Citando Bloomberg, l'articolo riferisce che Nvidia propone di mantenere la proprietà di alcuni server Vera Rubin fuori dagli USA e di dividere i ricavi di noleggio con cloud regionali: a Nvidia i primi circa 5 dollari per ora di GPU, al partner la fascia 5-8, con la quota oltre 8 condivisa. Sugli analisti: Morgan Stanley Overweight con target 260 $, Bank of America Buy con target ridotto a 180 da 280, Evercore ISI In Line con target 151 da 184. Al 25 ottobre Nvidia aveva 118 miliardi di dollari di garanzie massime lorde, di cui 105 legate a un progetto OpenAI. Le ripartizioni dei ricavi sono illustrative secondo l'autore, non condizioni contrattuali.",
+   "url": "https://www.zerohedge.com/news/2026-12-18/nvidia-wants-own-gold-mine-not-just-sell-shovels-bullish-revolution-or-capital",
+   "data": "2026-12-18",
+   "tema": "Tecnologia",
+   "agg": 29,
+   "visto": "2026-12-18"
+  },
+  {
+   "fonte": "zerohedge",
+   "titolo": "Wall Street in rialzo con la ripresa del tech (sintesi Newsquawk)",
+   "sintesi": "Giovedì 17 dicembre l'S&P 500 chiude a +3,23% a 7.199, il Nasdaq 100 a +4,39% a 27.406, il Dow a +2,21% e il Russell 2000 a +2,34%. Nvidia sale di oltre il 10% durante l'audizione al Senato del segretario al Commercio Lutnick. JPMorgan stima circa 140 miliardi di dollari di flussi di fine trimestre. Sussidi iniziali a 181mila contro 195mila attesi, avvii di cantieri a 1,191 milioni, GDPNow del quarto trimestre rivisto a 1,5%. La Bce ha alzato il tasso sui depositi al 2,75%.",
+   "url": "https://www.zerohedge.com/markets/us-stocks-rallied-amid-continued-tech-led-resurgence-newsquawk-daily-asia-pac-market-open",
+   "data": "2026-12-17",
+   "tema": "Mercati",
+   "agg": 29,
+   "visto": "2026-12-18"
+  },
+  {
+   "fonte": "zerohedge",
+   "abbonamento": true,
+   "titolo": "Zero nuovi massimi: Privorotsky (Goldman) avverte che questo squeeze ha un problema di credito e di Hormuz",
+   "sintesi": "Articolo Premium: è leggibile solo l'inizio. Mercoledì l'S&P 500 sale dell'1,2% e i semiconduttori del 6%, ma nessun titolo dell'indice segna un nuovo massimo a 52 settimane e 33 toccano nuovi minimi. Il resto non è accessibile senza abbonamento.",
+   "url": "https://www.zerohedge.com/markets/zero-new-highs-goldmans-privorotsky-warns-squeeze-has-credit-problem-and-hormuz-problem",
+   "data": "2026-12-17",
+   "tema": "Mercati",
+   "agg": 29,
+   "visto": "2026-12-18"
   }
  ],
- "aggiornato": "2026-12-17",
- "ultimo_agg": 28
+ "aggiornato": "2026-12-18",
+ "ultimo_agg": 29
 }
