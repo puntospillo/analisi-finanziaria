@@ -7,7 +7,7 @@ R="$(cd "$(dirname "$0")/.." && pwd)"; W="$(mktemp -d)"; L="$W/log.txt"
 python3 -c "import pandas, numpy, xlrd, openpyxl" 2>/dev/null || pip install -q --break-system-packages pandas numpy xlrd openpyxl >/dev/null 2>&1
 git -C "$R" pull -q --rebase origin main 2>/dev/null || true
 mkdir -p "$W/dati/raw" "$W/dati/cache"
-cp "$R/cache/ampiezza_storico.csv" "$W/dati/raw/fattori_storico.csv"; cp "$R/code/fred_cache.txt" "$W/dati/raw/fred.txt"; cp "$R/cache/aaii_sentiment.xls" "$R/cache/cape.html" "$W/dati/raw/" 2>/dev/null
+cp "$R/cache/ampiezza_storico.csv" "$W/dati/raw/fattori_storico.csv"; cp "$R/code/fred_cache.txt" "$W/dati/raw/fred.txt"; cp "$R/cache/aaii_sentiment.xls" "$R/cache/cape.html" "$R/cache/sp500_pit.csv" "$W/dati/raw/" 2>/dev/null
 fail() { echo "ERRORE: $1"; tail -5 "$L"; echo "Dati pubblicati invariati."; exit 1; }
 python3 "$R/code/fetch_data.py" "$W" >"$L" 2>&1 || fail "scarico dati"
 python3 "$R/code/ifi_pipeline.py" "$W" >>"$L" 2>&1 || fail "calcolo indice"

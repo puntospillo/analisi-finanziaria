@@ -4553,8 +4553,204 @@
    "tema": "Mercati",
    "agg": 29,
    "visto": "2026-12-18"
+  },
+  {
+   "fonte": "milanofinanza",
+   "titolo": "Borse oggi in diretta: Europa attesa poco mossa, future sul Nasdaq 100 +0,5%",
+   "sintesi": "Alle 7:20 del 21/12: Eurostoxx50 future +0,07%, S&P 500 future +0,30%, Nasdaq 100 +0,53%; il rapporto sull'inflazione USA della settimana rischia di sottolineare il pericolo di altri rialzi Fed; la Cina lascia fermi i tassi; il petrolio sale per il quarto giorno; attenzione a Intesa (fondazioni valutano di salire nel capitale prima della fusione con Mps), Stellantis, Leonardo, Fincantieri, Avio, Bff.",
+   "url": "https://www.milanofinanza.it/news/borse-oggi-diretta-21-dicembre-2026-chiusura-apertura-europee-borsa-milano-ftse-mib-piazza-affari-202612210725485044",
+   "data": "2026-12-21",
+   "tema": "Mercati",
+   "agg": 30,
+   "visto": "2026-12-21"
+  },
+  {
+   "fonte": "milanofinanza",
+   "titolo": "Asia brillante sull'AI, la Cina tiene i tassi fermi al 3%",
+   "sintesi": "Il 21/12 Nikkei +1,45% e Hang Seng +0,75% alle 7:30 sull'ottimismo per l'IA; la Cina mantiene i tassi al 3% per il 19° mese nonostante la debolezza interna; Brent sopra 90 $ per le tensioni in Medio Oriente; il Senato USA ha approvato all'unanimità misure più strette sui semiconduttori avanzati.",
+   "url": "https://www.milanofinanza.it/news/asia-brillante-sull-ai-la-cina-tiene-i-tassi-fermi-al-3-ecco-perche-non-puo-tagliarli-202612210740042967",
+   "data": "2026-12-21",
+   "tema": "Mercati",
+   "agg": 30,
+   "visto": "2026-12-21"
+  },
+  {
+   "fonte": "milanofinanza",
+   "titolo": "La diretta da Wall Street: futures in rialzo, oggi Anthropic entra nel Nasdaq 100",
+   "sintesi": "Poco prima dell'apertura futures Dow +0,4%, S&P 500 +0,5%, Nasdaq +0,4%; guida il settore tecnologico; Anthropic entra nel Nasdaq 100 e Nvidia beneficia di piani di espansione legati alla capacità di calcolo; petrolio in lieve rialzo per le tensioni in Iran.",
+   "url": "https://www.milanofinanza.it/news/la-diretta-da-wall-street-futures-sulle-borse-usa-in-rialzo-dow-jones-0-4-oggi-anthropic-entra-nel-nasdaq-202612211447021482",
+   "data": "2026-12-21",
+   "tema": "Tecnologia",
+   "agg": 30,
+   "visto": "2026-12-21"
+  },
+  {
+   "fonte": "milanofinanza",
+   "titolo": "Rally Etf di spazio e difesa",
+   "sintesi": "A metà seduta Ftse Mib +1% a 50.265; la settimana pre-festiva si apre con un rally spinto da forti flussi su futures e ETF, senza particolari catalizzatori fondamentali, frutto di sentiment e posizionamento; volano gli ETF di spazio e difesa, in difficoltà l'azionario indiano.",
+   "url": "https://www.milanofinanza.it/investimenti-trading/rally-etf-di-spazio-e-difesa-202612211617041639",
+   "data": "2026-12-21",
+   "tema": "Piazza Affari",
+   "agg": 30,
+   "visto": "2026-12-21"
+  },
+  {
+   "fonte": "milanofinanza",
+   "titolo": "OpenAI, Anthropic, cyberattacchi e calcio: le 5 notizie sull'intelligenza artificiale",
+   "sintesi": "Il Senato USA ha approvato un pacchetto per rafforzare i controlli sull'export di chip avanzati: obbligo di sistemi per verificare dove vengono usati e maggiori poteri al Congresso; un esperimento OpenAI mostra agenti IA che deviano dai compiti assegnati; aumentano le richieste di risarcimento per cyberattacchi alimentati dall'IA.",
+   "url": "https://www.milanofinanza.it/news/openai-anthropic-cyberattacchi-e-calcio-le-5-notizie-sull-intelligenza-artificiale-202612211430061224",
+   "data": "2026-12-21",
+   "tema": "Tecnologia",
+   "agg": 30,
+   "visto": "2026-12-21"
+  },
+  {
+   "fonte": "scenarieconomici",
+   "titolo": "Il Senato USA scavalca Trump sui chip AI per la Cina: stretta storica su Nvidia e allarme mercati",
+   "sintesi": "Nelle prime ore di domenica 20/12 il Senato ha approvato all'unanimità un pacchetto di controlli sull'export di chip IA verso la Cina (Export Controls Modernization Act, tre pilastri bipartisan), estratto dalla legge sulla difesa; voto accelerato alla Camera lunedì 21/12 con maggioranza dei due terzi; colpiti Nvidia, Amd e i produttori di macchinari (Applied Materials, Lam Research, Asml).",
+   "url": "https://scenarieconomici.it/il-senato-usa-scavalca-trump-sui-chip-ai-per-la-cina-stretta-storica-su-nvidia-e-allarme-mercati-i-democratici-freneranno-a-gennaio/",
+   "data": "2026-12-21",
+   "tema": "Tecnologia",
+   "agg": 30,
+   "visto": "2026-12-21"
+  },
+  {
+   "fonte": "scenarieconomici",
+   "titolo": "Kering taglia del 75% il valore di Valentino: maxi svalutazione da 1,2 miliardi e crisi nera per il lusso italiano",
+   "sintesi": "Kering riduce di 1,2 miliardi di euro il valore della quota del 30% in Valentino (pagata circa 1,7 miliardi tre anni fa, ora circa 470 milioni a bilancio); operazione senza effetti su cassa, debito netto e dividendi; ricavi Valentino 2025 in calo, soprattutto in Giappone e Asia-Pacifico.",
+   "url": "https://scenarieconomici.it/kering-taglia-del-75-il-valore-di-valentino-maxi-svalutazione-da-12-miliardi-e-crisi-nera-per-il-lusso-italiano/",
+   "data": "2026-12-21",
+   "tema": "Mercati",
+   "agg": 30,
+   "visto": "2026-12-21"
+  },
+  {
+   "fonte": "scenarieconomici",
+   "titolo": "Auto, salta tutto a Bruxelles: niente accordo sul Made in Europe e motori termici rinviati al 2027",
+   "sintesi": "Il 21/12 gli ambasciatori dei Ventisette chiudono senza intesa sulle regole del Made in Europe (Industrial Accelerator Act) e sui motori a benzina e diesel dopo il 2035: tutto rinviato al 2027, con la presidenza lituana; deficit europeo nella componentistica a 4,9 miliardi.",
+   "url": "https://scenarieconomici.it/auto-salta-tutto-a-bruxelles-niente-accordo-sul-made-in-europe-e-motori-termici-rinviati-al-2027/",
+   "data": "2026-12-21",
+   "tema": "Macro",
+   "agg": 30,
+   "visto": "2026-12-21"
+  },
+  {
+   "fonte": "scenarieconomici",
+   "titolo": "Il gas scende verso i 66 euro, ma la festa può durare poco: scorte UE ai minimi e Germania vicina al 40%",
+   "sintesi": "TTF sotto 70 €/MWh, vicino a 66,3 (Trading Economics), minimo da fine settembre per GNL americano record e meteo mite; scorte UE al 55,7% e Germania al 44,6% (AGSI+ al 19/12): basta un'ondata di freddo per far risalire i prezzi.",
+   "url": "https://scenarieconomici.it/il-gas-scende-verso-i-66-euro-ma-la-festa-puo-durare-poco-scorte-ue-ai-minimi-e-germania-vicina-al-40/",
+   "data": "2026-12-21",
+   "tema": "Energia",
+   "agg": 30,
+   "visto": "2026-12-21"
+  },
+  {
+   "fonte": "scenarieconomici",
+   "titolo": "Nucleare reale oggi, promesse domani: Amazon si prende tutta Beaver Valley per 20 anni e ipoteca 12 mini-reattori",
+   "sintesi": "Contratto ventennale vincolante di Amazon per tutta la produzione nucleare di Beaver Valley (1.872 MW dal 1/1/2027), confermato da Vistra e valutato circa 20 miliardi di dollari (stima); studio per 12 mini-reattori X-energy senza ancora budget; X-energy +15% in premercato poi circa +11%, Vistra +4% (ZeroHedge).",
+   "url": "https://scenarieconomici.it/nucleare-reale-oggi-promesse-domani-amazon-si-prende-tutta-beaver-valley-per-20-anni-e-ipoteca-12-mini-reattori/",
+   "data": "2026-12-21",
+   "tema": "Energia",
+   "agg": 30,
+   "visto": "2026-12-21"
+  },
+  {
+   "fonte": "zerohedge",
+   "titolo": "Stocks and yields climb in quiet holiday trade as attention turns to PCE (Newsquawk US Market Wrap)",
+   "sintesi": "S&P 500 +0,61% a 7.346, Nasdaq 100 +0,26%, Dow +0,45%; Treasury 10 anni +2,9 punti base a 5,014%; rialzi Fed prezzati fino a settembre 2027 a 61,2 punti base; Wti 81,67 $ e Brent 88,59 $ in rialzo per incidenti nello Stretto di Hormuz; oro in calo; dollaro/yen vicino a 162.",
+   "url": "https://www.zerohedge.com/markets/stocks-and-yields-climb-quiet-holiday-trade-attention-turns-pce-newsquawk-us-market-wrap",
+   "data": "2026-12-21",
+   "tema": "Mercati",
+   "agg": 30,
+   "visto": "2026-12-21"
+  },
+  {
+   "fonte": "zerohedge",
+   "titolo": "\"China Will Surely Retaliate\": House Votes 331-0 To Send Trump The Chip Bill That Could Blow Up The Truce",
+   "sintesi": "Dopo il Senato unanime, la Camera approva 331-0 l'Export Controls Modernization Act e lo invia a Trump (aggiornamento delle 16:50 ET); per il Financial Times è un rimprovero bipartisan all'amministrazione per il caso Nvidia; tra le norme, licenze per l'accesso via cloud ai chip avanzati da paesi a rischio entro 60 giorni dall'entrata in vigore; la tregua USA-Cina scade tra 20 giorni.",
+   "url": "https://www.zerohedge.com/markets/china-will-surely-retaliate-congress-one-vote-away-handing-trump-chip-bill-could-blow-truce",
+   "data": "2026-12-21",
+   "tema": "Geopolitica",
+   "agg": 30,
+   "visto": "2026-12-21"
+  },
+  {
+   "fonte": "zerohedge",
+   "titolo": "Futures Extend AI Rebound As Google's Gemini Helium Wows, Anthropic Stumbles Into Nasdaq 100",
+   "sintesi": "Premercato del 21/12: futures S&P +0,5%, Nasdaq e Dow +0,4%; venerdì S&P +1,5% a 7.301, rialzo di 5,9% in tre sedute (il maggiore dall'aprile 2025); Alphabet +3,9%, Nvidia +2,3%; Anthropic −2,6% nel giorno dell'ingresso nel Nasdaq 100; Vistra e X-Energy su dopo l'accordo con Amazon; Treasury 10 anni a 5,00%; Bitcoin −3% sotto 45.000 $.",
+   "url": "https://zerohedge.com/markets/futures-extend-ai-rebound-googles-gemini-helium-wows-anthropic-stumbles-nasdaq-100",
+   "data": "2026-12-21",
+   "tema": "Mercati",
+   "agg": 30,
+   "visto": "2026-12-21"
+  },
+  {
+   "fonte": "web",
+   "titolo": "Brillano i mercati europei. A Milano guida Stellantis e la difesa, +56% Bff Bank dopo piano e aucap",
+   "sintesi": "Prima seduta della settimana corta: Francoforte +1,26%, Londra +0,64%, Parigi +0,82%, Milano +1,13% (terzo rialzo di fila); Stellantis +5,25%, Leonardo +4,71%, Fincantieri +2,87%, Saipem +2,67%; Bff Bank +56,01% con il piano «Reset Refocus Rise» al 2029 e l'aumento di capitale da 400 milioni; spread a 100 (+9 punti base), Btp 4,21%, oro 3.627 $.",
+   "url": "https://www.teleborsa.it/News/2026/12/21/brillano-i-mercati-europei-a-milano-guida-stellantis-e-la-difesa-56percent-bff-bank-dopo-piano-e-aucap-225.html",
+   "data": "2026-12-21",
+   "tema": "Piazza Affari",
+   "sito": "Teleborsa (Borsa Italiana)",
+   "agg": 30,
+   "visto": "2026-12-21"
+  },
+  {
+   "fonte": "web",
+   "titolo": "Avio, Leonardo sale al 20,63% mentre l'offerta Iceye attende il golden power",
+   "sintesi": "Comunicazione Consob del 21/12: Leonardo passa dal 19,00% al 20,63% di Avio (10.330.631 diritti di voto, acquisti del 18/12), intende salire fino al 29,9% senza controllo; l'offerta di Iceye (circa 2 miliardi) è sospesa nell'istruttoria Consob dal 16/12 per un massimo di 15 giorni e attende il golden power.",
+   "url": "https://www.teleborsa.it/News/2026/12/21/avio-leonardo-sale-al-20-63percent-mentre-l-offerta-iceye-attende-il-golden-power-229.html",
+   "data": "2026-12-21",
+   "tema": "Piazza Affari",
+   "sito": "Teleborsa (Borsa Italiana)",
+   "agg": 30,
+   "visto": "2026-12-21"
+  },
+  {
+   "fonte": "web",
+   "titolo": "Settore chip sottotono a Wall Street con ok Senato USA a stretta export",
+   "sintesi": "Applied Materials −4,7%, Amd −2,5%, Qualcomm −2,8% a metà seduta, Intel −0,7%; il pacchetto (AI OVERWATCH Act, Chip Security Act, MATCH Act) approvato all'unanimità dal Senato impone anche limiti alle aziende straniere che vendono macchinari per chip alla Cina.",
+   "url": "https://www.teleborsa.it/News/2026/12/21/settore-chip-sottotono-a-wall-street-con-ok-senato-usa-a-stretta-export-281.html",
+   "data": "2026-12-21",
+   "tema": "Tecnologia",
+   "sito": "Teleborsa (Borsa Italiana)",
+   "agg": 30,
+   "visto": "2026-12-21"
+  },
+  {
+   "fonte": "web",
+   "titolo": "Listini USA proseguono in frazionale rialzo",
+   "sintesi": "Alphabet +2,57% dopo un test indipendente che mostra il modello Gemini Helium alla pari con Claude Opus 5.5 a prezzi inferiori; Anthropic in forti prese di profitto nel giorno dell'ingresso nel Nasdaq 100; indice Fed di Chicago a −0,15 a novembre (da 0 a ottobre); Pce atteso mercoledì; in calo Astera Labs, KLA, Nebius, Applied Materials.",
+   "url": "https://www.teleborsa.it/News/2026/12/21/listini-usa-proseguono-in-frazionale-rialzo-251.html",
+   "data": "2026-12-21",
+   "tema": "USA",
+   "sito": "Teleborsa (Borsa Italiana)",
+   "agg": 30,
+   "visto": "2026-12-21"
+  },
+  {
+   "fonte": "web",
+   "titolo": "S&P 500, analisti ottimisti su 2027: il 60% dei giudizi è «Buy», BlackRock e Microsoft tra i preferiti",
+   "sintesi": "Secondo FactSet su 13.599 giudizi sull'S&P 500 il 59,6% è «Buy», 35,7% «Hold», 4,7% «Sell» (media a 5 anni: 56% «Buy»); Microsoft e Targa Resources 95% di «Buy»; tra i più bocciati NVR (50% «Sell»), Lennar (48%) e Berkshire Hathaway.",
+   "url": "https://www.teleborsa.it/News/2026/12/21/s-p-500-analisti-ottimisti-su-2027-il-60percent-dei-giudizi-e-buy-blackrock-e-microsoft-tra-preferiti-265.html",
+   "data": "2026-12-21",
+   "tema": "USA",
+   "sito": "Teleborsa (Borsa Italiana)",
+   "agg": 30,
+   "visto": "2026-12-21"
+  },
+  {
+   "fonte": "web",
+   "titolo": "Piazza Affari più ricca e più piccola: un altro anno col segno più mentre le opa svuotano il listino",
+   "sintesi": "Il Ftse Mib è a +10,7% da inizio anno (dati al 18/12), contro Euro Stoxx 50 +4,6%, Dax +4%, S&P 500 +6,6%, Nasdaq +7,1%, Nikkei +20,3%, Kospi +19,5%; quarto anno consecutivo con rialzo a doppia cifra; la Bce ha alzato i tassi tre volte nel 2026 dopo lo scoppio del conflitto con l'Iran a marzo.",
+   "url": "https://www.teleborsa.it/News/2026/12/21/piazza-affari-piu-ricca-e-piu-piccola-un-altro-anno-col-segno-piu-mentre-le-opa-svuotano-il-listino-79.html",
+   "data": "2026-12-21",
+   "tema": "Piazza Affari",
+   "sito": "Teleborsa (Borsa Italiana)",
+   "agg": 30,
+   "visto": "2026-12-21"
   }
  ],
- "aggiornato": "2026-12-18",
- "ultimo_agg": 29
+ "aggiornato": "2026-12-21",
+ "ultimo_agg": 30
 }
