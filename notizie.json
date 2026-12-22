@@ -4749,8 +4749,124 @@
    "sito": "Teleborsa (Borsa Italiana)",
    "agg": 30,
    "visto": "2026-12-21"
+  },
+  {
+   "fonte": "web",
+   "sito": "Teleborsa",
+   "titolo": "Wall Street in rosso, crollano i chip: nuove restrizioni USA frenano il rally dell'AI",
+   "sintesi": "Dopo quattro rialzi di fila Wall Street gira in negativo: a metà seduta (18:54 ora italiana) lo S&P 500 cede lo 0,86% a 7.286 punti, il Nasdaq 100 il 2,01% e il Dow Jones lo 0,33%. La causa è il via libera della Camera USA alla legge sui controlli all'export di chip, che rinnova i dubbi sul settore dell'intelligenza artificiale. Il settore tecnologico perde il 2,72%, l'energia guadagna l'1,44%. Nvidia cede circa il 5%, Cadence Design l'11,65%, Lumentum il 10,39%. La fiducia dei consumatori (Conference Board) scende a 92,2 a dicembre contro attese intorno a 102, e i mercati guardano al Pce di domani. Cifre di metà seduta, non di chiusura.",
+   "url": "https://www.borsaitaliana.it/borsa/notizie/teleborsa/commenti/wall-street-in-rosso-crollano-i-chip-nuove-restrizioni-usa-frenano-il-rally-dell-ai-217_2026-12-22_TLB.html?lang=it",
+   "data": "2026-12-22",
+   "tema": "USA",
+   "agg": 31,
+   "visto": "2026-12-22"
+  },
+  {
+   "fonte": "web",
+   "sito": "Teleborsa",
+   "titolo": "Nvidia, S&P taglia il rating ad AA-: pesano i rischi sui controlli delle esportazioni",
+   "sintesi": "S&P Global Ratings abbassa di un gradino il rating di lungo periodo di Nvidia, da AA ad AA-, con prospettiva negativa. Restano nella fascia alta dell'investment grade. Le ragioni indicate sono possibili violazioni delle regole sui controlli all'export, le indagini in corso e alcune debolezze nella supervisione del management, in una fase delicata per la governance con Jensen Huang di recente reintegrato come amministratore delegato. S&P precisa che i fondamentali finanziari e di business restano solidi. Un nuovo taglio è possibile se le indagini mostrassero danni significativi alla reputazione o alle prospettive. L'articolo non indica la reazione del titolo.",
+   "url": "https://www.borsaitaliana.it/borsa/notizie/teleborsa/finanza/nvidia-sp-taglia-il-rating-a-aa-pesano-i-rischi-sui-controlli-delle-esportazioni-225_2026-12-22_TLB.html?lang=it",
+   "data": "2026-12-22",
+   "tema": "Tecnologia",
+   "agg": 31,
+   "visto": "2026-12-22"
+  },
+  {
+   "fonte": "web",
+   "sito": "Teleborsa",
+   "titolo": "Btp, Upb: dall'inizio del conflitto in Medio Oriente salgono i rendimenti nelle principali economie",
+   "sintesi": "Un approfondimento dell'Ufficio parlamentare di bilancio, con dati al 18 dicembre, mostra che dalla fine di febbraio 2026 i rendimenti a lungo termine sono saliti in tutte le grandi economie. Il Btp decennale sale di 91 punti base dal 27 febbraio al 18 dicembre: 52 dovuti a fattori comuni dell'area euro e 39 all'ampliamento dello spread rispetto ai tassi swap, letto come premio di rischio e liquidità. Il massimo era stato di circa 140 punti base a inizio ottobre. Il Treasury a 10 anni sale di 110 punti base e l'area euro di 73. L'Upb avverte che tensioni su altri debiti sovrani potrebbero trasmettersi all'Italia più in fretta e con più forza.",
+   "url": "https://www.borsaitaliana.it/borsa/notizie/teleborsa/economia/btp-upb-da-inizio-conflitto-in-mo-aumentano-rendimenti-in-principali-economie-207_2026-12-22_TLB.html?lang=it",
+   "data": "2026-12-22",
+   "tema": "Obbligazioni",
+   "agg": 31,
+   "visto": "2026-12-22"
+  },
+  {
+   "fonte": "web",
+   "sito": "Teleborsa",
+   "titolo": "Terna: assegnati 44 GW nell'asta del Capacity Market per il 2028",
+   "sintesi": "Nell'asta del 21 e 22 dicembre per la consegna 2028 Terna assegna circa 44 GW di capacità derated: 35,8 GW esistenti, 6,4 GW nuovi e 1,9 GW esteri. La domanda di 67 GW è coperta, contando anche contratti pluriennali, l'asta Macse 2028 e rinnovabili. Gli accumuli elettrochimici raggiungono 12 GW nominali (4,5 GW derated) e i rifacimenti a gas 1,9 GW derated. L'articolo definisce il volume di nuova capacità il più alto mai registrato in un'asta di capacity market. L'entrata in esercizio degli impianti è attesa nel 2028.",
+   "url": "https://www.borsaitaliana.it/borsa/notizie/teleborsa/economia/terna-assegnati-44-gw-nell-asta-del-capacity-market-per-il-2028-227_2026-12-22_TLB.html?lang=it",
+   "data": "2026-12-22",
+   "tema": "Energia",
+   "agg": 31,
+   "visto": "2026-12-22"
+  },
+  {
+   "fonte": "web",
+   "sito": "Yahoo Finance (AP)",
+   "titolo": "Come hanno chiuso gli indici USA martedì 22/12/2026",
+   "sintesi": "Dopo la chiusura lo S&P 500 perde 31,09 punti (-0,4%) a 7.318,07, la prima flessione in cinque giorni e la fine della serie positiva più lunga da ottobre. Il Dow Jones cede 18,60 punti a 49.781,23, il Nasdaq Composite 271,30 (-1,1%) a 24.745,98 e il Russell 2000 18,79 (-0,7%) a 2.676,87. Da inizio anno lo S&P 500 guadagna il 6,9%. A trascinare il mercato sono Nvidia e gli altri titoli dei chip dopo l'approvazione al Congresso di una legge che tiene i chip più avanzati lontani dalla Cina; la maggior parte dei titoli dell'S&P 500 sale comunque.",
+   "url": "https://finance.yahoo.com/markets/world-indices/articles/major-us-stock-indexes-fared-212427266.html",
+   "data": "2026-12-22",
+   "tema": "Mercati",
+   "agg": 31,
+   "visto": "2026-12-22"
+  },
+  {
+   "fonte": "web",
+   "sito": "Unusual Whales",
+   "titolo": "La legge sull'export di chip affonda la tecnologia: Cadence -13,9%, Synopsys -10,7%",
+   "sintesi": "Alla chiusura del 22/12 il Nasdaq 100 (QQQ) cede l'1,3%, lo S&P 500 (SPY) lo 0,4% e il settore tecnologico (XLK) il 2,3%. Il Philadelphia Semiconductor perde circa il 4,6%. Cadence Design chiude a 277,71 dollari (-13,9%, peggior giornata dal 2008 secondo AIStockWire) e Synopsys a 422,10 (-10,7%). KLA, Lam Research e Applied Materials perdono tra il 5,6% e il 5,9%; Coherent cede il 12,6%. Il motivo è il voto del Congresso sul pacchetto di controlli all'export verso la Cina; Trump non l'aveva ancora firmato.",
+   "url": "https://unusualwhales.com/news/stock-market-close-chip-export-bill-tech-selloff-2026-12-22",
+   "data": "2026-12-22",
+   "tema": "Tecnologia",
+   "agg": 31,
+   "visto": "2026-12-22"
+  },
+  {
+   "fonte": "milanofinanza",
+   "titolo": "Borse oggi in diretta: Ftse Mib sopra 50.700 nonostante Stm -2,3%",
+   "sintesi": "Nella diretta del 22 dicembre il Ftse Mib sale dello 0,74% a 50.709 punti alle 12:10 (massimo mattutino a 50.786), nonostante il calo dei titoli legati ai chip dopo il voto del Congresso USA. Guida Stellantis (+4,2%), bene Banco BPM e Azimut (+3%); in calo Stm e Technoprobe (circa -2,4%) e Prysmian (-1,3%). UniCredit sale di circa l'1,5% dopo il ritiro della mozione di sfiducia contro il management di Commerzbank. Leonardo guadagna lo 0,94% e porta la quota in Avio al 20,6%. Lo spread Btp-Bund è intorno a 101 punti base, il Brent a 88,30 dollari in mattinata e l'oro a 3.609 dollari. Dati di metà giornata, non di chiusura.",
+   "url": "https://www.milanofinanza.it/news/borse-oggi-diretta-22-dicembre-2026-chiusura-apertura-europee-borsa-milano-ftse-mib-piazza-affari-202612220750354252",
+   "data": "2026-12-22",
+   "tema": "Piazza Affari",
+   "agg": 31,
+   "visto": "2026-12-22"
+  },
+  {
+   "fonte": "scenarieconomici",
+   "titolo": "Riarmo globale e crisi del tungsteno: il 2027 prepara il grande affare di Wall Street",
+   "sintesi": "L'amministratore delegato di Almonty Industries dice che negli Stati Uniti sono in costruzione circa 18 impianti di munizioni, altri in Europa. Dal primo gennaio 2027 scatta il divieto USA al tungsteno cinese nei contratti militari. Il Cme ha avviato il 7 dicembre i future sul tungsteno e Global X ha depositato un ETF dedicato. Secondo l'analista Jefferies Laurence Alexander mancano impianti di lavorazione fuori dalla Cina; la fase II della miniera di Sangdong dovrebbe quasi raddoppiare la capacità.",
+   "url": "https://scenarieconomici.it/riarmo-globale-e-crisi-del-tungsteno-il-2027-prepara-il-grande-affare-di-wall-street/",
+   "data": "2026-12-19",
+   "tema": "Materie prime",
+   "agg": 0,
+   "visto": "2026-12-19"
+  },
+  {
+   "fonte": "zerohedge",
+   "titolo": "Futures in calo mentre il Congresso chiude la porta ai chip per la Cina: Nvidia crolla, il petrolio balza",
+   "sintesi": "Martedì 22 dicembre, alle 8:20 ora di New York, i future sullo S&P 500 perdono lo 0,6% e quelli sul Nasdaq l'1,6% dopo il voto 331-0 della Camera sulla legge sull'export di chip, che segue il via libera unanime del Senato. Nvidia cede circa il 5% nel premercato e gli ETF dei chip e dell'hardware per l'IA il 4-6%. Il Brent sale fino a circa 92 dollari, massimo di due settimane, dopo attacchi alla navigazione nel Golfo. Il Treasury a 10 anni è intorno a 5,01-5,02%, l'oro sotto 3.600 dollari, il Bitcoin a circa 45.400. Lunedì lo S&P 500 aveva chiuso a 7.349 (+0,7%).",
+   "url": "https://www.zerohedge.com/markets/futures-slide-congress-slams-door-china-chips-nvidia-tumbles-and-oil-jumps",
+   "data": "2026-12-22",
+   "tema": "Mercati",
+   "agg": 31,
+   "visto": "2026-12-22"
+  },
+  {
+   "fonte": "zerohedge",
+   "titolo": "\"La Cina reagirà di sicuro\": la Camera vota 331-0 e manda a Trump la legge sui chip che può far saltare la tregua",
+   "sintesi": "La Camera approva 331-0 l'Export Controls Modernization Act (S. 6088) dopo il via libera unanime del Senato. Il testo va a Trump, che non ha preso posizione pubblica e ha dieci giorni per agire. L'articolo descrive il divieto dei chip più potenti, quote limitate alla metà dei volumi per i clienti USA e restrizioni all'accesso al cloud per società cinesi. Il ministero degli Esteri cinese ha detto che prenderà misure risolute; Goldman indica le terre rare tra le possibili risposte. La tregua commerciale scade il 10 gennaio.",
+   "url": "https://www.zerohedge.com/markets/china-will-surely-retaliate-congress-one-vote-away-handing-trump-chip-bill-could-blow-truce",
+   "data": "2026-12-21",
+   "tema": "Geopolitica",
+   "agg": 31,
+   "visto": "2026-12-22"
+  },
+  {
+   "fonte": "zerohedge",
+   "titolo": "Chip in primo piano dopo il via libera della Camera USA, la Cina avverte: contromisure (Newsquawk, apertura Europa)",
+   "sintesi": "Il riepilogo di Newsquawk prima dell'apertura europea del 22 dicembre dà le chiusure di lunedì: S&P 500 +0,66% a 7.349, Nasdaq 100 +0,26%, Dow Jones +0,45% a 49.799, Russell 2000 +0,38%. Anthropic perde terreno nel primo giorno nel Nasdaq 100. Il Brent resta sopra 90 dollari, l'oro scende brevemente sotto 3.600 e l'indice del dollaro è vicino a 106. Il ministero del Commercio cinese promette contromisure se gli USA insistono; il Dipartimento del Commercio sta mettendo a punto una regola sull'accesso remoto al calcolo per l'IA. Secondo Semafor la Casa Bianca non ha indicato se Trump firmerà.",
+   "url": "https://www.zerohedge.com/markets/chip-names-focus-after-us-house-passes-chip-export-curbs-china-warns-countermeasures",
+   "data": "2026-12-22",
+   "tema": "Tecnologia",
+   "agg": 31,
+   "visto": "2026-12-22"
   }
  ],
- "aggiornato": "2026-12-21",
- "ultimo_agg": 30
+ "aggiornato": "2026-12-22",
+ "ultimo_agg": 31
 }
