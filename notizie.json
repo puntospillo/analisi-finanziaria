@@ -4865,8 +4865,237 @@
    "tema": "Tecnologia",
    "agg": 31,
    "visto": "2026-12-22"
+  },
+  {
+   "fonte": "web",
+   "sito": "The Motley Fool",
+   "titolo": "Vigilia di Natale: Wall Street sale in una seduta ridotta grazie alla tregua USA-Cina",
+   "sintesi": "Giovedì 24/12 gli indici americani chiudono in rialzo in una seduta accorciata. L'S&P 500 sale a 7.430,93 punti (+0,71%), il Dow Jones a 50.539,15 (+0,86%) e il Nasdaq Composite a 25.187,15 (+0,63%). Il rialzo viene collegato all'allentamento delle tensioni commerciali con la Cina e all'ottimismo sull'intelligenza artificiale. L'energia guida i settori, mentre i beni di consumo discrezionali restano indietro e le utility cedono lo 0,25%. Il testo dell'articolo riporta 7.433 per l'S&P 500, ma la barra dei dati della stessa pagina e Yahoo indicano 7.430,93.",
+   "url": "https://www.fool.com/coverage/stock-market-today/2026/12/24/stock-market-today-dec-24-stocks-keep-climbing-as-easing-trade-tensions-fuel-a-santa-claus-rally/",
+   "data": "2026-12-24",
+   "tema": "Mercati",
+   "agg": 32,
+   "visto": "2026-12-24"
+  },
+  {
+   "fonte": "web",
+   "sito": "AP via Yahoo Finance",
+   "titolo": "Gli indici USA di giovedì 24/12: seconda settimana di rialzi",
+   "sintesi": "Alla chiusura abbreviata del 24/12 l'S&P 500 guadagna 52,49 punti (+0,71%) a 7.430,93 e sulla settimana sale dell'1,8%, con un +8,6% da inizio anno. Il Dow Jones avanza di 432,69 punti a 50.539,15, il Nasdaq Composite di 158,19 a 25.187,15 e il Russell 2000 di 12,62 a 2.701,40. Il VIX scende a 14,82 (−5,48%). Il Treasury a 10 anni resta al 5,03%, l'oro è a 3.646,70 dollari e il petrolio Wti a 80,93. I mercati americani restano chiusi venerdì 25/12.",
+   "url": "https://finance.yahoo.com/markets/world-indices/articles/major-us-stock-indexes-fared-182648531.html",
+   "data": "2026-12-24",
+   "tema": "Mercati",
+   "agg": 32,
+   "visto": "2026-12-24"
+  },
+  {
+   "fonte": "web",
+   "sito": "SoldiOnline",
+   "titolo": "Borsa italiana, 22/12: Ftse Mib a 50.635 con le banche in evidenza",
+   "sintesi": "Il Ftse Mib chiude il 22/12 a 50.635 punti (+0,59%), con minimo a 50.529 e massimo a 50.928. Banco BPM sale del 3,13% a 14,34 euro, Azimut del 2,25% e Eni dell'1,62% a 24,53. Leonardo guadagna l'1,46% a 60,49 euro. Scendono STMicroelectronics (−3,79% a 41,78) e Technoprobe (−3,39%). Lo spread Btp-Bund sfiora i 105 punti, con il Btp decennale vicino al 4,3%. Il controvalore degli scambi è di 2,65 miliardi.",
+   "url": "https://www.soldionline.it/notizie/azioni-italia/borsa-italiana-commento-giornata-22-dicembre-2026",
+   "data": "2026-12-22",
+   "tema": "Piazza Affari",
+   "agg": 32,
+   "visto": "2026-12-24"
+  },
+  {
+   "fonte": "web",
+   "sito": "Money.it",
+   "titolo": "Piazza Affari chiude in rialzo il 22/12: 35 titoli su 40 in positivo",
+   "sintesi": "Il Ftse Mib chiude a 50.635,37 punti (+0,59%) e nella settimana guadagna il 2,83%. Il massimo a 52 settimane resta 54.041,80. Tra i migliori Banco BPM (+3,13%), Azimut (+2,25%), Nexi (+2,06%) e Poste Italiane (+1,89%). Tra i peggiori STMicroelectronics (−3,79% a 41,78), Prysmian (−1,67% a 103,15) e Fincantieri (−0,74%).",
+   "url": "https://www.money.it/piazza-affari-chiude-in-rialzo-22-12-2026",
+   "data": "2026-12-22",
+   "tema": "Piazza Affari",
+   "agg": 32,
+   "visto": "2026-12-24"
+  },
+  {
+   "fonte": "web",
+   "sito": "The Motley Fool",
+   "titolo": "Perché Micron è scesa martedì 22/12",
+   "sintesi": "Micron cede il 3,6% a metà mattina del 22/12 dopo il via libera del Congresso al pacchetto che limita le vendite di chip e macchinari verso i paesi ostili. L'articolo parla di un effetto indiretto: se la Cina compra meno chip per l'intelligenza artificiale, può servire meno memoria. Una parte del testo però velocizza le vendite di chip AI americani agli alleati. L'articolo non dice se Trump abbia firmato il provvedimento.",
+   "url": "https://www.fool.com/investing/2026/12/22/why-micron-stock-dropped-on-tuesday/",
+   "data": "2026-12-22",
+   "tema": "Tecnologia",
+   "agg": 32,
+   "visto": "2026-12-24"
+  },
+  {
+   "fonte": "web",
+   "sito": "Stocktwits",
+   "titolo": "Legge USA sui chip: cosa prevede e come reagisce la Cina",
+   "sintesi": "La Camera ha approvato 331-0 l'Export Controls Modernization Act of 2026, che ora va a Trump. Il testo dà 60 giorni al Commercio per regole di licenza sull'accesso remoto a chip avanzati e impone di respingere le licenze per i Blackwell B200 e B300 verso aziende cinesi, mentre gli H200 restano possibili con approvazione. Nvidia, Micron e altri titoli perdono circa il 3% nella notte. Pechino promette contromisure senza dettagli. Fonti citate: FT e Reuters, non lette direttamente.",
+   "url": "https://stocktwits.com/news-articles/markets/equity/nvda-mu-sndk-apld-china-pushback-us-chip-bill-gpu-rentals/cNdhEGzRa4d",
+   "data": "2026-12-22",
+   "tema": "Geopolitica",
+   "agg": 32,
+   "visto": "2026-12-24"
+  },
+  {
+   "fonte": "web",
+   "sito": "FactSet",
+   "titolo": "FactSet: P/E forward dell'S&P 500 a 16,9, utili 2027 attesi +16,4%",
+   "sintesi": "Nel rapporto del 18/12 il P/E a 12 mesi dell'S&P 500 è 16,9, sotto la media a 5 anni (19,7) e a 10 anni (19,1). Gli utili attesi per il 2027 crescono del 16,4% e i ricavi del 9,9%, con margine netto al 16,4%, il massimo dal 2008. Senza Nvidia e Micron la crescita degli utili 2027 scenderebbe al 9,5%. Il target medio dal basso è 9.006,76, il 25,2% sopra la chiusura di riferimento di 7.196,60.",
+   "url": "https://advantage.factset.com/hubfs/Website/Resources%20Section/Research%20Desk/Earnings%20Insight/EarningsInsight_121826.pdf",
+   "data": "2026-12-18",
+   "tema": "Mercati",
+   "agg": 32,
+   "visto": "2026-12-24"
+  },
+  {
+   "fonte": "web",
+   "sito": "Khaleej Times",
+   "titolo": "Petrolio: il Brent resta intorno a 90 dollari mentre oro e argento frenano",
+   "sintesi": "Il Brent ha chiuso venerdì 18/12 a 90,01 dollari, in rialzo del 6,2% sulla settimana, dopo il minimo di quattro mesi a 82,61 del 15/12. L'oro spot lunedì 21/12 scende dello 0,9% a 3.625,57 dollari e l'argento dell'1,8% a 42,13. L'articolo cita analisti che vedono per il Brent un intervallo tra 85 e 96 dollari e una probabilità dell'83% di rialzo Fed a gennaio (affermazione degli analisti, non verificata).",
+   "url": "https://www.khaleejtimes.com/business/oil-prices-may-defy-supply-glut-as-gold-silver-face-fed-rate-pressure",
+   "data": "2026-12-22",
+   "tema": "Materie prime",
+   "agg": 32,
+   "visto": "2026-12-24"
+  },
+  {
+   "fonte": "milanofinanza",
+   "titolo": "Wall Street, rialzo della vigilia: tregua con la Cina e rally di Natale",
+   "sintesi": "Alla chiusura anticipata delle 13 a New York il Dow Jones sale di 432 punti (+0,9%) a 50.539,15, l'S&P 500 dello 0,7% a 7.430,93 e il Nasdaq Composite dello 0,6% a 25.187,15. Il rialzo è legato alla proroga di sei mesi della tregua commerciale USA-Cina annunciata da Bessent. Dopo il recupero l'S&P 500 resta oltre il 5% sotto il massimo storico di chiusura. I mercati americani sono chiusi venerdì 25/12.",
+   "url": "https://www.milanofinanza.it/news/wall-street-salgono-i-futures-gli-investitori-puntano-sul-rally-di-natale-202612241524474845",
+   "data": "2026-12-24",
+   "tema": "Mercati",
+   "abbonamento": false,
+   "agg": 32,
+   "visto": "2026-12-24"
+  },
+  {
+   "fonte": "milanofinanza",
+   "titolo": "Borse oggi: Ftse Mib a 51.192 (+1,1%), quinto rialzo di fila",
+   "sintesi": "La diretta del 23/12 riporta la chiusura del Ftse Mib a 51.192 punti (+1,1%), quinta seduta consecutiva in rialzo. Lo spread Btp-Bund è a 106 punti base, con il Btp decennale al 4,33%. In Europa il Dax sale dell'1,4%, il Cac 40 dell'1%, il Ftse 100 dell'1% e l'Ibex 35 dello 0,9%. A Milano guidano Stellantis (+3%), Unipol (+2,6%) e Fincantieri (+2,1%); calano Nexi, Amplifon ed Eni.",
+   "url": "https://www.milanofinanza.it/news/borse-oggi-diretta-23-dicembre-2026-chiusura-apertura-europee-borsa-milano-ftse-mib-piazza-affari-202612230737181493",
+   "data": "2026-12-23",
+   "tema": "Piazza Affari",
+   "agg": 32,
+   "visto": "2026-12-24"
+  },
+  {
+   "fonte": "milanofinanza",
+   "titolo": "Ftse Mib in veloce risalita: superata la resistenza a 50.600",
+   "sintesi": "Nell'analisi tecnica del 23/12 il Ftse Mib supera la resistenza a 50.600 punti, con un primo obiettivo a 51.380-51.500 e un supporto a 48.000-48.200. Leonardo supera i 61 euro (obiettivo 61,80-62) e Tenaris è a 28,90. Sul cambio euro/dollaro il supporto chiave è 1,0660 e la resistenza 1,0960-1,0975. Il Dollar Index rompe quota 106,65. Sono indicazioni tecniche dell'autore, non previsioni verificate.",
+   "url": "https://www.milanofinanza.it/investimenti-trading/ftse-mib-in-veloce-risalita-202612231336436368",
+   "data": "2026-12-23",
+   "tema": "Piazza Affari",
+   "agg": 32,
+   "visto": "2026-12-24"
+  },
+  {
+   "fonte": "milanofinanza",
+   "titolo": "Wall Street, commento di chiusura del 22/12: chip a picco, fiducia dei consumatori giù",
+   "sintesi": "Il 22/12 il Nasdaq Composite cede l'1,1% a 24.745,98, l'S&P 500 lo 0,4% a 7.318,07 e il Dow Jones meno dello 0,1% a 49.781,23. A trascinare il calo sono i semiconduttori dopo il voto della Camera sulla legge sull'export di chip. Nvidia perde il 4,6% dopo il taglio del rating da parte di S&P Global da AA ad AA-. La fiducia dei consumatori scende a 92,2 da 102,4, contro un consenso di 101,8.",
+   "url": "https://www.milanofinanza.it/mfnewswires/wall-street-commento-di-chiusura-202612230836023628",
+   "data": "2026-12-23",
+   "tema": "Mercati",
+   "agg": 32,
+   "visto": "2026-12-24"
+  },
+  {
+   "fonte": "milanofinanza",
+   "titolo": "Dollaro: dopo il rally del 2026 andrà in letargo?",
+   "sintesi": "Il dollaro guadagna circa l'8% nel 2026, sorprendendo il consenso. Il mercato prezza all'85% un rialzo Fed a gennaio, con il Pce core atteso al 3,4%. Il debito mondiale tocca i 372 trilioni di dollari e il costo medio di indebitamento dei governi sale dallo 0,38% al 3,8% in sette anni. Per Intermonte il 48% netto degli operatori giudica il dollaro sopravvalutato. Société Générale vede più probabile una fase di stasi nel periodo festivo.",
+   "url": "https://www.milanofinanza.it/news/dollaro-dopo-il-rally-del-2026-andra-in-letargo-le-prospettive-per-il-2027-202612221313401507",
+   "data": "2026-12-22",
+   "tema": "Valute",
+   "agg": 32,
+   "visto": "2026-12-24"
+  },
+  {
+   "fonte": "milanofinanza",
+   "titolo": "Asia positiva alla vigilia di Natale: il Giappone punta a +19% nel 2027",
+   "sintesi": "Il 24/12 alle 7:30 il Nikkei guadagna lo 0,8%, l'Hang Seng lo 0,4% e il Kospi l'1,4%; il petrolio scende verso gli 80 dollari. Amoi stima per il Giappone un rialzo del 19% nel 2027, con target 4.650 sul Topix (3.922 attuali). Il P/E prospettico dell'indice scende da 16 a 13. Il titolo parla di Nikkei, il testo riferisce la stima al Topix.",
+   "url": "https://www.milanofinanza.it/news/asia-e-cina-positive-alla-vigilia-di-natale-perche-il-nikkei-puo-salire-fino-al-19-nel-2027-202612240745037017",
+   "data": "2026-12-24",
+   "tema": "Mercati",
+   "agg": 32,
+   "visto": "2026-12-24"
+  },
+  {
+   "fonte": "scenarieconomici",
+   "titolo": "Inflazione USA: Pce core al 3,4%, la Fed pronta a rialzare i tassi",
+   "sintesi": "A novembre il Pce core americano sale al 3,4% annuo, il livello più alto da novembre 2023 e il terzo rialzo di fila, con +0,2% mensile. Il Pce generale è al 3,8%. Gli investitori scontano fino a tre rialzi Fed nel 2027 (gennaio, marzo, settembre), mentre il consenso degli economisti ne vede uno solo nel primo trimestre, con tassi al 4,5%. L'euro scende a 1,07 dollari e perde quasi il 10% nel 2026.",
+   "url": "https://scenarieconomici.it/la-trappola-dellinflazione-usa-pce-core-al-34-la-fed-pronta-a-rialzare-i-tassi-e-leuro-trema/",
+   "data": "2026-12-24",
+   "tema": "Tassi",
+   "agg": 32,
+   "visto": "2026-12-24"
+  },
+  {
+   "fonte": "scenarieconomici",
+   "titolo": "La Bce alza i tassi al 2,75%: il conto del petrolio a famiglie e imprese",
+   "sintesi": "Il 17/12 la Bce alza i tassi di 25 punti base, terzo rialzo del ciclo: depositi al 2,75%, rifinanziamento principale al 2,90%, prestiti marginali al 3,15%. L'inflazione dell'eurozona a novembre è al 3,7% annuo, quella di fondo al 2,4%. Il ritorno al 2% slitta al 2029. Il Brent è intorno a 87 dollari, circa il 25% sotto i massimi di ottobre. La prossima riunione è il 4 febbraio 2027, con tassi attesi fermi.",
+   "url": "https://scenarieconomici.it/la-bce-colpisce-ancora-tassi-al-275-nel-canto-del-cigno-di-lagarde-famiglie-e-imprese-pagano-il-conto-del-petrolio/",
+   "data": "2026-12-18",
+   "tema": "Tassi",
+   "agg": 32,
+   "visto": "2026-12-24"
+  },
+  {
+   "fonte": "scenarieconomici",
+   "titolo": "Il ritorno del super-dollaro: otto settimane di rialzi",
+   "sintesi": "Il Dollar Index sale a 106,4 dopo otto settimane consecutive di rialzo, la serie più lunga da luglio 2023, e guadagna circa l'8% da inizio 2026. La Fed ha alzato i tassi a settembre e dicembre, al 4,00-4,25%; il mercato scommette all'85% su un rialzo a gennaio e al 60% su uno a marzo. Il deficit commerciale USA di ottobre è di 120,3 miliardi di dollari. Il disavanzo delle partite correnti del terzo trimestre è al 4,4% del Pil.",
+   "url": "https://scenarieconomici.it/il-ritorno-del-super-dollaro-uno-schiaffo-ai-profeti-della-fine-ma-un-problema-per-gli-usa-e-i-paesi-indebitati/",
+   "data": "2026-12-19",
+   "tema": "Valute",
+   "agg": 32,
+   "visto": "2026-12-24"
+  },
+  {
+   "fonte": "zerohedge",
+   "titolo": "Azioni in rialzo sul rimbalzo tecnologico nonostante un Pce caldo",
+   "sintesi": "Nel riepilogo di Newsquawk del 23/12 il Pce di novembre mostra core +0,2% mensile e 3,4% annuo (in linea) e generale +0,1% mensile e 3,8% annuo contro il 3,7% atteso. La spesa personale sale dello 0,4% contro lo 0,3% atteso. Il Pil del terzo trimestre (terza stima) resta al 4,3% annualizzato e le richieste di sussidio sono 181 mila. L'S&P 500 chiude a circa 7.377 (+0,80%), il Nasdaq sale dell'1,22% e il decennale è al 5,028%.",
+   "url": "https://www.zerohedge.com/markets/stocks-gain-tech-rebound-despite-hot-leaning-pce-newsquawk-us-market-wrap",
+   "data": "2026-12-23",
+   "tema": "Macro",
+   "agg": 32,
+   "visto": "2026-12-24"
+  },
+  {
+   "fonte": "zerohedge",
+   "titolo": "USA e Cina prorogano la tregua al 10 luglio, ma la legge sui chip la mette a rischio",
+   "sintesi": "Bessent e Greer annunciano una proroga di sei mesi della tregua commerciale, che sposta la scadenza dal 10 gennaio al 10 luglio. Restano sospesi aumenti tariffari, tasse portuali e controlli cinesi sulle terre rare. La legge sui chip (Camera 331-0) arriva a Trump, che ha tempo fino al 1 o 2 gennaio per firmarla o rinviarla; Polymarket indicava circa il 70% di probabilità di veto. Pechino valuta contromisure, dalle terre rare alle attrezzature per chip.",
+   "url": "https://www.zerohedge.com/markets/us-china-extend-trade-truce-july-10-which-means-nothing-if-chip-bill-becomes-law",
+   "data": "2026-12-23",
+   "tema": "Geopolitica",
+   "agg": 32,
+   "visto": "2026-12-24"
+  },
+  {
+   "fonte": "zerohedge",
+   "titolo": "Ordini di beni durevoli: finisce la serie record di rialzi del core",
+   "sintesi": "Gli ordini di beni durevoli di novembre calano dell'1,6% mensile contro il −0,7% atteso. Gli ordini core (esclusi i trasporti) scendono dello 0,2% dopo 19 mesi di crescita, la serie più lunga dal 1992. I beni strumentali core calano dell'1,5% contro il +0,7% atteso, il peggior dato da febbraio 2023. Gli ordini di macchinari scendono del 2,0%. Il portafoglio ordini core resta a un record di 323 miliardi di dollari.",
+   "url": "https://www.zerohedge.com/economics/longest-ever-streak-core-durable-goods-gains-snaps-biz-spending-plunges-most-feb-2023",
+   "data": "2026-12-23",
+   "tema": "Macro",
+   "agg": 32,
+   "visto": "2026-12-24"
+  },
+  {
+   "fonte": "zerohedge",
+   "titolo": "Double bottom, death cross e la linea a 7.381 che decide tutto",
+   "sintesi": "Nell'analisi di Lance Roberts (RIA) del 20/12 l'S&P 500 chiude la settimana vicino a 7.303, 6,6% sotto il record del 6/10 (7.818,93). Il minimo del 20/11 è stato ritestato il 16/12 a circa 6.885, formando un doppio minimo con neckline vicino a 7.427. La media a 200 giorni è a 7.381 e quella a 50 giorni a 7.439. Il P/E forward è sceso da 19,0 a circa 17,2. Resistenze a 7.352-7.381 e 7.427-7.462, supporto chiave a 6.883.",
+   "url": "https://www.zerohedge.com/markets/double-bottom-death-cross-and-7381-line-decides-everything",
+   "data": "2026-12-20",
+   "tema": "Mercati",
+   "agg": 32,
+   "visto": "2026-12-24"
+  },
+  {
+   "fonte": "zerohedge",
+   "titolo": "I future salgono con la proroga della tregua, il petrolio scende",
+   "sintesi": "Il 24/12 mattina i future sull'S&P 500 salgono dello 0,3% verso 7.460, dopo la chiusura del 23/12 a 7.378,44 (+0,82%). Pechino conferma che la tregua arriva al 10 luglio 2027 e minaccia ritorsioni contro la legge sui chip. Il Pce è riportato al 3,8% generale e 3,4% core, il decennale al 5,03% e il due anni al 4,85%. Wti a 81,03 dollari, Brent circa 90,50, oro circa 3.650. Wall Street chiude alle 13 (ora di New York) e il 25/12 è chiusa.",
+   "url": "https://www.zerohedge.com/markets/futures-rise-us-china-truce-extension-keeps-santa-rally-alive-oil-slides",
+   "data": "2026-12-24",
+   "tema": "Mercati",
+   "agg": 32,
+   "visto": "2026-12-24"
   }
  ],
- "aggiornato": "2026-12-22",
- "ultimo_agg": 31
+ "aggiornato": "2026-12-24",
+ "ultimo_agg": 32
 }
