@@ -1,104 +1,96 @@
 {
- "rid": "vmy7u9w93",
+ "rid": "vmy99tjtp",
  "state": "ok",
- "at": "2026-12-28T22:18:42Z",
+ "at": "2026-12-29T22:21:40Z",
  "app_version": "2.8",
- "data_as_of": "2026-12-28",
+ "data_as_of": "2026-12-29",
  "settings_key": "10lt6nt",
  "settings_label": "impostazioni standard · fragilità 1, stress 1, istituzionali 0.5 · soglia 70 + filtro media 200g",
  "livello": "moderato",
- "titolo": "Rischio moderato (indice 54): S&P 500 −0,2% a 7.419, seconda chiusura sopra la media a 200 giorni; legge sui chip in vigore dal 2/1 e verbali Fed il 30/12.",
+ "titolo": "Rischio moderato (indice 54): S&P 500 −0,34% a 7.393, di nuovo sotto la media a 200 giorni; Treasury a 10 anni verso 5,10%, verbali Fed il 30/12 e legge sui chip dal 2/1.",
  "in_breve": [
-  "Rischio: l'indice sale a 54 (52 il 24/12; 61 quattro settimane fa) e resta «moderato»: fragilità 46, stress 48. S&P 500 a 7.418,97 (−0,16%), 0,3% sopra la media a 200 giorni (7.395); VIX 15,43; Treasury a 10 anni 5,04%.",
-  "Cosa fare: la tendenza resta in recupero ma non confermata (serve il superamento di 7.427). Pesano i verbali Fed del 30/12, la legge sui chip dal 2/1 e la tensione su Cuba. Le idee sono spunti da approfondire, non indicazioni di acquisto o vendita."
+  "Rischio: l'indice resta a 54 (54 il 28/12; 57 quattro settimane fa), «moderato»: fragilità 45, stress 47. S&P 500 a 7.393,4 (−0,34%), 0,1% sotto la media a 200 giorni (7.399); VIX 15,6 (dashboard).",
+  "Cosa fare: il modello mantiene una quota prudente in azioni; il rimbalzo non è confermato (la media a 200 giorni è stata persa dopo due chiusure sopra). Pesano rendimenti in rialzo, verbali Fed del 30/12 e legge sui chip dal 2/1. Le idee sono spunti da approfondire, non indicazioni di acquisto o vendita."
  ],
  "dashboard": [
-  "Indice di rischio 54 su 100 (Nella media); quattro settimane fa era 61. Fragilità 46, stress 48.",
-  "S&P 500 a 7419: +0.3% rispetto alla media a 200 giorni (7395) e -5.1% dal massimo. Il 60% dei titoli è sopra la propria media a 200 giorni. VIX 15.4.",
+  "Indice di rischio 54 su 100 (Tendenza negativa); quattro settimane fa era 57. Fragilità 45, stress 47.",
+  "S&P 500 a 7393: -0.1% rispetto alla media a 200 giorni (7399) e -5.4% dal massimo. Il 59% dei titoli è sopra la propria media a 200 giorni. VIX 15.6.",
   "Quota in azioni indicata dal modello: prudente 30%, bilanciato 30%, dinamico 40%, reattivo 40% (modello di base del profilo Bilanciato 30%)."
  ],
  "esterno": [
   {
    "tema": "Wall Street",
-   "lettura": "Lunedì 28/12 l'S&P 500 chiude a 7.418,97 (−0,16%), il Nasdaq Composite a 25.090,63 (−0,38%), il Dow a 50.481,92 (−0,11%), il Nasdaq 100 a 27.924,64 (−0,28%). Pesano i raid USA su Cuba e le grandi tecnologiche; i dati sono prezzi di fine seduta delle 16:08 ET, rivedibili.",
+   "lettura": "Il 29/12 Wall Street chiude in calo per un altro ritracciamento delle grandi tecnologiche (titolo AP). Dashboard: S&P 500 7.393,4 (−0,34% su 7.418,97). Livelli di Nasdaq e Dow e il VIX di chiusura esterno non letti.",
    "segno": "più rischio",
-   "fonte": "AP via Yahoo Finance; The Company Chronicle",
-   "url": "https://thecompanychronicle.com/story/stocks-close-chip-index-rises-cuba-china-curbs-december-28-2026",
-   "data": "2026-12-28"
+   "fonte": "AP (titolo); dashboard",
+   "url": "https://www.local10.com/business/2026/12/29/stocks-close-lower-on-wall-street-as-another-pullback-in-big-tech-shares-weighs-on-market/",
+   "data": "2026-12-29"
   },
   {
-   "tema": "Volatilità e Treasury",
-   "lettura": "VIX a 15,43 (+4,1%; il Chronicle scrive circa 15,6 nelle quotazioni tardive). Treasury a 10 anni al 5,04% (Yahoo +0,01; Chronicle «invariato»). I future della mattina davano il 10 anni al 5,02%.",
-   "segno": "neutro",
-   "fonte": "Yahoo Finance; The Company Chronicle; ZeroHedge",
-   "url": "https://thecompanychronicle.com/story/stocks-close-chip-index-rises-cuba-china-curbs-december-28-2026",
-   "data": "2026-12-28"
+   "tema": "Treasury e aste",
+   "lettura": "Prima dell'apertura il Treasury a 10 anni sale fino al 5,10% (massimo da oltre tre settimane; chiusura del 28/12 circa 5,02%), il 2 anni al 4,89%. Il titolo di ZeroHedge sull'asta a 7 anni del 29/12 parla di coda più ampia in tre anni e domanda estera più bassa dal 2021: cifre non lette.",
+   "segno": "più rischio",
+   "fonte": "ZeroHedge",
+   "url": "https://www.zerohedge.com/markets/futures-slip-global-bond-rout-sends-10y-yield-510-ahead-years-final-coupon-auction",
+   "data": "2026-12-29"
   },
   {
-   "tema": "Fed e inflazione",
-   "lettura": "Pce core di novembre 3,4% annuo (massimo da novembre 2023, atteso 3,3%), generale 3,8%. Il mercato prezza circa 85-90% di rialzo di 25 punti base il 27/1 (circa 85% secondo CTOL il 23/12, 88% su Kalshi il 23/12, quasi 90% per ZeroHedge il 28/12). I verbali della Fed escono mercoledì 30/12 alle 14:00 ET.",
+   "tema": "Fed",
+   "lettura": "Verbali della riunione dell'8-9/12 mercoledì 30/12 alle 14:00 ET. A dicembre la Fed ha alzato di 25 punti base a 4,00-4,25%; per il 27/1 il rialzo è prezzato con probabilità vicina al 90% (ZeroHedge; altre fonti 85-88% il 23-28/12).",
    "segno": "più rischio",
-   "fonte": "ZeroHedge; CTOL; Kalshi",
+   "fonte": "ZeroHedge",
    "url": "https://www.zerohedge.com/markets/key-events-holiday-shortened-week-fed-minutes-china-pmis-and-183-billion-treasury-supply",
    "data": "2026-12-28"
   },
   {
-   "tema": "Chip e Cina",
-   "lettura": "Trump ha lasciato che la legge sull'export di chip IA verso la Cina diventi legge senza firma, efficace dal 2/1. Il Pentagono ha tolto il produttore cinese di memorie CXMT dalla lista militare: Micron −3% in mattinata, −1,8% a fine seduta. Indice PHLX dei chip +0,84%.",
-   "segno": "più rischio",
-   "fonte": "ZeroHedge; The Company Chronicle",
-   "url": "https://www.zerohedge.com/markets/here-comes-chinese-chip-flood-pentagon-takes-chinese-memory-giant-cxmt-its-military",
-   "data": "2026-12-28"
-  },
-  {
-   "tema": "Petrolio e gas",
-   "lettura": "Brent marzo 87,9 $ (−0,3%), Wti febbraio verso 80 $ (−1,2%) alle 20:24 italiane; Brent +44% e Wti +39% da inizio anno (Teleborsa). Gas TTF +4,2% a 66,5 €/MWh. Oro a circa 3.606 $ (−1,1%, quotazione futures).",
+   "tema": "Petrolio e oro",
+   "lettura": "Pre-apertura 29/12: Brent 88,62 $ e WTI 80,62 $ (Milano Finanza); ZeroHedge scrive Brent vicino a 91 $ e WTI poco sopra 80 $ nello stesso momento: scarto dichiarato, non è una chiusura. Oro circa 3.602 $ (−1,3% lunedì, ZeroHedge).",
    "segno": "neutro",
-   "fonte": "Teleborsa; Yahoo Finance",
-   "url": "https://www.borsaitaliana.it/borsa/notizie/teleborsa/finanza/petrolio-si-raffredda-nonostante-lo-spettro-cuba-si-accentua-il-divario-sul-gas-183_2026-12-28_TLB.html?lang=it",
-   "data": "2026-12-28"
+   "fonte": "Milano Finanza; ZeroHedge",
+   "url": "https://www.milanofinanza.it/news/borse-oggi-diretta-29-dicembre-2026-chiusura-apertura-europee-borsa-milano-ftse-mib-piazza-affari-202612290800009705",
+   "data": "2026-12-29"
   },
   {
    "tema": "Piazza Affari",
-   "lettura": "Ftse Mib +0,40% in chiusura (livello in punti non trovato); spread Btp-Bund 107,48 punti base (ticker del sito MF). Leonardo +1,71%, Cucinelli +1,65%, Stellantis −0,99%.",
-   "segno": "meno rischio",
+   "lettura": "Il 28/12 il Ftse Mib ha chiuso a 51.396 (+0,4%, Milano Finanza). La chiusura del 29/12 non è stata trovata. Il consenso Bloomberg dà il maggior potenziale 2027 a Technoprobe (+77,7%), Prysmian (+43,4%), Moncler (+39,8%), Cucinelli (+38,5%), Stm (+35,2%): è un parere, non una previsione.",
+   "segno": "neutro",
    "fonte": "Milano Finanza",
-   "url": "https://www.milanofinanza.it/news/borsa-commento-di-chiusura-202612281836015216",
-   "data": "2026-12-28"
+   "url": "https://www.milanofinanza.it/news/le-5-azioni-del-ftse-mib-che-possono-crescere-di-piu-nel-2027-secondo-gli-analisti-rendimenti-attesi-202612291049215791",
+   "data": "2026-12-29"
   },
   {
-   "tema": "Valutazioni e utili",
-   "lettura": "Obiettivi S&P 500 a fine 2027: Goldman Sachs 8.700 (utili +11%), Oppenheimer 8.550 (P/E forward 16,7 secondo FactSet). Yardeni: P/E forward 16,5, in calo del 28% dal picco di 22,8 (ottobre 2025).",
-   "segno": "meno rischio",
-   "fonte": "investingLive; Oppenheimer; Stocktwits",
-   "url": "https://investinglive.com/stocks/goldman-sees-s-p-500-at-8-700-by-end-2027-as-defensive-rally-hinges-on-earnings-not-p-es/",
-   "data": "2026-12-15"
+   "tema": "Lusso europeo",
+   "lettura": "Stoxx Europe Luxury 10 a −27% nel 2026: Hermès −44%, LVMH −43%, Moncler −35%, Cucinelli −28%; resistono Puig +43%, Pandora +28%, L'Oréal +23% (dati Scenari Economici su altre fonti, non verificati).",
+   "segno": "più rischio",
+   "fonte": "Scenari Economici",
+   "url": "https://scenarieconomici.it/il-grande-crollo-del-lusso-europeo-il-2026-cancella-350-miliardi-in-borsa-e-zara-supera-lvmh/",
+   "data": "2026-12-25"
   }
  ],
- "concordanza": "Chiusure USA del 28/12: la dashboard (S&P 500 7.418,97; VIX 15,43) coincide con AP/Yahoo e Chronicle. Scarti dichiarati: VIX circa 15,6 nelle quotazioni tardive del Chronicle; Treasury a 10 anni +0,01 per Yahoo e «invariato» per il Chronicle; Brent 88,46 $ al mattino (MF) contro 87,9 $ alle 20:24 (Teleborsa). Probabilità di rialzo Fed a gennaio: 85% (CTOL), 88% (Kalshi), quasi 90% (ZeroHedge): fonti e orari diversi. Indice 54 contro 52 del 24/12: fragilità 46,1 (era 47,1) e stress 48,2 (era 41,9); lo stress sale di 6,3 punti perché il percentile del VIX va da 19,9 a 26,5, la struttura a termine da 1,7 a 20,3 e il Move da 22,8 a 29,0. Il gruppo «Grandi investitori» è invariato (cot_am 86,5, cot_lev 79,9). Non verificato: livello di chiusura del Ftse Mib; Tesla e Apple senza notizia specifica.",
+ "concordanza": "Dashboard e fonti concordano sulla direzione del 29/12 (S&P 500 in calo, rendimenti in salita), ma le chiusure esterne di Nasdaq, Dow, VIX, Treasury e Ftse Mib non sono state lette: restano non verificate. Scarti dichiarati: Brent 88,62 $ (Milano Finanza) contro circa 91 $ (ZeroHedge) in pre-apertura; spread BTP-Bund 107,48 nel riquadro di Milano Finanza (data non indicata). Indice 54 come il 28/12: fragilità 45,4 (era 45,9) e stress 47,4 (48,0); il gruppo «Grandi investitori» (CFTC) è fermo (percentili 86,5 e 79,9): indice = (45,4 + 47,4 + 0,5 × 83,2) / 2,5 = 53,8.",
  "monitorare": [
   {
    "cosa": "Indice di rischio",
-   "perche": "Sale a 54 per lo stress (VIX, struttura a termine) mentre la fragilità scende.",
+   "perche": "Resta a 54: la fragilità scende a 45 e lo stress a 47; il gruppo CFTC è fermo.",
    "soglia": "Sopra 55: torna «elevato». Sotto 40: «basso». Sopra 70: «alto».",
-   "guardare": "Se il VIX sale oltre 17 (ZeroHedge lo dava sopra 17 nel pre-mercato) lo stress aggiunge punti e l'indice supera 55.",
+   "guardare": "Se il VIX sale oltre 17 lo stress aggiunge punti e l'indice supera 55 («elevato»).",
    "notizie": [
     {
-     "testo": "Il VIX chiude a 15,43 (+4,1%) dopo i raid USA su Cuba.",
-     "fonte": "Yahoo Finance / AP",
-     "url": "https://finance.yahoo.com/markets/world-indices/articles/major-us-stock-indexes-fared-214251417.html",
-     "data": "2026-12-28"
+     "testo": "Wall Street chiude in calo per il ritracciamento delle grandi tecnologiche; S&P 500 a 7.393,4 (dashboard).",
+     "fonte": "AP; dashboard",
+     "url": "https://www.local10.com/business/2026/12/29/stocks-close-lower-on-wall-street-as-another-pullback-in-big-tech-shares-weighs-on-market/",
+     "data": "2026-12-29"
     },
     {
-     "testo": "Futures in calo, dollaro in rialzo; VIX sopra 17 in mattinata secondo ZeroHedge.",
+     "testo": "Treasury a 10 anni fino al 5,10% prima dell'apertura; future in lieve calo.",
      "fonte": "ZeroHedge",
-     "url": "https://www.zerohedge.com/markets/futures-slide-dollar-jumps-trump-bombs-cuba-and-waves-through-china-chip-curbs",
-     "data": "2026-12-28"
+     "url": "https://www.zerohedge.com/markets/futures-slip-global-bond-rout-sends-10y-yield-510-ahead-years-final-coupon-auction",
+     "data": "2026-12-29"
     }
    ],
    "approfondimento": [
-    "L'indice di oggi è 54 (52 il 24/12; 61 quattro settimane fa). La sua parte di stress cresce di 6,3 punti di percentile, la fragilità cala di 1,0.",
-    "Il gruppo «Grandi investitori» (CFTC) è fermo: la prossima uscita è venerdì e può muovere l'indice di qualche punto."
+    "L'indice è 54 (54 il 28/12; 57 quattro settimane fa). Calcolo: (45,4 + 47,4 + 0,5 × 83,2) / 2,5 = 53,8. Fragilità −0,5, stress −0,6, CFTC invariato.",
+    "Il gruppo «Grandi investitori» (CFTC) si aggiorna venerdì con circa tre giorni di ritardo e può muovere l'indice di qualche punto."
    ],
    "scenari": [
     {
@@ -131,27 +123,27 @@
    ]
   },
   {
-   "cosa": "S&P 500: seconda chiusura sopra la media a 200 giorni",
-   "perche": "28/12: 7.418,97, sopra la media (7.395) per la seconda seduta; manca la conferma sopra 7.427.",
-   "soglia": "Sopra 7.427 (neckline del doppio minimo): conferma. Sotto 7.395: la tendenza si indebolisce. Sotto 6.893 (minimo di chiusura del 15/12): il rimbalzo è annullato.",
-   "guardare": "La chiusura di mercoledì dopo i verbali della Fed e quella di lunedì 4 gennaio dopo l'entrata in vigore della legge sui chip.",
+   "cosa": "S&P 500: persa la media a 200 giorni",
+   "perche": "29/12: 7.393,4 (−0,34%), 0,1% sotto la media a 200 giorni (7.399, dashboard) dopo due chiusure sopra; il doppio minimo non è confermato (serve sopra 7.427).",
+   "soglia": "Sotto 7.399 (media): tendenza indebolita, già raggiunto. Sotto 6.893 (minimo di chiusura del 15/12): il rimbalzo è annullato. Sopra 7.427: conferma.",
+   "guardare": "La chiusura di mercoledì 30/12 dopo i verbali Fed e quella di lunedì 4/1 dopo l'entrata in vigore della legge sui chip.",
    "notizie": [
     {
-     "testo": "S&P 500 −0,16% a 7.418,97; +8,4% da inizio anno; Big Tech tra i pesi maggiori in calo.",
-     "fonte": "Yahoo Finance / AP",
-     "url": "https://finance.yahoo.com/markets/world-indices/articles/major-us-stock-indexes-fared-214251417.html",
-     "data": "2026-12-28"
+     "testo": "Wall Street in calo per le grandi tecnologiche (titolo AP); dashboard S&P 500 7.393,4.",
+     "fonte": "AP; dashboard",
+     "url": "https://www.local10.com/business/2026/12/29/stocks-close-lower-on-wall-street-as-another-pullback-in-big-tech-shares-weighs-on-market/",
+     "data": "2026-12-29"
     },
     {
-     "testo": "Teleborsa: listini USA deboli per timori di escalation; energia positiva, telecomunicazioni e informatica le più deboli.",
-     "fonte": "Teleborsa",
-     "url": "https://www.borsaitaliana.it/borsa/notizie/teleborsa/commenti/listini-usa-restano-deboli-con-rischi-escalation-177_2026-12-28_TLB.html?lang=it",
-     "data": "2026-12-28"
+     "testo": "Pre-apertura: S&P 500 future −0,1% a 7.475 dopo la chiusura del 28/12 a 7.418,97.",
+     "fonte": "ZeroHedge",
+     "url": "https://www.zerohedge.com/markets/futures-slip-global-bond-rout-sends-10y-yield-510-ahead-years-final-coupon-auction",
+     "data": "2026-12-29"
     }
    ],
    "approfondimento": [
-    "La seconda chiusura sopra la media a 200 giorni (24/12: 7.430,93 contro 7.391; 28/12: 7.418,97 contro 7.395) è la soglia indicata dalla valutazione precedente. Ora serve il superamento di 7.427.",
-    "Dalla dashboard l'indice è 5,1% sotto il massimo; il 60% dei titoli è sopra la propria media a 200 giorni."
+    "La soglia «sotto 7.395» della valutazione precedente è stata raggiunta (la media della dashboard è ora 7.399). La prossima soglia è 6.893.",
+    "Dalla dashboard l'indice è 5,4% sotto il massimo; il 59% dei titoli è sopra la propria media a 200 giorni."
    ],
    "scenari": [
     {
@@ -159,11 +151,11 @@
      "allora": "Il doppio minimo è confermato e la tendenza migliora."
     },
     {
-     "se": "Chiusura sotto 7.395",
-     "allora": "Il rimbalzo perde forza; il primo supporto è 6.893."
+     "se": "Chiusura sotto 6.893",
+     "allora": "Il rimbalzo di dicembre è annullato."
     }
    ],
-   "chiavi": "S&P|Wall Street|Nasdaq|ampiezza|rimbalzo|Cuba",
+   "chiavi": "S&P|Wall Street|Nasdaq|ampiezza|rimbalzo|media",
    "livelli": [
     {
      "serie": "spx",
@@ -175,9 +167,9 @@
        "label": "6.893"
       },
       {
-       "y": 7395,
+       "y": 7399,
        "verso": "sotto",
-       "label": "7.395: media 200 giorni"
+       "label": "7.399: media 200 giorni"
       },
       {
        "y": 7427,
@@ -190,26 +182,26 @@
   },
   {
    "cosa": "Intelligenza artificiale e legge USA sui chip",
-   "perche": "La legge è diventata tale senza firma; efficace dal 2/1. Pentagono e CXMT aggiungono incertezza sulle memorie.",
-   "soglia": "Nvidia sotto 119 $ (minimo di chiusura del 15/12) oppure Micron sotto 740 $ (chiusura del 14/12). Misure di ritorsione cinesi (terre rare).",
-   "guardare": "Lunedì 4 gennaio, prima seduta dopo l'entrata in vigore, e le regole attuative.",
+   "perche": "Legge in vigore dal 2/1; Cina valuterebbe una risposta; Nvidia declassata da S&P (AA-) il 22/12. Micron a 712,35 $ è già sotto la soglia di 740 $.",
+   "soglia": "Nvidia sotto 119 $ (minimo di chiusura del 15/12) oppure Micron sotto 665 $ (chiusura dell'8/12; la soglia 740 $ è stata raggiunta). Misure di ritorsione cinesi (terre rare).",
+   "guardare": "Lunedì 4/1, prima seduta dopo l'entrata in vigore, e le regole attuative.",
    "notizie": [
     {
-     "testo": "Pentagono toglie CXMT dalla lista militare: Micron −3% in mattinata, Sandisk −2%.",
-     "fonte": "ZeroHedge",
-     "url": "https://www.zerohedge.com/markets/here-comes-chinese-chip-flood-pentagon-takes-chinese-memory-giant-cxmt-its-military",
-     "data": "2026-12-28"
+     "testo": "Nvidia, Micron e Sandisk scivolano: la Cina valuterebbe una risposta alla legge USA (titolo; testo non letto).",
+     "fonte": "Stocktwits",
+     "url": "https://stocktwits.com/news-articles/markets/equity/nvda-mu-sndk-apld-china-pushback-us-chip-bill-gpu-rentals/cNdhEGzRa4d",
+     "data": "2026-12-29"
     },
     {
-     "testo": "Chip PHLX +0,84%; Broadcom +1,4%, Nvidia piatta a 141,85 $, Micron −1,8%.",
-     "fonte": "The Company Chronicle",
-     "url": "https://thecompanychronicle.com/story/stocks-close-chip-index-rises-cuba-china-curbs-december-28-2026",
-     "data": "2026-12-28"
+     "testo": "S&P taglia il rating di Nvidia da AA ad AA- il 22/12; il titolo chiude a 134,93 $.",
+     "fonte": "Scenari Economici",
+     "url": "https://scenarieconomici.it/sp-boccia-il-debito-di-nvidia-quanto-pesa-lo-scandalo-jensen-huang-e-perche-il-titolo-regge-lurto/",
+     "data": "2026-12-23"
     }
    ],
    "approfondimento": [
-    "Trump ha definito la legge «pessima» ma l'ha lasciata passare senza firma (Milano Finanza, 28/12). La Camera l'aveva approvata 331-0.",
-    "Il comparto non si muove in blocco: il 28/12 Broadcom e AMD salgono, Micron e Nvidia no."
+    "Dashboard del 29/12: Nvidia 140,11 $ (−1,23%), Micron 712,35 $ (−4,54%), Broadcom 397,98 $ (−1,52%); Micron è 41,3% sotto il massimo annuo.",
+    "Il comparto non si muove in blocco: nel 2026 Stm è +88% in rendimento totale ma 33% sotto il picco del secondo semestre (Milano Finanza)."
    ],
    "scenari": [
     {
@@ -239,9 +231,9 @@
      "nome": "Micron",
      "soglie": [
       {
-       "y": 740,
+       "y": 665,
        "verso": "sotto",
-       "label": "740 $"
+       "label": "665 $"
       }
      ]
     }
@@ -249,26 +241,32 @@
   },
   {
    "cosa": "Banche centrali, Pce e Treasury",
-   "perche": "Pce core 3,4%; rialzo Fed di gennaio prezzato fino a circa 90%; verbali il 30/12.",
+   "perche": "Treasury a 10 anni verso 5,10% in pre-apertura; verbali Fed il 30/12; rialzo di gennaio prezzato fino a circa 90%.",
    "soglia": "Treasury 10 anni sopra 5,25% oppure sotto 4,60%. Differenziale 2-10 anni sotto zero (curva invertita).",
-   "guardare": "I verbali della Fed di mercoledì 30/12 alle 14:00 ET e le aste del Tesoro (183 miliardi $ questa settimana).",
+   "guardare": "I verbali di mercoledì 30/12 alle 14:00 ET e le aste del Tesoro (7 anni il 29/12).",
    "notizie": [
     {
-     "testo": "Pce core al 3,4%, massimo dal novembre 2023; tre rialzi Fed scommessi dal mercato per il 2027.",
-     "fonte": "Scenari Economici",
-     "url": "https://scenarieconomici.it/la-trappola-dellinflazione-usa-pce-core-al-34-la-fed-pronta-a-rialzare-i-tassi-e-leuro-trema/",
-     "data": "2026-12-24"
+     "testo": "Treasury a 10 anni fino al 5,10%, il 2 anni al 4,89%.",
+     "fonte": "ZeroHedge",
+     "url": "https://www.zerohedge.com/markets/futures-slip-global-bond-rout-sends-10y-yield-510-ahead-years-final-coupon-auction",
+     "data": "2026-12-29"
     },
     {
-     "testo": "Deficit commerciale USA di beni a 162,7 miliardi $ a novembre; verbali Fed mercoledì; aste per 183 miliardi $.",
+     "testo": "Asta a 7 anni: coda più ampia in tre anni e domanda estera più bassa dal 2021 (titolo; testo non letto).",
+     "fonte": "ZeroHedge",
+     "url": "https://www.zerohedge.com/markets/terrible-7-year-auction-closes-out-2026-biggest-tail-3-years-lowest-foreign-demand-since-2021",
+     "data": "2026-12-29"
+    },
+    {
+     "testo": "Settimana corta: verbali Fed, PMI cinesi e 183 miliardi $ di titoli del Tesoro.",
      "fonte": "ZeroHedge",
      "url": "https://www.zerohedge.com/markets/key-events-holiday-shortened-week-fed-minutes-china-pmis-and-183-billion-treasury-supply",
      "data": "2026-12-28"
     }
    ],
    "approfondimento": [
-    "Il Treasury a 10 anni è al 5,04% (Yahoo), tra il 5,02% della mattina (ZeroHedge) e il 5,03% del 23/12 (CTOL).",
-    "Il dollaro sale: EUR/USD a circa 1,068, USD/JPY a circa 162,5 (Milano Finanza, mattina del 28/12)."
+    "Il 10 anni era a circa 5,02% alla chiusura del 28/12 e a 5,04% secondo Yahoo (valutazione precedente): il 5,10% del 29/12 è un dato di pre-apertura.",
+    "La Fed ha alzato i tassi di 25 punti base a 4,00-4,25% a dicembre (voto unanime, ZeroHedge)."
    ],
    "scenari": [
     {
@@ -302,26 +300,26 @@
   },
   {
    "cosa": "Piazza Affari, spread e petrolio",
-   "perche": "Ftse Mib +0,40%; spread 107,48; Brent a 87,9 $ con Hormuz ancora instabile.",
+   "perche": "Ftse Mib a 51.396 il 28/12 (+0,4%); chiusura del 29/12 non trovata. Brent 88,62-91 $ (fonti diverse).",
    "soglia": "Ftse Mib sotto 50.600, poi sotto 48.000. Sopra 51.500 primo obiettivo tecnico. Spread sopra 120 punti base. Brent sopra 95 $.",
-   "guardare": "Intesa-Mps (adesioni 21,67%), Banco Bpm-Crédit Agricole e Hormuz.",
+   "guardare": "Chiusura di Piazza Affari del 29/12, spread, Hormuz, e la chiusura di Borsa Italiana il 31/12 e 1/1.",
    "notizie": [
     {
-     "testo": "Ftse Mib +0,40%: Leonardo +1,71%, Cucinelli +1,65%; Prysmian compra la fibra ottica di Tkh per 225 milioni €.",
+     "testo": "Pre-apertura: Eurostoxx50 future +0,27%; in evidenza Stm, Technoprobe, Unicredit, Tim; Brent 88,62 $.",
      "fonte": "Milano Finanza",
-     "url": "https://www.milanofinanza.it/news/borsa-commento-di-chiusura-202612281836015216",
-     "data": "2026-12-28"
+     "url": "https://www.milanofinanza.it/news/borse-oggi-diretta-29-dicembre-2026-chiusura-apertura-europee-borsa-milano-ftse-mib-piazza-affari-202612290800009705",
+     "data": "2026-12-29"
     },
     {
-     "testo": "Brent −0,3% a 87,9 $, Wti verso 80 $; Iran: Hormuz chiuso finché non saranno accolte le richieste.",
-     "fonte": "Teleborsa",
-     "url": "https://www.borsaitaliana.it/borsa/notizie/teleborsa/finanza/petrolio-si-raffredda-nonostante-lo-spettro-cuba-si-accentua-il-divario-sul-gas-183_2026-12-28_TLB.html?lang=it",
-     "data": "2026-12-28"
+     "testo": "Potenziale 2027 secondo Bloomberg: Technoprobe +77,7%, Prysmian +43,4%, Moncler +39,8%.",
+     "fonte": "Milano Finanza",
+     "url": "https://www.milanofinanza.it/news/le-5-azioni-del-ftse-mib-che-possono-crescere-di-piu-nel-2027-secondo-gli-analisti-rendimenti-attesi-202612291049215791",
+     "data": "2026-12-29"
     }
    ],
    "approfondimento": [
-    "La seduta del 28/12 è la prima dopo le feste: il livello di chiusura del Ftse Mib in punti non è stato trovato.",
-    "Il gas europeo TTF sale a 66,5 €/MWh per il freddo previsto fino al 6 gennaio."
+    "Il Ftse Mib del 28/12 è 51.396 punti (+0,4%, Milano Finanza). Per il 29/12 il livello di chiusura non è stato letto.",
+    "Il 31/12 e il 1/1 Borsa Italiana è chiusa secondo il calendario di ZeroHedge."
    ],
    "scenari": [
     {
@@ -370,7 +368,7 @@
    ]
   }
  ],
- "idee_premessa": "Logica d'insieme: rischio moderato con tassi in salita (Fed attesa in rialzo a gennaio, Treasury al 5%) e legge sui chip in vigore dal 2/1. Preferisco energia e reti (Eni, Chevron, Snam, Prysmian, Vistra), difesa (Leonardo), banche (UniCredit), un grande nome del software (Microsoft), diversificazione (ETF a pari peso e a bassa volatilità), obbligazioni a breve e oro. Le opportunità rischiose (Salesforce, Capital One, LVMH, ASML, Adyen, Novo Nordisk, Fincantieri, STMicroelectronics, Cadence, Brunello Cucinelli, Lululemon) sono scommesse su una piccola parte del capitale: lo sconto è la distanza dal massimo annuo, non una valutazione; ASML, Cadence e STMicroelectronics condividono il rischio della legge sull'export di chip; Salesforce e Cadence quello dell'IA sul software.",
+ "idee_premessa": "Logica d'insieme: rischio moderato con rendimenti in salita (Treasury verso 5,10%, Fed attesa in rialzo il 27/1) e legge sui chip dal 2/1. Preferisco energia e reti (Eni, Chevron, Snam, Prysmian), difesa (Leonardo), banche (UniCredit), diversificazione (ETF a pari peso e a bassa volatilità), obbligazioni a breve e oro. Nuovi nomi: Moncler e Technoprobe, due titoli del Ftse Mib molto in calo nel secondo semestre; tolti Microsoft e Vistra per dati non aggiornati. Le opportunità rischiose sono scommesse su una piccola parte del capitale: lo sconto è la distanza dal massimo, non una valutazione.",
  "idee": [
   {
    "categoria": "azione",
@@ -378,14 +376,14 @@
    "nome": "Prysmian",
    "ticker": "PRY.MI",
    "direzione": "interessante",
-   "tesi": "Cavi per reti elettriche e data center. Il 28/12 Prysmian (+1,05%) rileva per 225 milioni € l'attività di fibra ottica di Tkh Group. Terzo trimestre: EBITDA adjusted 851 milioni € (+32,1%); guidance 2026 EBITDA 3,075-3,125 miliardi. Da approfondire.",
-   "perche_ora": "Acquisizione annunciata il 28/12 (Milano Finanza): amplia l'offerta in fibra ottica per data center e reti.",
+   "tesi": "Cavi per reti elettriche e data center. Il 28/12 rileva per 225 milioni € l'attività di fibra ottica di Tkh Group. Secondo il consenso Bloomberg (Milano Finanza, 29/12) ha potenziale a 12 mesi del 43,4% (17 buy, 3 hold, 2 sell) e nel 2026 rende il 23% (rendimento totale). Da approfondire.",
+   "perche_ora": "Il 29/12 è tra i cinque titoli del Ftse Mib con più potenziale secondo il consenso Bloomberg; il potenziale è un parere degli analisti, non una valutazione.",
    "rischi": "Rischio di compressione dei multipli legato a IA e data center, integrazione di Atkore, debito e diluizione, prezzo di rame e alluminio, dazi. L'utile netto del terzo trimestre è calato del 31,4%. Il target medio è un parere, non una valutazione.",
    "orizzonte": "12-24 mesi",
    "fonte": "Milano Finanza",
-   "url": "https://www.milanofinanza.it/news/borse-oggi-diretta-28-dicembre-2026-chiusura-apertura-europee-borsa-milano-ftse-mib-piazza-affari-202612280816069464",
-   "data": "2026-12-28",
-   "prezzo_rif": "106,15 € (Yahoo Finance, 28/12/2026)"
+   "url": "https://www.milanofinanza.it/news/le-5-azioni-del-ftse-mib-che-possono-crescere-di-piu-nel-2027-secondo-gli-analisti-rendimenti-attesi-202612291049215791",
+   "data": "2026-12-29",
+   "prezzo_rif": "106,35 € (Yahoo Finance, 29/12/2026)"
   },
   {
    "categoria": "azione",
@@ -400,7 +398,7 @@
    "fonte": "Scenari Economici; Milano Finanza; SoldiOnline",
    "url": "https://scenarieconomici.it/la-bce-colpisce-ancora-tassi-al-275-nel-canto-del-cigno-di-lagarde-famiglie-e-imprese-pagano-il-conto-del-petrolio/",
    "data": "2026-12-18",
-   "prezzo_rif": "81,94 € (Yahoo Finance, 28/12/2026)"
+   "prezzo_rif": "82,94 € (Yahoo Finance, 29/12/2026)"
   },
   {
    "categoria": "azione",
@@ -415,7 +413,7 @@
    "fonte": "Teleborsa",
    "url": "https://www.borsaitaliana.it/borsa/notizie/teleborsa/finanza/petrolio-si-raffredda-nonostante-lo-spettro-cuba-si-accentua-il-divario-sul-gas-183_2026-12-28_TLB.html?lang=it",
    "data": "2026-12-28",
-   "prezzo_rif": "24,61 € (Yahoo Finance, 28/12/2026)"
+   "prezzo_rif": "25,08 € (Yahoo Finance, 29/12/2026)"
   },
   {
    "categoria": "azione",
@@ -430,40 +428,7 @@
    "fonte": "Milano Finanza",
    "url": "https://www.milanofinanza.it/news/borsa-commento-di-chiusura-202612281836015216",
    "data": "2026-12-28",
-   "prezzo_rif": "62,34 € (Yahoo Finance, 28/12/2026)"
-  },
-  {
-   "categoria": "azione",
-   "mercato": "USA",
-   "nome": "Microsoft",
-   "ticker": "MSFT",
-   "direzione": "interessante",
-   "tesi": "Software e cloud (Azure) con forte presenza aziendale. Chiude il 24/12 a 466,63 $ (+1,4%), 16% sotto il massimo dellâultimo anno. Da approfondire.",
-   "perche_ora": "Il 28/12 Microsoft cede circa lo 0,6% con Apple (Chronicle) e la tecnologia è tra i settori deboli (informatica −0,54%, Teleborsa): un ritracciamento su un grande nome, non una notizia societaria.",
-   "rischi": "Timori che lâIA riduca la domanda di software; spese per data center elevate; in 21 sedute il titolo perde il 5,9%. Non ho cifre nuove sui conti trimestrali.",
-   "orizzonte": "12-24 mesi",
-   "fonte": "The Company Chronicle",
-   "url": "https://thecompanychronicle.com/story/stocks-close-chip-index-rises-cuba-china-curbs-december-28-2026",
-   "data": "2026-12-28",
-   "prezzo_rif": "463,73 $ (Yahoo Finance, 28/12/2026)"
-  },
-  {
-   "categoria": "azione",
-   "mercato": "USA",
-   "nome": "Vistra",
-   "ticker": "VST",
-   "direzione": "interessante",
-   "tesi": "Produttore indipendente di elettricità USA con centrali nucleari, a gas e solari: beneficia della domanda dei data center per l'IA. Il 21/12 Vistra ha confermato un contratto ventennale con Amazon per tutta la produzione nucleare di Beaver Valley (Pennsylvania, 1.872 MW dal 1/1/2027), valutato circa 20 miliardi di dollari da Scenari Economici (stima, non confermata nelle fonti che ho letto); si aggiunge uno studio per 12 mini-reattori X-energy accanto alla centrale, senza ancora budget, prezzo della corrente né data.",
-   "catalizzatori": "Avvio del contratto il 1/1/2027; altri accordi con grandi società cloud; prezzi dell'elettricità nella rete PJM, che secondo Scenari Economici ha toccato prezzi massimi per carenza di potenza.",
-   "perche_ora": "Il 21/12 Vistra sale del 6,46% a 148,90 $ (Yahoo): +19,9% in un mese, ma ancora 17,4% sotto il massimo annuo (180,18 $). Dopo un rialzo di questa misura l'idea è da approfondire sulle condizioni del contratto (prezzo, margini), non da rincorrere.",
-   "rischi": "Prezzo e margini del contratto non pubblicati nelle fonti che ho letto; titolo già +20% in un mese; regolazione e prezzi dell'energia; combustibile HALEU per i nuovi reattori; non ho verificato multipli né target recenti.",
-   "link": "https://finance.yahoo.com/quote/VST",
-   "fonte": "Scenari Economici (21/12); ZeroHedge (21/12); Yahoo Finance",
-   "url": "https://scenarieconomici.it/nucleare-reale-oggi-promesse-domani-amazon-si-prende-tutta-beaver-valley-per-20-anni-e-ipoteca-12-mini-reattori/",
-   "data": "2026-12-21",
-   "orizzonte": "12 mesi",
-   "link_sito": "Yahoo Finance",
-   "prezzo_rif": "147,99 $ (Yahoo Finance, 28/12/2026)"
+   "prezzo_rif": "62,80 € (Yahoo Finance, 29/12/2026)"
   },
   {
    "categoria": "azione",
@@ -478,7 +443,37 @@
    "fonte": "Milano Finanza; Teleborsa; StockAnalysis (23/10)",
    "url": "https://www.milanofinanza.it/news/borsa-commento-di-chiusura-202612281836015216",
    "data": "2026-12-28",
-   "prezzo_rif": "6,02 € (Yahoo Finance, 28/12/2026)"
+   "prezzo_rif": "6,00 € (Yahoo Finance, 29/12/2026)"
+  },
+  {
+   "categoria": "azione",
+   "mercato": "Italia",
+   "nome": "Moncler",
+   "ticker": "MONC.MI",
+   "direzione": "interessante",
+   "tesi": "Piumini e abbigliamento di lusso (Moncler e Stone Island). Il titolo perde circa il 35% nel 2026 e chiude a 35,68 € il 22/12 (massimo annuo 59,34 € il 26/2; 18/12 il minimo dal 2022 a 34,56 €). Liquidità netta 1,11 miliardi € a fine giugno. Il target medio Bloomberg (50,20 €, 28 analisti: 17 buy, 9 hold, 2 sell) è un parere, non una valutazione. Da approfondire.",
+   "perche_ora": "Nome nuovo: il 22-23/12 Milano Finanza e Money.it riportano tagli dei target (Barclays 56→52 €, Jefferies 46→37 € hold) per l'inverno mite; il 29/12 è tra i titoli con più potenziale secondo il consenso (+39,8%).",
+   "rischi": "Inverno mite e domanda debole in Cina e Stati Uniti; Barclays stima ricavi del quarto trimestre −6% a cambi costanti (Europa −10%); Asia circa il 52% dei ricavi del marchio; i target degli analisti divergono (Morgan Stanley 35 €, JP Morgan 60-65 €).",
+   "orizzonte": "12-24 mesi",
+   "fonte": "Milano Finanza; Money.it",
+   "url": "https://www.milanofinanza.it/news/l-inverno-mite-puo-frenare-moncler-202612221922274864",
+   "data": "2026-12-22",
+   "prezzo_rif": "35,92 € (Yahoo Finance, 29/12/2026)"
+  },
+  {
+   "categoria": "azione",
+   "mercato": "Italia",
+   "nome": "Technoprobe",
+   "ticker": "TPRO.MI",
+   "direzione": "interessante",
+   "tesi": "Schede di test per chip, esposta a IA e data center (38% dei ricavi 2025, contro il 14% del 2023). Il 21/12 avvia un riacquisto di azioni proprie fino al 2% del capitale (tetto 250 milioni €) e chiude a 20,38 € (+1,09%), circa 47% sotto i massimi di giugno. Intermonte avvia la copertura con outperform e target 24,8 €; il consenso Bloomberg è 35,81 € e Equita ha buy a 44 €: pareri, non valutazioni. Da approfondire.",
+   "perche_ora": "Nome nuovo: il 21/12 buyback e nuova copertura; il 29/12 il consenso Bloomberg lo indica come il titolo del Ftse Mib con più potenziale (+77,7%), ma il titolo è molto volatile.",
+   "rischi": "Dipendenza dagli investimenti in IA (rischio citato da Intermonte); i target divergono molto (24,8 € contro 35,81 € e 44 €); legge USA sui chip e tensioni con la Cina; oscillazioni forti (−40% nel secondo semestre).",
+   "orizzonte": "12-24 mesi",
+   "fonte": "Milano Finanza",
+   "url": "https://www.milanofinanza.it/news/technoprobe-parte-il-buyback-intermonte-avvia-la-copertura-dell-azione-con-outperform-202612211155434744",
+   "data": "2026-12-21",
+   "prezzo_rif": "20,12 € (Yahoo Finance, 29/12/2026)"
   },
   {
    "categoria": "azione",
@@ -493,7 +488,7 @@
    "fonte": "Teleborsa; StockAnalysis (27/11)",
    "url": "https://www.borsaitaliana.it/borsa/notizie/teleborsa/commenti/listini-usa-restano-deboli-con-rischi-escalation-177_2026-12-28_TLB.html?lang=it",
    "data": "2026-12-28",
-   "prezzo_rif": "213,21 $ (Yahoo Finance, 28/12/2026)"
+   "prezzo_rif": "215,13 $ (Yahoo Finance, 29/12/2026)"
   },
   {
    "categoria": "etf",
@@ -508,7 +503,7 @@
    "fonte": "ZeroHedge (21/12); Teleborsa (21/12); Yahoo Finance",
    "url": "https://www.teleborsa.it/News/2026/12/21/s-p-500-analisti-ottimisti-su-2027-il-60percent-dei-giudizi-e-buy-blackrock-e-microsoft-tra-preferiti-265.html",
    "data": "2026-12-21",
-   "prezzo_rif": "114,22 € (Yahoo Finance, 28/12/2026)"
+   "prezzo_rif": "114,23 € (Yahoo Finance, 29/12/2026)"
   },
   {
    "categoria": "etf",
@@ -526,7 +521,7 @@
    "isin": "IE00B8FHGS14",
    "link": "https://www.justetf.com/en/etf-profile.html?isin=IE00B8FHGS14",
    "link_sito": "justETF",
-   "prezzo_rif": "75,61 € (Yahoo Finance, 28/12/2026)"
+   "prezzo_rif": "75,87 € (Yahoo Finance, 29/12/2026)"
   },
   {
    "categoria": "obbligazioni",
@@ -541,7 +536,7 @@
    "fonte": "ZeroHedge (21/12); Teleborsa (21/12)",
    "url": "https://www.zerohedge.com/markets/stocks-and-yields-climb-quiet-holiday-trade-attention-turns-pce-newsquawk-us-market-wrap",
    "data": "2026-12-21",
-   "prezzo_rif": "140,57 € (Yahoo Finance, 28/12/2026)"
+   "prezzo_rif": "140,61 € (Yahoo Finance, 29/12/2026)"
   },
   {
    "categoria": "materia prima",
@@ -573,7 +568,7 @@
    "data": "2026-12-28",
    "sottovalutazione": "Parere di terzi: obiettivo medio 256,14 $ (MarketBeat, 15/12), circa +59% su 161,10 $. Non è una misura di valutazione.",
    "catalizzatori": "Conti e adozione dei prodotti di IA.",
-   "prezzo_rif": "156,03 $ (Yahoo Finance, 28/12/2026)"
+   "prezzo_rif": "156,29 $ (Yahoo Finance, 29/12/2026)"
   },
   {
    "categoria": "azione",
@@ -585,7 +580,7 @@
    "perche_ora": "Nome nuovo. Titolo circa 32% sotto il picco di gennaio.",
    "rischi": "Il credito al consumo soffre se l'economia rallenta e i tassi restano alti; segnali di stress sul credito high yield (spread CCC 1.135 punti base a novembre, fonte secondaria).",
    "orizzonte": "18-36 mesi",
-   "prezzo_rif": "171,33 $ (Yahoo Finance, 28/12/2026)",
+   "prezzo_rif": "169,58 $ (Yahoo Finance, 29/12/2026)",
    "fonte": "Insider Monkey (lista promozionale)",
    "url": "https://www.insidermonkey.com/news/10-best-large-cap-undervalued-stocks-to-buy-now-1878005/?singlepage=1",
    "data": "2026-12-14",
@@ -598,14 +593,14 @@
    "nome": "LVMH (Francia)",
    "ticker": "MC.PA",
    "direzione": "opportunità rischiosa",
-   "tesi": "Lusso. Terzo trimestre: ricavi 18,5 miliardi € (+1% organico), moda e pelletteria −5%. Capitalizzazione 179 miliardi €. Da approfondire: idea indebolita.",
-   "perche_ora": "Il 21/12 LVMH sale dello 0,48% a 369,80 € (Yahoo): è 43,3% sotto il massimo annuo. Lo stesso giorno Kering svaluta di 1,2 miliardi la quota del 30% in Valentino (−75% in tre anni; Scenari Economici): segnale di debolezza per tutto il lusso, soprattutto in Giappone e Asia-Pacifico (dati Valentino 2025). Sconto = distanza dal massimo, non valutazione.",
+   "tesi": "Lusso. Terzo trimestre: ricavi 18,5 miliardi € (+1% organico), moda e pelletteria −5%. Nel 2026 il titolo perde il 43% (Scenari Economici, 25/12) e a metà dicembre Inditex lo supera per capitalizzazione (180,7 contro 179,2 miliardi €, dato attribuito a Fortune Italia). Da approfondire: idea indebolita.",
+   "perche_ora": "Il 25/12 Scenari Economici riporta il taglio del target di Barclays da 470 a 410 € (giudizio mantenere): il settore resta sotto pressione (Stoxx Europe Luxury 10 −27% nel 2026). Sconto = distanza dal massimo, non valutazione.",
    "rischi": "Domanda cinese debole e tagli dei giudizi nel lusso.",
    "orizzonte": "18-36 mesi",
-   "prezzo_rif": "375,50 € (Yahoo Finance, 28/12/2026)",
-   "fonte": "Scenari Economici (21/12); Yahoo Finance",
-   "url": "https://scenarieconomici.it/kering-taglia-del-75-il-valore-di-valentino-maxi-svalutazione-da-12-miliardi-e-crisi-nera-per-il-lusso-italiano/",
-   "data": "2026-12-21"
+   "prezzo_rif": "372,30 € (Yahoo Finance, 29/12/2026)",
+   "fonte": "Scenari Economici",
+   "url": "https://scenarieconomici.it/il-grande-crollo-del-lusso-europeo-il-2026-cancella-350-miliardi-in-borsa-e-zara-supera-lvmh/",
+   "data": "2026-12-25"
   },
   {
    "categoria": "azione",
@@ -622,7 +617,7 @@
    "data": "2026-12-28",
    "sottovalutazione": "Misura: distanza dal massimo annuo (27,2%). Parere di terzi: UBS obiettivo 1.800 € (tagliato da 2.400), circa +44% su 1.254 €; ha ridotto l'utile per azione 2028 del 25% a 70,14 €. Non è una misura di valutazione.",
    "catalizzatori": "Decisione di Trump sul testo; risposta cinese; conti del quarto trimestre e ordini 2027 (date non verificate).",
-   "prezzo_rif": "1298,00 € (Yahoo Finance, 28/12/2026)"
+   "prezzo_rif": "1297,20 € (Yahoo Finance, 29/12/2026)"
   },
   {
    "categoria": "azione",
@@ -641,7 +636,7 @@
    "catalizzatori": "Obiettivi 2027 a febbraio.",
    "link": "https://finance.yahoo.com/quote/ADYEN.AS",
    "link_sito": "Yahoo Finance",
-   "prezzo_rif": "849,40 € (Yahoo Finance, 28/12/2026)"
+   "prezzo_rif": "856,70 € (Yahoo Finance, 29/12/2026)"
   },
   {
    "categoria": "azione",
@@ -653,7 +648,7 @@
    "perche_ora": "Nome nuovo. Circa 31% sotto il massimo annuo (Yahoo).",
    "rischi": "Prezzi in calo negli USA (Ozempic −10/15%, Wegovy −30/35% annuo secondo la società), concorrenza.",
    "orizzonte": "18-36 mesi",
-   "prezzo_rif": "283,25 DKK (Yahoo Finance, 28/12/2026)",
+   "prezzo_rif": "282,05 DKK (Yahoo Finance, 29/12/2026)",
    "fonte": "SEC (relazione Novo Nordisk)",
    "url": "https://www.sec.gov/Archives/edgar/data/0000353278/000162828026069805/caq32026.htm",
    "data": "2026-11-04"
@@ -673,7 +668,7 @@
    "data": "2026-12-21",
    "sottovalutazione": "Parere di terzi: target medio 17,29 € su 11 broker (10 Buy/Outperform, 1 Neutral; range 15-19), circa +31% su 13,225 € (chiusura 17/12). Non è una misura di valutazione.",
    "catalizzatori": "Avvio del contratto US Navy, nuovi ordini di navi da crociera e difesa, guidance 2026 (EBITDA 715-725 milioni).",
-   "prezzo_rif": "14,36 € (Yahoo Finance, 28/12/2026)"
+   "prezzo_rif": "14,34 € (Yahoo Finance, 29/12/2026)"
   },
   {
    "categoria": "azione",
@@ -681,16 +676,16 @@
    "nome": "STMicroelectronics",
    "ticker": "STMMI (Milano)",
    "direzione": "opportunità rischiosa",
-   "tesi": "Semiconduttori per auto e industria, ora anche ottica per il cloud. Terzo trimestre: ricavi 3,76 miliardi $ (+17,9%); il 16/12 annuncia ST Lumiere e un contratto con Amazon Web Services. Il 18/12 è sotto osservazione dopo i conti Micron. Da approfondire.",
-   "perche_ora": "Il 22/12 STMicroelectronics cede il 3,79% a 41,78 € (dashboard; Milano Finanza −2,3% al mattino) con i chip dopo il voto del Congresso USA. È 39,8% sotto il massimo annuo (69,35 €) e +4,4% in un mese.",
+   "tesi": "Semiconduttori per auto e industria, ora anche ottica per il cloud. Terzo trimestre: ricavi 3,76 miliardi $ (+17,9%); il 16/12 annuncia ST Lumiere e un contratto con Amazon Web Services. Nel 2026 rende l'88% (rendimento totale) ma è oltre il 33% sotto il picco del secondo semestre. Da approfondire.",
+   "perche_ora": "Il 29/12 è in evidenza nella pre-apertura di Milano Finanza e il consenso Bloomberg indica un potenziale del 35,2% (17 buy, 7 hold, 1 sell): parere di terzi, non valutazione. Il comparto chip è sotto pressione per la legge USA.",
    "rischi": "Ciclo dei chip, tempi di produzione a Tours, tensioni USA-Cina, controlli sull'export.",
    "orizzonte": "18-36 mesi",
-   "fonte": "Dashboard (Yahoo Finance); Milano Finanza (22/12)",
-   "url": "https://www.milanofinanza.it/news/borse-oggi-diretta-22-dicembre-2026-chiusura-apertura-europee-borsa-milano-ftse-mib-piazza-affari-202612220750354252",
-   "data": "2026-12-22",
+   "fonte": "Milano Finanza",
+   "url": "https://www.milanofinanza.it/news/le-5-azioni-del-ftse-mib-che-possono-crescere-di-piu-nel-2027-secondo-gli-analisti-rendimenti-attesi-202612291049215791",
+   "data": "2026-12-29",
    "sottovalutazione": "Distanza dal massimo annuo: circa 43% sotto il massimo secondo la valutazione del 17/12 (non riverificata oggi). Non è una misura di valutazione.",
    "catalizzatori": "Domanda dei data center, commesse AWS, ripresa dell'auto.",
-   "prezzo_rif": "42,02 € (Yahoo Finance, 28/12/2026)"
+   "prezzo_rif": "42,12 € (Yahoo Finance, 29/12/2026)"
   },
   {
    "categoria": "azione",
@@ -707,7 +702,7 @@
    "data": "2026-12-22",
    "sottovalutazione": "Misura: distanza dal massimo annuo (33,3%), non valutazione. Non ho verificato multipli né obiettivi di prezzo.",
    "catalizzatori": "Firma o veto di Trump; chiarimenti del Dipartimento del Commercio sul software; conti del quarto trimestre (guidance ricavi 1,695-1,725 miliardi).",
-   "prezzo_rif": "278,42 $ (Yahoo Finance, 28/12/2026)"
+   "prezzo_rif": "279,02 $ (Yahoo Finance, 29/12/2026)"
   },
   {
    "categoria": "azione",
@@ -715,16 +710,16 @@
    "nome": "Brunello Cucinelli",
    "ticker": "BC.MI",
    "direzione": "opportunità rischiosa",
-   "tesi": "Moda di lusso. Capitalizzazione 4,76 miliardi € (StockAnalysis, copia del 20/12). Titolo a 70,00 € il 18/12 contro un massimo a 52 settimane di 102,40 €, circa 32% sotto. Il 28/12 sale dell'1,65% (Milano Finanza). Da approfondire.",
-   "sottovalutazione": "Sconto = distanza dal massimo annuo (−32%). Parere di terzi: obiettivo medio 98,18 € su 22 analisti, consenso «Buy» (StockAnalysis, 20/12); il 23/12 Jefferies ha tagliato il target da 88 a 75 € (Milano Finanza). Non è una valutazione.",
+   "tesi": "Moda di lusso. Capitalizzazione 4,76 miliardi € (StockAnalysis, copia del 20/12). Nel 2026 il titolo perde circa il 26% in rendimento totale (Milano Finanza, 29/12), −28% nel prezzo (Scenari Economici, 25/12). Da approfondire.",
+   "sottovalutazione": "Sconto = distanza dal massimo annuo (circa −32% il 28/12). Parere di terzi: potenziale 38,5% da consenso Bloomberg (29/12); il 23/12 Jefferies ha tagliato il target da 88 a 75 € (Milano Finanza). Non è una valutazione.",
    "catalizzatori": "Conti 2026 il 22/2/2027; guidance 2026 alzata a circa +12% a cambi costanti il 15/10 (Reuters).",
-   "perche_ora": "Nome nuovo: sconto ampio sul massimo mentre il titolo è tra i migliori del Ftse Mib il 28/12.",
+   "perche_ora": "Il 29/12 il consenso Bloomberg indica un potenziale del 38,5% (15 buy, 7 hold, 0 sell); Banca Akros conferma il target di 100 € e si attende ricavi +10% nel 2027. Sconto = distanza dal massimo, non valutazione.",
    "rischi": "Domanda di lusso, taglio del target di Jefferies, possibile attacco informatico segnalato il 16/12 (WSJ, non verificato).",
    "orizzonte": "18-36 mesi",
-   "fonte": "StockAnalysis; Milano Finanza; Reuters",
-   "url": "https://www.milanofinanza.it/news/borsa-commento-di-chiusura-202612281836015216",
-   "data": "2026-12-28",
-   "prezzo_rif": "72,64 € (Yahoo Finance, 28/12/2026)"
+   "fonte": "Milano Finanza; StockAnalysis; Scenari Economici",
+   "url": "https://www.milanofinanza.it/news/le-5-azioni-del-ftse-mib-che-possono-crescere-di-piu-nel-2027-secondo-gli-analisti-rendimenti-attesi-202612291049215791",
+   "data": "2026-12-29",
+   "prezzo_rif": "71,64 € (Yahoo Finance, 29/12/2026)"
   },
   {
    "categoria": "azione",
@@ -741,32 +736,66 @@
    "fonte": "StockAnalysis (12/12); Teleborsa",
    "url": "https://stockanalysis.com/news/lulu-q3-fy2026-earnings-footwear-exit/",
    "data": "2026-12-11",
-   "prezzo_rif": "99,08 $ (Yahoo Finance, 28/12/2026)"
+   "prezzo_rif": "97,78 $ (Yahoo Finance, 29/12/2026)"
   }
  ],
  "limiti": [
-  "Chiusure USA del 28/12 da AP/Yahoo e Chronicle (prezzi delle 16:08 ET, rivedibili), confrontate con la dashboard: S&P 500, Nasdaq Composite, Dow, Nasdaq 100, VIX, Treasury 10 anni. Non verificati: livello di chiusura del Ftse Mib, Brent di chiusura ufficiale (Teleborsa ore 20:24 è un dato intraday dei future), Tesla e Apple senza notizia societaria, Pce sulla fonte primaria (BEA), probabilità Fed (fonti divergenti).",
-  "Capitalizzazioni: Brunello Cucinelli 4,76 miliardi € (StockAnalysis, copia 20/12); Lululemon 10,33 miliardi $ (copia 12/12); Chevron 414,5 miliardi $ (copia 30/11); Snam 20,0 miliardi € (copia 25/10). Distanze dai massimi calcolate da me su prezzi e massimi della stessa pagina.",
-  "Non verificati: capitalizzazione di ASML, Cadence e LVMH in questo aggiornamento (ben oltre 1 miliardo, deduzione); Morgan Stanley non trovato."
+  "Dashboard del 29/12 (S&P 500 7.393,4, VIX 15,6, media 200 giorni 7.399) non confrontata con una chiusura esterna: il testo di AP e Yahoo non è stato letto (solo titolo). Non verificati: Nasdaq, Dow, VIX e Treasury di chiusura, Ftse Mib del 29/12, Brent di chiusura (Milano Finanza 88,62 $ contro ZeroHedge circa 91 $, entrambi di pre-apertura), asta a 7 anni (solo titolo), probabilità Fed (85-90% a seconda della fonte), cause dei cali di Nvidia, Micron e Broadcom (fonte secondaria Stocktwits, solo titolo).",
+  "Capitalizzazioni: Brunello Cucinelli 4,76 miliardi € (StockAnalysis, copia 20/12); le altre come nella valutazione precedente. Moncler e Technoprobe sono idee normali: capitalizzazione non verificata."
  ],
  "fonti": [
   {
-   "nome": "AP via Yahoo Finance; The Company Chronicle",
-   "url": "https://thecompanychronicle.com/story/stocks-close-chip-index-rises-cuba-china-curbs-december-28-2026",
-   "data": "2026-12-28"
+   "nome": "AP (titolo); dashboard",
+   "url": "https://www.local10.com/business/2026/12/29/stocks-close-lower-on-wall-street-as-another-pullback-in-big-tech-shares-weighs-on-market/",
+   "data": "2026-12-29"
   },
   {
-   "nome": "ZeroHedge; CTOL; Kalshi",
+   "nome": "ZeroHedge",
+   "url": "https://www.zerohedge.com/markets/futures-slip-global-bond-rout-sends-10y-yield-510-ahead-years-final-coupon-auction",
+   "data": "2026-12-29"
+  },
+  {
+   "nome": "ZeroHedge",
    "url": "https://www.zerohedge.com/markets/key-events-holiday-shortened-week-fed-minutes-china-pmis-and-183-billion-treasury-supply",
    "data": "2026-12-28"
   },
   {
-   "nome": "ZeroHedge; The Company Chronicle",
-   "url": "https://www.zerohedge.com/markets/here-comes-chinese-chip-flood-pentagon-takes-chinese-memory-giant-cxmt-its-military",
-   "data": "2026-12-28"
+   "nome": "Milano Finanza; ZeroHedge",
+   "url": "https://www.milanofinanza.it/news/borse-oggi-diretta-29-dicembre-2026-chiusura-apertura-europee-borsa-milano-ftse-mib-piazza-affari-202612290800009705",
+   "data": "2026-12-29"
   },
   {
-   "nome": "Teleborsa; Yahoo Finance",
+   "nome": "Milano Finanza",
+   "url": "https://www.milanofinanza.it/news/le-5-azioni-del-ftse-mib-che-possono-crescere-di-piu-nel-2027-secondo-gli-analisti-rendimenti-attesi-202612291049215791",
+   "data": "2026-12-29"
+  },
+  {
+   "nome": "Scenari Economici",
+   "url": "https://scenarieconomici.it/il-grande-crollo-del-lusso-europeo-il-2026-cancella-350-miliardi-in-borsa-e-zara-supera-lvmh/",
+   "data": "2026-12-25"
+  },
+  {
+   "nome": "Stocktwits",
+   "url": "https://stocktwits.com/news-articles/markets/equity/nvda-mu-sndk-apld-china-pushback-us-chip-bill-gpu-rentals/cNdhEGzRa4d",
+   "data": "2026-12-29"
+  },
+  {
+   "nome": "Scenari Economici",
+   "url": "https://scenarieconomici.it/sp-boccia-il-debito-di-nvidia-quanto-pesa-lo-scandalo-jensen-huang-e-perche-il-titolo-regge-lurto/",
+   "data": "2026-12-23"
+  },
+  {
+   "nome": "ZeroHedge",
+   "url": "https://www.zerohedge.com/markets/terrible-7-year-auction-closes-out-2026-biggest-tail-3-years-lowest-foreign-demand-since-2021",
+   "data": "2026-12-29"
+  },
+  {
+   "nome": "Scenari Economici; Milano Finanza; SoldiOnline",
+   "url": "https://scenarieconomici.it/la-bce-colpisce-ancora-tassi-al-275-nel-canto-del-cigno-di-lagarde-famiglie-e-imprese-pagano-il-conto-del-petrolio/",
+   "data": "2026-12-18"
+  },
+  {
+   "nome": "Teleborsa",
    "url": "https://www.borsaitaliana.it/borsa/notizie/teleborsa/finanza/petrolio-si-raffredda-nonostante-lo-spettro-cuba-si-accentua-il-divario-sul-gas-183_2026-12-28_TLB.html?lang=it",
    "data": "2026-12-28"
   },
@@ -776,59 +805,19 @@
    "data": "2026-12-28"
   },
   {
-   "nome": "investingLive; Oppenheimer; Stocktwits",
-   "url": "https://investinglive.com/stocks/goldman-sees-s-p-500-at-8-700-by-end-2027-as-defensive-rally-hinges-on-earnings-not-p-es/",
-   "data": "2026-12-15"
-  },
-  {
-   "nome": "Yahoo Finance / AP",
-   "url": "https://finance.yahoo.com/markets/world-indices/articles/major-us-stock-indexes-fared-214251417.html",
-   "data": "2026-12-28"
-  },
-  {
-   "nome": "ZeroHedge",
-   "url": "https://www.zerohedge.com/markets/futures-slide-dollar-jumps-trump-bombs-cuba-and-waves-through-china-chip-curbs",
-   "data": "2026-12-28"
-  },
-  {
-   "nome": "Teleborsa",
-   "url": "https://www.borsaitaliana.it/borsa/notizie/teleborsa/commenti/listini-usa-restano-deboli-con-rischi-escalation-177_2026-12-28_TLB.html?lang=it",
-   "data": "2026-12-28"
-  },
-  {
-   "nome": "Scenari Economici",
-   "url": "https://scenarieconomici.it/la-trappola-dellinflazione-usa-pce-core-al-34-la-fed-pronta-a-rialzare-i-tassi-e-leuro-trema/",
-   "data": "2026-12-24"
-  },
-  {
-   "nome": "CME Group",
-   "url": "https://www.cmegroup.com/insights/economic-research/2026/could-equities-shakeout-widen-remarkably-narrow-credit-spreads.html",
-   "data": "2026-12-01"
-  },
-  {
-   "nome": "Stocktwits; investingLive",
-   "url": "https://stocktwits.com/news-articles/markets/equity/ed-yardeni-pe-bear-market-hiding-sandp500-wall-street-earnings-growth-halving-2027/cN5Uw9aRaGY",
-   "data": "2026-12-15"
-  },
-  {
-   "nome": "Milano Finanza; Scenari Economici",
-   "url": "https://scenarieconomici.it/la-trappola-del-cambio-nel-2026-piazza-affari-e-londra-battono-wall-street-solo-sulla-carta-ma-in-dollari-il-conto-e-amaro/",
-   "data": "2026-12-26"
+   "nome": "Milano Finanza; Money.it",
+   "url": "https://www.milanofinanza.it/news/l-inverno-mite-puo-frenare-moncler-202612221922274864",
+   "data": "2026-12-22"
   },
   {
    "nome": "Milano Finanza",
-   "url": "https://www.milanofinanza.it/news/borse-oggi-diretta-28-dicembre-2026-chiusura-apertura-europee-borsa-milano-ftse-mib-piazza-affari-202612280816069464",
-   "data": "2026-12-28"
-  },
-  {
-   "nome": "Scenari Economici; Milano Finanza; SoldiOnline",
-   "url": "https://scenarieconomici.it/la-bce-colpisce-ancora-tassi-al-275-nel-canto-del-cigno-di-lagarde-famiglie-e-imprese-pagano-il-conto-del-petrolio/",
-   "data": "2026-12-18"
-  },
-  {
-   "nome": "Scenari Economici (21/12); ZeroHedge (21/12); Yahoo Finance",
-   "url": "https://scenarieconomici.it/nucleare-reale-oggi-promesse-domani-amazon-si-prende-tutta-beaver-valley-per-20-anni-e-ipoteca-12-mini-reattori/",
+   "url": "https://www.milanofinanza.it/news/technoprobe-parte-il-buyback-intermonte-avvia-la-copertura-dell-azione-con-outperform-202612211155434744",
    "data": "2026-12-21"
+  },
+  {
+   "nome": "Teleborsa; StockAnalysis (27/11)",
+   "url": "https://www.borsaitaliana.it/borsa/notizie/teleborsa/commenti/listini-usa-restano-deboli-con-rischi-escalation-177_2026-12-28_TLB.html?lang=it",
+   "data": "2026-12-28"
   },
   {
    "nome": "ZeroHedge (21/12); Teleborsa (21/12); Yahoo Finance",
@@ -851,11 +840,6 @@
    "data": "2026-12-14"
   },
   {
-   "nome": "Scenari Economici (21/12); Yahoo Finance",
-   "url": "https://scenarieconomici.it/kering-taglia-del-75-il-valore-di-valentino-maxi-svalutazione-da-12-miliardi-e-crisi-nera-per-il-lusso-italiano/",
-   "data": "2026-12-21"
-  },
-  {
    "nome": "Investing.com; StockAnalysis",
    "url": "https://www.investing.com/news/transcripts/earnings-call-transcript-adyen-q3-2026-revenue-rises-23-as-growth-stays-steady-93CH-4977541",
    "data": "2026-12-11"
@@ -871,11 +855,6 @@
    "data": "2026-12-21"
   },
   {
-   "nome": "Dashboard (Yahoo Finance); Milano Finanza (22/12)",
-   "url": "https://www.milanofinanza.it/news/borse-oggi-diretta-22-dicembre-2026-chiusura-apertura-europee-borsa-milano-ftse-mib-piazza-affari-202612220750354252",
-   "data": "2026-12-22"
-  },
-  {
    "nome": "AIStockWire (22/12); Unusual Whales (22/12); Kalkine (26/10 risultati)",
    "url": "https://aistockwire.com/blog/cadence-cdns-synopsys-snps-stock-worst-day-chip-export-bill-december-2026",
    "data": "2026-12-22"
@@ -887,123 +866,123 @@
   }
  ],
  "report": {
-  "precedente_titolo": "24 dicembre sera",
+  "precedente_titolo": "28 dicembre sera",
   "precedente": [
-   "24/12 sera, rischio moderato: indice 52 (48 il 22/12), quota 30-40%.",
-   "Quadro: S&P 500 a 7.431 (+0,71%) sopra la media a 200 giorni, Pce core 3,4%, rialzo Fed di gennaio prezzato all'83-85%.",
-   "Soglie osservate: seconda chiusura sopra 7.391, sopra 7.427 (neckline), legge sui chip da firmare o vetare entro 1-2 gennaio, Fed del 27/1.",
-   "Da allora: seconda chiusura sopra la media (7.418,97 contro 7.395), ma senza il superamento di 7.427; Trump ha lasciato diventare legge il testo sui chip senza firma; raid USA su Cuba."
+   "28/12 sera, rischio moderato: indice 54 (52 il 24/12), quota in azioni 30-40%.",
+   "Quadro: S&P 500 a 7.418,97 (−0,16%), seconda chiusura sopra la media a 200 giorni (7.395); Treasury a 10 anni al 5,04%; rialzo Fed di gennaio prezzato fino a circa 90%.",
+   "Soglie osservate: sopra 7.427 (neckline) per la conferma, sotto 7.395 per l'indebolimento; Nvidia sotto 119 $ o Micron sotto 740 $; Treasury sopra 5,25%.",
+   "Da allora: S&P 500 a 7.393,4, sotto la media (7.399); Micron sotto 740 $ (712,35 $); Treasury verso 5,10% in pre-apertura; indice invariato a 54."
   ],
   "cambiato": [
-   "S&P 500 −0,16% a 7.418,97 il 28/12 (Nasdaq Composite −0,38%, Dow −0,11%).",
-   "Raid USA su un cantiere navale dell'Avana: future in calo in mattinata, VIX a 15,43 (+4,1%).",
-   "Legge sull'export di chip IA verso la Cina in vigore dal 2/1 senza firma; il Pentagono toglie CXMT dalla lista militare, Micron −1,8%.",
-   "Ftse Mib +0,40%, spread 107,48; petrolio in calo (Brent 87,9 $)."
+   "S&P 500 −0,34% a 7.393,4 il 29/12 (dashboard); titolo AP: Wall Street in calo per le grandi tecnologiche.",
+   "Treasury a 10 anni fino al 5,10% in pre-apertura (chiusura del 28/12 circa 5,02%); asta a 7 anni debole secondo il titolo di ZeroHedge.",
+   "Chip in calo: Micron −4,54% (712,35 $), Broadcom −1,52%, Nvidia −1,23%.",
+   "Soglia S&P «sotto 7.395» e Micron «sotto 740 $» raggiunte; nuove soglie 6.893 e 665 $."
   ],
   "situazione": [
-   "Indice di rischio 54, «nella media», quota in azioni 30% (prudente e bilanciato), 40% (dinamico e reattivo). Fragilità 46, stress 48.",
-   "Il mercato digerisce Cuba senza shock su petrolio, oro o obbligazioni (Chronicle): il 10 anni è al 5,04%.",
-   "Il vero nodo della settimana sono i verbali Fed del 30/12 (rialzo di gennaio prezzato fino a circa 90%) e la prima seduta dopo il 2/1 per i chip.",
-   "Valutazioni: P/E forward 16,5-16,7 (Yardeni, FactSet) contro 22,8 del picco di ottobre 2025; obiettivi 2027 a 8.550-8.700."
+   "Indice di rischio 54, «moderato», quota in azioni 30% (prudente e bilanciato) e 40% (dinamico e reattivo). Fragilità 45, stress 47.",
+   "Il rimbalzo di dicembre perde la media a 200 giorni dopo due sedute sopra: non è annullato (minimo di chiusura 6.893) ma non è confermato.",
+   "I rendimenti in salita (Treasury a 10 anni al 5,10% in pre-apertura) e i verbali Fed del 30/12 sono il nodo della settimana, insieme alla legge sui chip dal 2/1.",
+   "In Italia il consenso Bloomberg segnala il maggior potenziale 2027 su Technoprobe, Prysmian, Moncler, Cucinelli e Stm, ma sono pareri e le chiusure del 29/12 non sono state lette."
   ],
   "temi": [
    {
     "titolo": "S&P 500",
-    "testo": "7.418,97 (−0,16%), 0,3% sopra la media a 200 giorni (7.395) e 5,1% sotto il massimo. Seconda chiusura sopra la media; manca il superamento di 7.427.",
-    "segno": "neutro",
+    "testo": "7.393,4 (−0,34%), 0,1% sotto la media a 200 giorni (7.399) e 5,4% sotto il massimo. Persa la media dopo due chiusure sopra.",
+    "segno": "più rischio",
     "grafico": "spx",
-    "fonte": "Yahoo Finance / AP",
-    "url": "https://finance.yahoo.com/markets/world-indices/articles/major-us-stock-indexes-fared-214251417.html",
-    "data": "2026-12-28"
+    "fonte": "AP (titolo); dashboard",
+    "url": "https://www.local10.com/business/2026/12/29/stocks-close-lower-on-wall-street-as-another-pullback-in-big-tech-shares-weighs-on-market/",
+    "data": "2026-12-29"
    },
    {
     "titolo": "Nasdaq 100",
-    "testo": "27.924,64 (−0,28%). La tecnologia è tra i settori più deboli (informatica −0,54%, telecomunicazioni −0,63% a fine sera); ASML +2,72% in controtendenza.",
-    "segno": "neutro",
+    "testo": "Le grandi tecnologiche pesano ancora sull'indice (titolo AP del 29/12); il livello di chiusura del Nasdaq 100 non è stato letto.",
+    "segno": "più rischio",
     "grafico": "ndx",
-    "fonte": "The Company Chronicle; Teleborsa",
-    "url": "https://thecompanychronicle.com/story/stocks-close-chip-index-rises-cuba-china-curbs-december-28-2026",
-    "data": "2026-12-28"
+    "fonte": "AP (titolo)",
+    "url": "https://www.local10.com/business/2026/12/29/stocks-close-lower-on-wall-street-as-another-pullback-in-big-tech-shares-weighs-on-market/",
+    "data": "2026-12-29"
    },
    {
     "titolo": "Ampiezza del mercato",
-    "testo": "Il 60% dei titoli S&P 500 è sopra la media a 200 giorni (59% il 24/12). Il Russell 2000 cede lo 0,34%.",
+    "testo": "Il 59% dei titoli S&P 500 è sopra la media a 200 giorni (60% il 28/12).",
     "segno": "neutro",
     "grafico": "ampiezza",
-    "fonte": "Dashboard; Yahoo Finance",
-    "url": "https://finance.yahoo.com/markets/world-indices/articles/major-us-stock-indexes-fared-214251417.html",
-    "data": "2026-12-28"
+    "fonte": "Dashboard",
+    "url": "https://www.local10.com/business/2026/12/29/stocks-close-lower-on-wall-street-as-another-pullback-in-big-tech-shares-weighs-on-market/",
+    "data": "2026-12-29"
    },
    {
     "titolo": "VIX (volatilità)",
-    "testo": "VIX a 15,43 (+0,61, +4,1%); il Chronicle scrive circa 15,6 nelle quotazioni tardive. Resta sotto 17.",
+    "testo": "VIX a 15,6 (dashboard), sotto 17. Il dato di chiusura esterno non è stato letto.",
     "segno": "neutro",
     "grafico": "vix",
-    "fonte": "Yahoo Finance; The Company Chronicle",
-    "url": "https://thecompanychronicle.com/story/stocks-close-chip-index-rises-cuba-china-curbs-december-28-2026",
-    "data": "2026-12-28"
+    "fonte": "Dashboard",
+    "url": "https://www.local10.com/business/2026/12/29/stocks-close-lower-on-wall-street-as-another-pullback-in-big-tech-shares-weighs-on-market/",
+    "data": "2026-12-29"
    },
    {
     "titolo": "Credito",
-    "testo": "Spread high yield a 3,53% (dashboard). Il dato esterno più recente trovato (CME, 19/11) è 3,44%: coerente, ma datato.",
+    "testo": "Spread high yield come da dashboard; la serie Baa risulta ferma da tre giorni e non c'è un confronto esterno nuovo.",
     "segno": "neutro",
     "grafico": "credito",
-    "fonte": "CME Group",
-    "url": "https://www.cmegroup.com/insights/economic-research/2026/could-equities-shakeout-widen-remarkably-narrow-credit-spreads.html",
-    "data": "2026-12-01"
+    "fonte": "Dashboard",
+    "url": "https://www.local10.com/business/2026/12/29/stocks-close-lower-on-wall-street-as-another-pullback-in-big-tech-shares-weighs-on-market/",
+    "data": "2026-12-29"
    },
    {
     "titolo": "Settori",
-    "testo": "Il 28/12 l'energia è l'unico settore positivo dell'S&P 500; deboli telecomunicazioni, informatica e consumo ciclico (Teleborsa, a fine sera). Chevron +1,33% e UnitedHealth +1,39% tra i migliori del Dow.",
+    "testo": "Il dettaglio dei settori del 29/12 non è stato letto; titoli del giorno: chip in calo (Micron −4,54%, Broadcom −1,52%, Nvidia −1,23%).",
     "segno": "neutro",
     "grafico": "settori",
-    "fonte": "Teleborsa",
-    "url": "https://www.borsaitaliana.it/borsa/notizie/teleborsa/commenti/listini-usa-restano-deboli-con-rischi-escalation-177_2026-12-28_TLB.html?lang=it",
-    "data": "2026-12-28"
+    "fonte": "Dashboard",
+    "url": "https://www.local10.com/business/2026/12/29/stocks-close-lower-on-wall-street-as-another-pullback-in-big-tech-shares-weighs-on-market/",
+    "data": "2026-12-29"
    },
    {
     "titolo": "Tassi e banche centrali",
-    "testo": "Fed a 4,00-4,25% dopo il rialzo di dicembre; il mercato prezza circa 85-90% di un altro rialzo il 27/1. Pce core 3,4%. Verbali il 30/12.",
+    "testo": "Fed a 4,00-4,25% dopo il rialzo di dicembre; per il 27/1 rialzo prezzato circa 85-90%. Treasury a 10 anni fino a 5,10% in pre-apertura. Verbali il 30/12.",
     "segno": "più rischio",
-    "fonte": "ZeroHedge; Scenari Economici",
-    "url": "https://www.zerohedge.com/markets/key-events-holiday-shortened-week-fed-minutes-china-pmis-and-183-billion-treasury-supply",
-    "data": "2026-12-28"
+    "fonte": "ZeroHedge",
+    "url": "https://www.zerohedge.com/markets/futures-slip-global-bond-rout-sends-10y-yield-510-ahead-years-final-coupon-auction",
+    "data": "2026-12-29"
    },
    {
     "titolo": "Utili delle società",
-    "testo": "Consenso utili 2027: +16,8% per Yardeni, +11% per Goldman. Il P/E forward è 16,5-16,7, molto sotto il picco di ottobre 2025.",
-    "segno": "meno rischio",
-    "fonte": "Stocktwits; investingLive",
-    "url": "https://stocktwits.com/news-articles/markets/equity/ed-yardeni-pe-bear-market-hiding-sandp500-wall-street-earnings-growth-halving-2027/cN5Uw9aRaGY",
-    "data": "2026-12-15"
+    "testo": "Nessun dato nuovo oggi; il consenso Bloomberg sul Ftse Mib vede il maggior potenziale 2027 in Technoprobe, Prysmian, Moncler, Cucinelli e Stm (pareri, non previsioni).",
+    "segno": "neutro",
+    "fonte": "Milano Finanza",
+    "url": "https://www.milanofinanza.it/news/le-5-azioni-del-ftse-mib-che-possono-crescere-di-piu-nel-2027-secondo-gli-analisti-rendimenti-attesi-202612291049215791",
+    "data": "2026-12-29"
    },
    {
     "titolo": "Petrolio e oro",
-    "testo": "Brent 87,9 $ (−0,3%), Wti verso 80 $ (−1,2%); oro a circa 3.606 $ (−1,1%). Nessuno shock da Cuba su petrolio e oro (Chronicle).",
+    "testo": "Brent 88,62 $ (Milano Finanza) o circa 91 $ (ZeroHedge) in pre-apertura; WTI circa 80-81 $; oro circa 3.602 $. Dati non di chiusura.",
     "segno": "neutro",
-    "fonte": "Teleborsa; Yahoo Finance",
-    "url": "https://www.borsaitaliana.it/borsa/notizie/teleborsa/finanza/petrolio-si-raffredda-nonostante-lo-spettro-cuba-si-accentua-il-divario-sul-gas-183_2026-12-28_TLB.html?lang=it",
-    "data": "2026-12-28"
+    "fonte": "Milano Finanza; ZeroHedge",
+    "url": "https://www.milanofinanza.it/news/borse-oggi-diretta-29-dicembre-2026-chiusura-apertura-europee-borsa-milano-ftse-mib-piazza-affari-202612290800009705",
+    "data": "2026-12-29"
    },
    {
     "titolo": "Italia",
-    "testo": "Ftse Mib +0,40%; spread Btp-Bund 107,48; Intesa raccoglie il 21,67% di adesioni all'opas su Mps (Milano Finanza). Livello in punti non trovato.",
-    "segno": "meno rischio",
+    "testo": "Ftse Mib 51.396 il 28/12 (+0,4%); chiusura del 29/12 non trovata. Spread BTP-Bund 107,48 nel riquadro di Milano Finanza (data non indicata).",
+    "segno": "neutro",
     "fonte": "Milano Finanza",
-    "url": "https://www.milanofinanza.it/news/borsa-commento-di-chiusura-202612281836015216",
-    "data": "2026-12-28"
+    "url": "https://www.milanofinanza.it/news/borse-oggi-diretta-29-dicembre-2026-chiusura-apertura-europee-borsa-milano-ftse-mib-piazza-affari-202612290800009705",
+    "data": "2026-12-29"
    },
    {
     "titolo": "Valute",
-    "testo": "Dollaro in rialzo: EUR/USD a circa 1,068, USD/JPY a circa 162,5. L'euro ha perso circa l'8,7% sul dollaro nel 2026: in dollari il Ftse Mib è solo a +3,0% contro +12,8% in euro (Scenari Economici, dati 24/12).",
+    "testo": "EUR/USD a 1,066 in pre-apertura (Milano Finanza); nel 2026 l'euro perde l'8,68% sul dollaro (da 1,1728 a 1,0710, Scenari Economici).",
     "segno": "neutro",
     "fonte": "Milano Finanza; Scenari Economici",
-    "url": "https://scenarieconomici.it/la-trappola-del-cambio-nel-2026-piazza-affari-e-londra-battono-wall-street-solo-sulla-carta-ma-in-dollari-il-conto-e-amaro/",
-    "data": "2026-12-26"
+    "url": "https://www.milanofinanza.it/news/borse-oggi-diretta-29-dicembre-2026-chiusura-apertura-europee-borsa-milano-ftse-mib-piazza-affari-202612290800009705",
+    "data": "2026-12-29"
    },
    {
     "titolo": "Calendario",
-    "testo": "30/12 verbali Fed; 1/1 Wall Street chiusa; 2/1 legge sui chip in vigore; 27/1 Fed; 4/2 Bce.",
+    "testo": "30/12 verbali Fed; 31/12 Borsa Italiana chiusa e Wall Street chiude in anticipo; 1/1 mercati chiusi; 2/1 legge sui chip in vigore; 27/1 Fed; 4/2 Bce.",
     "segno": "neutro",
     "scadenze": [
      {
@@ -1012,14 +991,19 @@
       "perche": "Mostrano quanto la Fed è decisa a rialzare ancora nel 2027."
      },
      {
+      "data": "2026-12-31",
+      "cosa": "Borsa Italiana chiusa; Wall Street chiude in anticipo",
+      "perche": "Scambi ridotti a fine anno (calendario ZeroHedge)."
+     },
+     {
       "data": "2027-01-01",
-      "cosa": "Wall Street chiusa per Capodanno",
+      "cosa": "Mercati chiusi per Capodanno",
       "perche": "Volumi bassi e movimenti poco significativi nella settimana."
      },
      {
       "data": "2027-01-02",
       "cosa": "Entrata in vigore della legge sull'export di chip IA verso la Cina",
-      "perche": "La reazione dei mercati arriva lunedì 4 gennaio (ZeroHedge)."
+      "perche": "La reazione dei mercati arriva lunedì 4 gennaio."
      },
      {
       "data": "2027-01-27",
@@ -1032,1048 +1016,2090 @@
       "perche": "I tassi sono attesi fermi."
      },
      {
+      "data": "2027-02-18",
+      "cosa": "Conti del quarto trimestre di Moncler",
+      "perche": "Barclays stima ricavi del gruppo a 1,19 miliardi € (−6% a cambi costanti)."
+     },
+     {
       "data": "2027-02-22",
       "cosa": "Conti 2026 di Brunello Cucinelli",
-      "perche": "Test della guidance alzata a circa +12% e dello sconto dal massimo."
+      "perche": "Verifica la guidance e le attese di ricavi +10% per il 2027."
      }
     ]
    }
   ],
-  "nota": "Rotazione idee: nuove Snam, Chevron (normali), Brunello Cucinelli, Lululemon (rischiose, al posto di Kering e Adobe); riscritte Prysmian, Eni, Leonardo, Microsoft, Salesforce, ASML; tolte Poste Italiane e Siemens Energy per dati non aggiornati. Limiti: capitalizzazioni e prezzi di Snam (23/10), Chevron (27/11) e Lululemon (11/12) sono copie vecchie di StockAnalysis; Milano Finanza e Scenari Economici hanno meno di 4 voci per limiti di lettura."
+  "nota": "Rotazione idee: nuove Moncler e Technoprobe (normali); riscritte Prysmian, Brunello Cucinelli, STMicroelectronics, LVMH; tolte Microsoft e Vistra per dati non aggiornati. OPPORTUNITÀ RISCHIOSE: non sono riuscito a sostituire 2 nomi con nomi nuovi con capitalizzazione ≥1 miliardo e sconto verificati (regola del 21/11 non rispettata per questo aggiornamento): restano ferme Salesforce, Capital One, ASML, Adyen, Novo Nordisk, Fincantieri, Cadence, Lululemon. Limiti: chiusure del 29/12 di Nasdaq, Dow, VIX, Treasury e Ftse Mib non lette (fonti bloccate o solo titolo); Scenari Economici senza articoli del 28-29/12 (ultimi 23-26/12, arretrati); capitalizzazione di Moncler e Technoprobe non verificata (non sono opportunità rischiose)."
  },
  "titoli_giorno": {
   "metodo": "Tra i 30 titoli più pesanti dell'S&P 500 conta chi ha spostato di più l'indice nell'ultima seduta (peso × variazione del giorno), con un bonus se è stato scambiato molto più del solito: di solito c'è una notizia.",
-  "pesi_al": "24-Dec-2026",
+  "pesi_al": "28-Dec-2026",
   "titoli": [
    {
-    "nome": "Apple Inc",
-    "ticker": "AAPL",
-    "peso": 7.85,
-    "prezzo": 343.76,
-    "data": "2026-12-28",
-    "g1": -0.55,
-    "vol_rel": 0.53,
-    "contributo": -0.043,
+    "nome": "Nvidia Corp",
+    "ticker": "NVDA",
+    "peso": 5.35,
+    "prezzo": 140.11,
+    "data": "2026-12-29",
+    "g1": -1.23,
+    "vol_rel": 0.52,
+    "contributo": -0.066,
     "serie": [
      [
-      "2025-12-29",
-      273.76
-     ],
-     [
       "2025-12-30",
-      273.08
+      187.54
      ],
      [
       "2025-12-31",
-      271.86
+      186.5
      ],
      [
       "2026-01-02",
-      271.01
+      188.85
      ],
      [
       "2026-01-05",
-      267.26
+      188.12
      ],
      [
       "2026-01-06",
-      262.36
+      187.24
      ],
      [
       "2026-01-07",
-      260.33
+      189.11
      ],
      [
       "2026-01-08",
-      259.04
+      185.04
      ],
      [
       "2026-01-09",
-      259.37
+      184.86
      ],
      [
       "2026-01-12",
-      260.25
+      184.94
      ],
      [
       "2026-01-13",
-      261.05
+      185.81
      ],
      [
       "2026-01-14",
-      259.96
+      183.14
      ],
      [
       "2026-01-15",
-      258.21
+      187.05
      ],
      [
       "2026-01-16",
-      255.53
+      186.23
      ],
      [
       "2026-01-20",
-      246.7
+      178.07
      ],
      [
       "2026-01-21",
-      247.65
+      183.32
      ],
      [
       "2026-01-22",
-      248.35
+      184.84
      ],
      [
       "2026-01-23",
-      248.04
+      187.67
      ],
      [
       "2026-01-26",
-      255.41
+      186.47
      ],
      [
       "2026-01-27",
-      258.27
+      188.52
      ],
      [
       "2026-01-28",
-      256.44
+      191.52
      ],
      [
       "2026-01-29",
-      258.28
+      192.51
      ],
      [
       "2026-01-30",
-      259.48
+      191.13
      ],
      [
       "2026-02-02",
-      270.01
+      185.61
      ],
      [
       "2026-02-03",
-      269.48
+      180.34
      ],
      [
       "2026-02-04",
-      276.49
+      174.19
      ],
      [
       "2026-02-05",
-      275.91
+      171.88
      ],
      [
       "2026-02-06",
-      278.12
+      185.41
      ],
      [
       "2026-02-09",
-      274.62
+      190.04
      ],
      [
       "2026-02-10",
-      273.68
+      188.54
      ],
      [
       "2026-02-11",
-      275.5
+      190.05
      ],
      [
       "2026-02-12",
-      261.73
+      186.94
      ],
      [
       "2026-02-13",
-      255.78
+      182.81
      ],
      [
       "2026-02-17",
-      263.88
+      184.97
      ],
      [
       "2026-02-18",
-      264.35
+      187.98
      ],
      [
       "2026-02-19",
-      260.58
+      187.9
      ],
      [
       "2026-02-20",
-      264.58
+      189.82
      ],
      [
       "2026-02-23",
-      266.18
+      191.55
      ],
      [
       "2026-02-24",
-      272.14
+      192.85
      ],
      [
       "2026-02-25",
-      274.23
+      195.56
      ],
      [
       "2026-02-26",
-      272.95
+      184.89
      ],
      [
       "2026-02-27",
-      264.18
+      177.19
      ],
      [
       "2026-03-02",
-      264.72
+      182.48
      ],
      [
       "2026-03-03",
-      263.75
+      180.05
      ],
      [
       "2026-03-04",
-      262.52
+      183.04
      ],
      [
       "2026-03-05",
-      260.29
+      183.34
      ],
      [
       "2026-03-06",
-      257.46
+      177.82
      ],
      [
       "2026-03-09",
-      259.88
+      182.65
      ],
      [
       "2026-03-10",
-      260.83
+      184.77
      ],
      [
       "2026-03-11",
-      260.81
+      186.03
      ],
      [
       "2026-03-12",
-      255.76
+      183.14
      ],
      [
       "2026-03-13",
-      250.12
+      180.25
      ],
      [
       "2026-03-16",
-      252.82
+      183.22
      ],
      [
       "2026-03-17",
-      254.23
+      181.93
      ],
      [
       "2026-03-18",
-      249.94
+      180.4
      ],
      [
       "2026-03-19",
-      248.96
+      178.56
      ],
      [
       "2026-03-20",
-      247.99
+      172.7
      ],
      [
       "2026-03-23",
-      251.49
+      175.64
      ],
      [
       "2026-03-24",
-      251.64
+      175.2
      ],
      [
       "2026-03-25",
-      252.62
+      178.68
      ],
      [
       "2026-03-26",
-      252.89
+      171.24
      ],
      [
       "2026-03-27",
-      248.8
+      167.52
      ],
      [
       "2026-03-30",
-      246.63
+      165.17
      ],
      [
       "2026-03-31",
-      253.79
+      174.4
      ],
      [
       "2026-04-01",
-      255.63
+      175.75
      ],
      [
       "2026-04-02",
-      255.92
+      177.39
      ],
      [
       "2026-04-06",
-      258.86
+      177.64
      ],
      [
       "2026-04-07",
-      253.5
+      178.1
      ],
      [
       "2026-04-08",
-      258.9
+      182.08
      ],
      [
       "2026-04-09",
-      260.49
+      183.91
      ],
      [
       "2026-04-10",
-      260.48
+      188.63
      ],
      [
       "2026-04-13",
-      259.2
+      189.31
      ],
      [
       "2026-04-14",
-      258.83
+      196.51
      ],
      [
       "2026-04-15",
-      266.43
+      198.87
      ],
      [
       "2026-04-16",
-      263.4
+      198.35
      ],
      [
       "2026-04-17",
-      270.23
+      201.68
      ],
      [
       "2026-04-20",
-      273.05
+      202.06
      ],
      [
       "2026-04-21",
-      266.17
+      199.88
      ],
      [
       "2026-04-22",
-      273.17
+      202.5
      ],
      [
       "2026-04-23",
-      273.43
+      199.64
      ],
      [
       "2026-04-24",
-      271.06
+      208.27
      ],
      [
       "2026-04-27",
-      267.61
+      216.61
      ],
      [
       "2026-04-28",
-      270.71
+      213.17
      ],
      [
       "2026-04-29",
-      270.17
+      209.25
      ],
      [
       "2026-04-30",
-      271.35
+      199.57
      ],
      [
       "2026-05-01",
-      280.14
+      198.45
      ],
      [
       "2026-05-04",
-      276.83
+      198.48
      ],
      [
       "2026-05-05",
-      284.18
+      196.5
      ],
      [
       "2026-05-06",
-      287.51
+      207.83
      ],
      [
       "2026-05-07",
-      287.44
+      211.5
      ],
      [
       "2026-05-08",
-      293.32
+      215.2
      ],
      [
       "2026-05-11",
-      292.68
+      219.44
      ],
      [
       "2026-05-12",
-      294.8
+      220.78
      ],
      [
       "2026-05-13",
-      298.87
+      225.83
      ],
      [
       "2026-05-14",
-      298.21
+      235.74
      ],
      [
       "2026-05-15",
-      300.23
+      225.32
      ],
      [
       "2026-05-18",
-      297.84
+      222.32
      ],
      [
       "2026-05-19",
-      298.97
+      220.61
      ],
      [
       "2026-05-20",
-      302.25
+      223.47
      ],
      [
       "2026-05-21",
-      304.99
+      219.51
      ],
      [
       "2026-05-22",
-      308.82
+      215.33
      ],
      [
       "2026-05-26",
-      308.33
+      214.86
      ],
      [
       "2026-05-27",
-      310.85
+      212.6
      ],
      [
       "2026-05-28",
-      312.51
+      214.25
      ],
      [
       "2026-05-29",
-      312.06
+      211.14
      ],
      [
       "2026-06-01",
-      306.31
+      224.36
      ],
      [
       "2026-06-02",
-      315.2
+      222.82
      ],
      [
       "2026-06-03",
-      310.26
+      214.75
      ],
      [
       "2026-06-04",
-      311.23
+      218.66
      ],
      [
       "2026-06-05",
-      307.34
+      205.1
      ],
      [
       "2026-06-08",
-      301.54
+      208.64
      ],
      [
       "2026-06-09",
-      290.55
+      208.19
      ],
      [
       "2026-06-10",
-      291.58
+      200.42
      ],
      [
       "2026-06-11",
-      295.63
+      204.87
      ],
      [
       "2026-06-12",
-      291.13
+      205.19
      ],
      [
       "2026-06-15",
-      296.42
+      212.45
      ],
      [
       "2026-06-16",
-      299.24
+      207.41
      ],
      [
       "2026-06-17",
-      295.95
+      204.65
      ],
      [
       "2026-06-18",
-      298.01
+      210.69
      ],
      [
       "2026-06-22",
-      297.01
+      208.65
      ],
      [
       "2026-06-23",
-      294.3
+      200.04
      ],
      [
       "2026-06-24",
-      293.08
+      199.0
      ],
      [
       "2026-06-25",
-      275.15
+      195.74
      ],
      [
       "2026-06-26",
-      283.78
+      192.53
      ],
      [
       "2026-06-29",
-      281.74
+      194.97
      ],
      [
       "2026-06-30",
-      289.36
+      200.09
      ],
      [
       "2026-07-01",
-      294.38
+      197.58
      ],
      [
       "2026-07-02",
-      308.63
+      194.83
      ],
      [
       "2026-07-06",
-      312.66
+      195.55
      ],
      [
       "2026-07-07",
-      310.66
+      196.93
      ],
      [
       "2026-07-08",
-      313.39
+      204.12
      ],
      [
       "2026-07-09",
-      316.22
+      202.78
      ],
      [
       "2026-07-10",
-      315.32
+      210.96
      ],
      [
       "2026-07-13",
-      317.31
+      203.53
      ],
      [
       "2026-07-14",
-      314.86
+      211.8
      ],
      [
       "2026-07-15",
-      327.5
+      212.5
      ],
      [
       "2026-07-16",
-      333.26
+      207.4
      ],
      [
       "2026-07-17",
-      333.74
+      202.81
      ],
      [
       "2026-07-20",
-      326.59
+      203.28
      ],
      [
       "2026-07-21",
-      327.74
+      207.29
      ],
      [
       "2026-07-22",
-      325.89
+      212.06
      ],
      [
       "2026-07-23",
-      321.66
+      208.76
      ],
      [
       "2026-07-24",
-      333.02
+      206.84
      ],
      [
       "2026-07-27",
-      336.91
+      196.51
      ],
      [
       "2026-07-28",
-      340.08
+      197.01
      ],
      [
       "2026-07-29",
-      338.19
+      190.01
      ],
      [
       "2026-07-30",
-      333.43
+      195.04
      ],
      [
       "2026-07-31",
-      308.91
+      200.75
      ],
      [
       "2026-08-03",
-      303.42
+      206.64
      ],
      [
       "2026-08-04",
-      309.38
+      211.94
      ],
      [
       "2026-08-05",
-      311.0
+      219.22
      ],
      [
       "2026-08-06",
-      312.41
+      218.99
      ],
      [
       "2026-08-07",
-      313.33
+      223.96
      ],
      [
       "2026-08-10",
-      308.26
+      217.55
      ],
      [
       "2026-08-11",
-      304.91
+      217.5
      ],
      [
       "2026-08-12",
-      302.25
+      224.09
      ],
      [
       "2026-08-13",
-      305.26
+      225.3
      ],
      [
       "2026-08-14",
-      305.93
+      225.16
      ],
      [
       "2026-08-17",
-      305.59
+      225.01
      ],
      [
       "2026-08-18",
-      310.03
+      219.74
      ],
      [
       "2026-08-19",
-      316.83
+      217.56
      ],
      [
       "2026-08-20",
-      311.3
+      216.85
      ],
      [
       "2026-08-21",
-      309.35
+      214.72
      ],
      [
       "2026-08-24",
-      310.34
+      208.48
      ],
      [
       "2026-08-25",
-      309.9
+      213.05
      ],
      [
       "2026-08-26",
-      313.45
+      209.66
      ],
      [
       "2026-08-27",
-      314.58
+      227.98
      ],
      [
       "2026-08-28",
-      319.7
+      217.55
      ],
      [
       "2026-08-31",
-      316.85
+      220.78
      ],
      [
       "2026-09-01",
-      325.13
+      217.44
      ],
      [
       "2026-09-02",
-      324.96
+      224.41
      ],
      [
       "2026-09-03",
-      328.21
+      228.45
      ],
      [
       "2026-09-04",
-      319.97
+      230.36
      ],
      [
       "2026-09-08",
-      316.22
+      225.73
      ],
      [
       "2026-09-09",
-      315.34
+      223.67
      ],
      [
       "2026-09-10",
-      326.57
+      218.36
      ],
      [
       "2026-09-11",
-      332.27
+      218.29
      ],
      [
       "2026-09-14",
-      333.08
+      210.96
      ],
      [
       "2026-09-15",
-      331.34
+      212.17
      ],
      [
       "2026-09-16",
-      332.41
+      213.9
      ],
      [
       "2026-09-17",
-      337.0
+      219.34
      ],
      [
       "2026-09-18",
-      336.13
+      222.27
      ],
      [
       "2026-09-21",
-      338.98
+      227.38
      ],
      [
       "2026-09-22",
-      339.75
+      228.87
      ],
      [
       "2026-09-23",
-      337.02
+      225.51
      ],
      [
       "2026-09-24",
-      335.92
+      224.58
      ],
      [
       "2026-09-25",
-      341.07
+      225.07
      ],
      [
       "2026-09-28",
-      338.4
+      228.86
      ],
      [
       "2026-09-29",
-      329.4
+      227.21
      ],
      [
       "2026-09-30",
-      333.02
+      228.38
      ],
      [
       "2026-10-01",
-      330.32
+      230.86
      ],
      [
       "2026-10-02",
-      333.69
+      233.95
      ],
      [
       "2026-10-05",
-      332.89
+      238.9
      ],
      [
       "2026-10-06",
-      333.63
+      239.24
      ],
      [
       "2026-10-07",
-      336.67
+      237.47
      ],
      [
       "2026-10-08",
-      340.42
+      230.48
      ],
      [
       "2026-10-09",
-      336.64
+      229.28
      ],
      [
       "2026-10-12",
-      340.97
+      226.32
      ],
      [
       "2026-10-13",
-      341.27
+      228.52
      ],
      [
       "2026-10-14",
-      342.96
+      221.3
      ],
      [
       "2026-10-15",
-      342.0
+      217.23
      ],
      [
       "2026-10-16",
-      343.46
+      214.13
      ],
      [
       "2026-10-19",
-      342.94
+      217.09
      ],
      [
       "2026-10-20",
-      339.5
+      216.47
      ],
      [
       "2026-10-21",
-      343.99
+      221.97
      ],
      [
       "2026-10-22",
-      348.22
+      212.21
      ],
      [
       "2026-10-23",
-      347.73
+      210.96
      ],
      [
       "2026-10-26",
-      343.91
+      216.0
      ],
      [
       "2026-10-27",
-      347.1
+      217.94
      ],
      [
       "2026-10-28",
-      343.83
+      215.38
      ],
      [
       "2026-10-29",
-      348.91
+      213.66
      ],
      [
       "2026-10-30",
-      344.63
+      204.64
      ],
      [
       "2026-11-02",
-      338.32
+      202.06
      ],
      [
       "2026-11-03",
-      331.9
+      206.69
      ],
      [
       "2026-11-04",
-      349.51
+      200.13
      ],
      [
       "2026-11-05",
-      344.17
+      181.6
      ],
      [
       "2026-11-06",
-      342.37
+      186.64
      ],
      [
       "2026-11-09",
-      350.69
+      178.67
      ],
      [
       "2026-11-10",
-      348.51
+      168.89
      ],
      [
       "2026-11-11",
-      355.63
+      173.73
      ],
      [
       "2026-11-12",
-      354.88
+      166.19
      ],
      [
       "2026-11-13",
-      356.27
+      162.85
      ],
      [
       "2026-11-16",
-      352.78
+      156.14
      ],
      [
       "2026-11-17",
-      351.91
+      155.46
      ],
      [
       "2026-11-18",
-      352.45
+      150.96
      ],
      [
       "2026-11-19",
-      349.21
+      145.98
      ],
      [
       "2026-11-20",
-      342.56
+      125.53
      ],
      [
       "2026-11-23",
-      349.08
+      165.05
      ],
      [
       "2026-11-24",
-      354.07
+      155.38
      ],
      [
       "2026-11-25",
-      355.58
+      149.3
      ],
      [
       "2026-11-27",
-      358.54
+      150.49
      ],
      [
       "2026-11-30",
-      354.0
+      152.55
      ],
      [
       "2026-12-01",
-      351.19
+      156.67
      ],
      [
       "2026-12-02",
-      350.95
+      151.72
      ],
      [
       "2026-12-03",
-      346.85
+      150.57
      ],
      [
       "2026-12-04",
-      345.87
+      138.81
      ],
      [
       "2026-12-07",
-      349.46
+      130.87
      ],
      [
       "2026-12-08",
-      354.05
+      129.86
      ],
      [
       "2026-12-09",
-      352.27
+      132.82
      ],
      [
       "2026-12-10",
-      341.43
+      125.57
      ],
      [
       "2026-12-11",
-      338.65
+      127.53
      ],
      [
       "2026-12-14",
-      332.67
+      123.62
      ],
      [
       "2026-12-15",
-      327.68
+      119.22
      ],
      [
       "2026-12-16",
-      326.57
+      123.28
      ],
      [
       "2026-12-17",
-      328.73
+      137.77
      ],
      [
       "2026-12-18",
-      337.76
+      141.22
      ],
      [
       "2026-12-21",
-      342.01
+      141.44
      ],
      [
       "2026-12-22",
-      341.54
+      134.93
      ],
      [
       "2026-12-23",
-      342.43
+      140.81
      ],
      [
       "2026-12-24",
-      345.67
+      141.83
      ],
      [
       "2026-12-28",
-      343.76
+      141.85
+     ],
+     [
+      "2026-12-29",
+      140.11
      ]
     ],
-    "perche": "Il titolo più pesante dell'indice perde circa 0,6% (dashboard −0,55%) in una seduta in cui le grandi tecnologiche pesano sull'indice.",
-    "cosa_fa": "Produce iPhone, Mac e servizi digitali.",
+    "perche": "Nvidia perde l'1,23% il 29/12 con volumi sotto la norma (0,52) dopo il taglio del rating da parte di S&P il 22/12 e le notizie sulla legge USA sui chip.",
+    "cosa_fa": "Produce chip per l'intelligenza artificiale e data center.",
     "situazione": [
-     "Dashboard: 343,76 $, −0,55% il 28/12, volume relativo 0,53 (scambi sotto la norma).",
-     "Il Chronicle scrive che Apple e Microsoft «hanno perso circa lo 0,6% ciascuna» (chiusura 28/12).",
-     "ZeroHedge riferisce che in mattinata Apple saliva di circa l'1% dopo la mossa del Pentagono su CXMT; a fine seduta il segno era negativo.",
-     "Dalla dashboard: −4,1% dal massimo a un anno."
+     "Dashboard: 140,11 $, −1,23% il 29/12, volume relativo 0,52.",
+     "Il 22/12 S&P Global Ratings ha tagliato il rating da AA ad AA- con outlook negativo, per governance e controlli interni (Scenari Economici).",
+     "Titolo 41,4% sotto il massimo di un anno.",
+     "Un titolo secondario (Stocktwits) parla di una possibile risposta cinese alla legge USA sull'export di chip."
     ],
-    "commento": "AP (Yahoo) dice che diverse grandi tecnologiche sono scese e hanno pesato sull'indice. Per Apple non ho trovato una notizia societaria specifica del 28/12: il calo di circa mezzo punto è in linea con il comparto e con scambi sottili, quindi la causa specifica è non verificata. Contribuisce solo −0,04 punti all'indice. Da guardare: la reazione del comparto chip lunedì 4 gennaio, quando la legge sull'export sarà in vigore da due giorni.",
+    "commento": "Il calo è modesto e con volumi bassi: la causa specifica del 29/12 non è verificata. Contribuisce solo −0,07 punti all'S&P 500. Da guardare: il minimo di chiusura del 15/12 (119,22 $) e la prima seduta del 4/1 dopo l'entrata in vigore della legge. Limite: fonti secondarie, testi non letti.",
     "fonti": [
      {
-      "nome": "The Company Chronicle (chiusura 28/12)",
-      "url": "https://thecompanychronicle.com/story/stocks-close-chip-index-rises-cuba-china-curbs-december-28-2026",
-      "data": "2026-12-28"
+      "nome": "Scenari Economici",
+      "url": "https://scenarieconomici.it/sp-boccia-il-debito-di-nvidia-quanto-pesa-lo-scandalo-jensen-huang-e-perche-il-titolo-regge-lurto/",
+      "data": "2026-12-23"
+     },
+     {
+      "nome": "Stocktwits (titolo)",
+      "url": "https://stocktwits.com/news-articles/markets/equity/nvda-mu-sndk-apld-china-pushback-us-chip-bill-gpu-rentals/cNdhEGzRa4d",
+      "data": "2026-12-29"
+     }
+    ]
+   },
+   {
+    "nome": "Micron Technology Inc",
+    "ticker": "MU",
+    "peso": 1.32,
+    "prezzo": 712.35,
+    "data": "2026-12-29",
+    "g1": -4.54,
+    "vol_rel": 0.76,
+    "contributo": -0.06,
+    "serie": [
+     [
+      "2025-12-30",
+      292.63
+     ],
+     [
+      "2025-12-31",
+      285.41
+     ],
+     [
+      "2026-01-02",
+      315.42
+     ],
+     [
+      "2026-01-05",
+      312.15
+     ],
+     [
+      "2026-01-06",
+      343.43
+     ],
+     [
+      "2026-01-07",
+      339.55
+     ],
+     [
+      "2026-01-08",
+      327.02
+     ],
+     [
+      "2026-01-09",
+      345.09
+     ],
+     [
+      "2026-01-12",
+      345.87
+     ],
+     [
+      "2026-01-13",
+      338.13
+     ],
+     [
+      "2026-01-14",
+      333.35
+     ],
+     [
+      "2026-01-15",
+      336.63
+     ],
+     [
+      "2026-01-16",
+      362.75
+     ],
+     [
+      "2026-01-20",
+      365.0
+     ],
+     [
+      "2026-01-21",
+      389.11
+     ],
+     [
+      "2026-01-22",
+      397.58
+     ],
+     [
+      "2026-01-23",
+      399.65
+     ],
+     [
+      "2026-01-26",
+      389.09
+     ],
+     [
+      "2026-01-27",
+      410.24
+     ],
+     [
+      "2026-01-28",
+      435.28
+     ],
+     [
+      "2026-01-29",
+      435.79
+     ],
+     [
+      "2026-01-30",
+      414.88
+     ],
+     [
+      "2026-02-02",
+      437.8
+     ],
+     [
+      "2026-02-03",
+      419.44
+     ],
+     [
+      "2026-02-04",
+      379.4
+     ],
+     [
+      "2026-02-05",
+      382.89
+     ],
+     [
+      "2026-02-06",
+      394.69
+     ],
+     [
+      "2026-02-09",
+      383.5
+     ],
+     [
+      "2026-02-10",
+      373.25
+     ],
+     [
+      "2026-02-11",
+      410.34
+     ],
+     [
+      "2026-02-12",
+      413.97
+     ],
+     [
+      "2026-02-13",
+      411.66
+     ],
+     [
+      "2026-02-17",
+      399.78
+     ],
+     [
+      "2026-02-18",
+      420.95
+     ],
+     [
+      "2026-02-19",
+      417.35
+     ],
+     [
+      "2026-02-20",
+      428.17
+     ],
+     [
+      "2026-02-23",
+      420.97
+     ],
+     [
+      "2026-02-24",
+      418.01
+     ],
+     [
+      "2026-02-25",
+      429.0
+     ],
+     [
+      "2026-02-26",
+      415.56
+     ],
+     [
+      "2026-02-27",
+      412.37
+     ],
+     [
+      "2026-03-02",
+      412.67
+     ],
+     [
+      "2026-03-03",
+      379.68
+     ],
+     [
+      "2026-03-04",
+      400.77
+     ],
+     [
+      "2026-03-05",
+      397.05
+     ],
+     [
+      "2026-03-06",
+      370.3
+     ],
+     [
+      "2026-03-09",
+      389.32
+     ],
+     [
+      "2026-03-10",
+      403.11
+     ],
+     [
+      "2026-03-11",
+      418.69
+     ],
+     [
+      "2026-03-12",
+      405.35
+     ],
+     [
+      "2026-03-13",
+      426.13
+     ],
+     [
+      "2026-03-16",
+      441.8
+     ],
+     [
+      "2026-03-17",
+      461.69
+     ],
+     [
+      "2026-03-18",
+      461.73
+     ],
+     [
+      "2026-03-19",
+      444.27
+     ],
+     [
+      "2026-03-20",
+      422.9
+     ],
+     [
+      "2026-03-23",
+      404.35
+     ],
+     [
+      "2026-03-24",
+      395.53
+     ],
+     [
+      "2026-03-25",
+      382.09
+     ],
+     [
+      "2026-03-26",
+      355.46
+     ],
+     [
+      "2026-03-27",
+      357.22
+     ],
+     [
+      "2026-03-30",
+      321.8
+     ],
+     [
+      "2026-03-31",
+      337.84
+     ],
+     [
+      "2026-04-01",
+      367.85
+     ],
+     [
+      "2026-04-02",
+      366.24
+     ],
+     [
+      "2026-04-06",
+      377.76
+     ],
+     [
+      "2026-04-07",
+      377.58
+     ],
+     [
+      "2026-04-08",
+      406.73
+     ],
+     [
+      "2026-04-09",
+      421.51
+     ],
+     [
+      "2026-04-10",
+      420.59
+     ],
+     [
+      "2026-04-13",
+      426.56
+     ],
+     [
+      "2026-04-14",
+      465.66
+     ],
+     [
+      "2026-04-15",
+      456.23
+     ],
+     [
+      "2026-04-16",
+      457.23
+     ],
+     [
+      "2026-04-17",
+      455.07
+     ],
+     [
+      "2026-04-20",
+      448.42
+     ],
+     [
+      "2026-04-21",
+      449.38
+     ],
+     [
+      "2026-04-22",
+      487.48
+     ],
+     [
+      "2026-04-23",
+      481.72
+     ],
+     [
+      "2026-04-24",
+      496.72
+     ],
+     [
+      "2026-04-27",
+      524.56
+     ],
+     [
+      "2026-04-28",
+      504.29
+     ],
+     [
+      "2026-04-29",
+      518.46
+     ],
+     [
+      "2026-04-30",
+      517.16
+     ],
+     [
+      "2026-05-01",
+      542.21
+     ],
+     [
+      "2026-05-04",
+      576.45
+     ],
+     [
+      "2026-05-05",
+      640.2
+     ],
+     [
+      "2026-05-06",
+      666.59
+     ],
+     [
+      "2026-05-07",
+      646.63
+     ],
+     [
+      "2026-05-08",
+      746.81
+     ],
+     [
+      "2026-05-11",
+      795.33
+     ],
+     [
+      "2026-05-12",
+      766.58
+     ],
+     [
+      "2026-05-13",
+      803.63
+     ],
+     [
+      "2026-05-14",
+      776.01
+     ],
+     [
+      "2026-05-15",
+      724.66
+     ],
+     [
+      "2026-05-18",
+      681.54
+     ],
+     [
+      "2026-05-19",
+      698.74
+     ],
+     [
+      "2026-05-20",
+      731.99
+     ],
+     [
+      "2026-05-21",
+      762.1
+     ],
+     [
+      "2026-05-22",
+      751.0
+     ],
+     [
+      "2026-05-26",
+      895.88
+     ],
+     [
+      "2026-05-27",
+      928.41
+     ],
+     [
+      "2026-05-28",
+      923.52
+     ],
+     [
+      "2026-05-29",
+      971.0
+     ],
+     [
+      "2026-06-01",
+      1035.5
+     ],
+     [
+      "2026-06-02",
+      1064.1
+     ],
+     [
+      "2026-06-03",
+      1079.57
+     ],
+     [
+      "2026-06-04",
+      996.0
+     ],
+     [
+      "2026-06-05",
+      864.01
+     ],
+     [
+      "2026-06-08",
+      949.28
+     ],
+     [
+      "2026-06-09",
+      935.89
+     ],
+     [
+      "2026-06-10",
+      891.88
+     ],
+     [
+      "2026-06-11",
+      995.87
+     ],
+     [
+      "2026-06-12",
+      981.61
+     ],
+     [
+      "2026-06-15",
+      1087.99
+     ],
+     [
+      "2026-06-16",
+      1020.76
+     ],
+     [
+      "2026-06-17",
+      1043.19
+     ],
+     [
+      "2026-06-18",
+      1133.99
+     ],
+     [
+      "2026-06-22",
+      1211.38
+     ],
+     [
+      "2026-06-23",
+      1051.77
+     ],
+     [
+      "2026-06-24",
+      1048.51
+     ],
+     [
+      "2026-06-25",
+      1213.56
+     ],
+     [
+      "2026-06-26",
+      1132.33
+     ],
+     [
+      "2026-06-29",
+      1145.28
+     ],
+     [
+      "2026-06-30",
+      1154.29
+     ],
+     [
+      "2026-07-01",
+      1032.28
+     ],
+     [
+      "2026-07-02",
+      975.56
+     ],
+     [
+      "2026-07-06",
+      984.75
+     ],
+     [
+      "2026-07-07",
+      938.38
+     ],
+     [
+      "2026-07-08",
+      948.8
+     ],
+     [
+      "2026-07-09",
+      991.64
+     ],
+     [
+      "2026-07-10",
+      979.3
+     ],
+     [
+      "2026-07-13",
+      937.0
+     ],
+     [
+      "2026-07-14",
+      983.12
+     ],
+     [
+      "2026-07-15",
+      904.28
+     ],
+     [
+      "2026-07-16",
+      853.2
+     ],
+     [
+      "2026-07-17",
+      848.95
+     ],
+     [
+      "2026-07-20",
+      865.46
+     ],
+     [
+      "2026-07-21",
+      970.82
+     ],
+     [
+      "2026-07-22",
+      959.48
+     ],
+     [
+      "2026-07-23",
+      990.21
+     ],
+     [
+      "2026-07-24",
+      920.95
+     ],
+     [
+      "2026-07-27",
+      900.2
+     ],
+     [
+      "2026-07-28",
+      820.53
+     ],
+     [
+      "2026-07-29",
+      739.0
+     ],
+     [
+      "2026-07-30",
+      874.66
+     ],
+     [
+      "2026-07-31",
+      823.03
+     ],
+     [
+      "2026-08-03",
+      829.5
+     ],
+     [
+      "2026-08-04",
+      892.67
+     ],
+     [
+      "2026-08-05",
+      893.19
+     ],
+     [
+      "2026-08-06",
+      881.47
+     ],
+     [
+      "2026-08-07",
+      877.57
+     ],
+     [
+      "2026-08-10",
+      861.0
+     ],
+     [
+      "2026-08-11",
+      868.52
+     ],
+     [
+      "2026-08-12",
+      911.29
+     ],
+     [
+      "2026-08-13",
+      949.83
+     ],
+     [
+      "2026-08-14",
+      971.66
+     ],
+     [
+      "2026-08-17",
+      1011.75
+     ],
+     [
+      "2026-08-18",
+      940.76
+     ],
+     [
+      "2026-08-19",
+      937.11
+     ],
+     [
+      "2026-08-20",
+      974.33
+     ],
+     [
+      "2026-08-21",
+      966.78
+     ],
+     [
+      "2026-08-24",
+      910.43
+     ],
+     [
+      "2026-08-25",
+      932.97
+     ],
+     [
+      "2026-08-26",
+      938.4
+     ],
+     [
+      "2026-08-27",
+      935.39
+     ],
+     [
+      "2026-08-28",
+      932.86
+     ],
+     [
+      "2026-08-31",
+      958.73
+     ],
+     [
+      "2026-09-01",
+      933.44
+     ],
+     [
+      "2026-09-02",
+      956.08
+     ],
+     [
+      "2026-09-03",
+      958.16
+     ],
+     [
+      "2026-09-04",
+      1016.59
+     ],
+     [
+      "2026-09-08",
+      1000.26
+     ],
+     [
+      "2026-09-09",
+      1027.77
+     ],
+     [
+      "2026-09-10",
+      977.41
+     ],
+     [
+      "2026-09-11",
+      975.26
+     ],
+     [
+      "2026-09-14",
+      924.03
+     ],
+     [
+      "2026-09-15",
+      927.6
+     ],
+     [
+      "2026-09-16",
+      926.55
+     ],
+     [
+      "2026-09-17",
+      977.5
+     ],
+     [
+      "2026-09-18",
+      1015.8
+     ],
+     [
+      "2026-09-21",
+      1043.96
+     ],
+     [
+      "2026-09-22",
+      1096.16
+     ],
+     [
+      "2026-09-23",
+      1071.88
+     ],
+     [
+      "2026-09-24",
+      1080.53
+     ],
+     [
+      "2026-09-25",
+      1082.28
+     ],
+     [
+      "2026-09-28",
+      1053.98
+     ],
+     [
+      "2026-09-29",
+      1065.08
+     ],
+     [
+      "2026-09-30",
+      1065.11
+     ],
+     [
+      "2026-10-01",
+      1097.39
+     ],
+     [
+      "2026-10-02",
+      1074.89
+     ],
+     [
+      "2026-10-05",
+      1063.96
+     ],
+     [
+      "2026-10-06",
+      1045.56
+     ],
+     [
+      "2026-10-07",
+      1088.0
+     ],
+     [
+      "2026-10-08",
+      1035.84
+     ],
+     [
+      "2026-10-09",
+      1029.0
+     ],
+     [
+      "2026-10-12",
+      989.04
+     ],
+     [
+      "2026-10-13",
+      953.19
+     ],
+     [
+      "2026-10-14",
+      914.13
+     ],
+     [
+      "2026-10-15",
+      931.24
+     ],
+     [
+      "2026-10-16",
+      878.84
+     ],
+     [
+      "2026-10-19",
+      904.9
+     ],
+     [
+      "2026-10-20",
+      896.07
+     ],
+     [
+      "2026-10-21",
+      913.67
+     ],
+     [
+      "2026-10-22",
+      856.49
+     ],
+     [
+      "2026-10-23",
+      877.55
+     ],
+     [
+      "2026-10-26",
+      903.7
+     ],
+     [
+      "2026-10-27",
+      928.76
+     ],
+     [
+      "2026-10-28",
+      983.23
+     ],
+     [
+      "2026-10-29",
+      934.27
+     ],
+     [
+      "2026-10-30",
+      884.74
+     ],
+     [
+      "2026-11-02",
+      833.59
+     ],
+     [
+      "2026-11-03",
+      855.1
+     ],
+     [
+      "2026-11-04",
+      795.23
+     ],
+     [
+      "2026-11-05",
+      656.39
+     ],
+     [
+      "2026-11-06",
+      690.0
+     ],
+     [
+      "2026-11-09",
+      733.15
+     ],
+     [
+      "2026-11-10",
+      725.11
+     ],
+     [
+      "2026-11-11",
+      811.3
+     ],
+     [
+      "2026-11-12",
+      798.44
+     ],
+     [
+      "2026-11-13",
+      778.31
+     ],
+     [
+      "2026-11-16",
+      719.02
+     ],
+     [
+      "2026-11-17",
+      712.42
+     ],
+     [
+      "2026-11-18",
+      705.27
+     ],
+     [
+      "2026-11-19",
+      690.44
+     ],
+     [
+      "2026-11-20",
+      594.51
+     ],
+     [
+      "2026-11-23",
+      707.7
+     ],
+     [
+      "2026-11-24",
+      629.79
+     ],
+     [
+      "2026-11-25",
+      601.25
+     ],
+     [
+      "2026-11-27",
+      646.95
+     ],
+     [
+      "2026-11-30",
+      690.46
+     ],
+     [
+      "2026-12-01",
+      731.58
+     ],
+     [
+      "2026-12-02",
+      719.51
+     ],
+     [
+      "2026-12-03",
+      761.1
+     ],
+     [
+      "2026-12-04",
+      727.08
+     ],
+     [
+      "2026-12-07",
+      678.12
+     ],
+     [
+      "2026-12-08",
+      665.15
+     ],
+     [
+      "2026-12-09",
+      739.08
+     ],
+     [
+      "2026-12-10",
+      709.77
+     ],
+     [
+      "2026-12-11",
+      756.75
+     ],
+     [
+      "2026-12-14",
+      739.65
+     ],
+     [
+      "2026-12-15",
+      743.26
+     ],
+     [
+      "2026-12-16",
+      801.79
+     ],
+     [
+      "2026-12-17",
+      859.81
+     ],
+     [
+      "2026-12-18",
+      806.37
+     ],
+     [
+      "2026-12-21",
+      800.0
+     ],
+     [
+      "2026-12-22",
+      773.92
+     ],
+     [
+      "2026-12-23",
+      771.03
+     ],
+     [
+      "2026-12-24",
+      760.19
+     ],
+     [
+      "2026-12-28",
+      746.26
+     ],
+     [
+      "2026-12-29",
+      712.35
+     ]
+    ],
+    "perche": "Micron perde il 4,54% il 29/12, il calo più forte tra i tre titoli, con la Cina che secondo un titolo secondario valuterebbe una risposta alla legge USA.",
+    "cosa_fa": "Produce memorie per computer e data center.",
+    "situazione": [
+     "Dashboard: 712,35 $, −4,54% il 29/12, volume relativo 0,76.",
+     "È 41,3% sotto il massimo di un anno e ora sotto 740 $, la soglia della valutazione precedente.",
+     "Il 28/12 ZeroHedge segnalava la rimozione di CXMT dalla lista militare del Pentagono (pressione sulle memorie).",
+     "Il minimo di chiusura successivo è 665,15 $ (8/12)."
+    ],
+    "commento": "Calo ampio con volumi sotto la media: la causa specifica non è verificata, l'ipotesi più vicina è la pressione su memorie e chip per legge USA e possibile risposta cinese (fonte secondaria). Contribuisce −0,06 punti all'indice. Da guardare: 665 $ e la seduta del 4/1.",
+    "fonti": [
+     {
+      "nome": "Stocktwits (titolo)",
+      "url": "https://stocktwits.com/news-articles/markets/equity/nvda-mu-sndk-apld-china-pushback-us-chip-bill-gpu-rentals/cNdhEGzRa4d",
+      "data": "2026-12-29"
      },
      {
       "nome": "ZeroHedge",
@@ -2085,17 +3111,13 @@
    {
     "nome": "Broadcom Inc",
     "ticker": "AVGO",
-    "peso": 2.97,
-    "prezzo": 404.12,
-    "data": "2026-12-28",
-    "g1": 1.44,
-    "vol_rel": 0.45,
-    "contributo": 0.043,
+    "peso": 3.02,
+    "prezzo": 397.98,
+    "data": "2026-12-29",
+    "g1": -1.52,
+    "vol_rel": 0.39,
+    "contributo": -0.046,
     "serie": [
-     [
-      "2025-12-29",
-      349.39
-     ],
      [
       "2025-12-30",
       349.85
@@ -3095,1061 +4117,24 @@
      [
       "2026-12-28",
       404.12
+     ],
+     [
+      "2026-12-29",
+      397.98
      ]
     ],
-    "perche": "Broadcom sale dell'1,4% (dashboard +1,44%) nel gruppo dei chip, che chiude diviso: l'indice dei semiconduttori PHLX sale dello 0,84%.",
-    "cosa_fa": "Progetta chip per reti, data center e acceleratori di IA su misura.",
+    "perche": "Broadcom perde l'1,52% il 29/12 con volumi molto bassi (0,39), in linea con i chip.",
+    "cosa_fa": "Produce chip di rete e personalizzati per l'IA e software aziendale.",
     "situazione": [
-     "Dashboard: 404,12 $, +1,44% il 28/12, volume relativo 0,45.",
-     "Il Chronicle: indice PHLX dei semiconduttori +0,84% (dopo −0,71% a metà seduta); Broadcom +1,4%, AMD +0,6%, Nvidia piatta a 141,85 $, Micron −1,8%.",
-     "Trump ha lasciato diventare legge senza firma il provvedimento sull'export di chip IA verso la Cina; entra in vigore il 2 gennaio (ZeroHedge, Teleborsa)."
+     "Dashboard: 397,98 $, −1,52% il 29/12, volume relativo 0,39.",
+     "Il 28/12 era salito dell'1,4% in controtendenza (Chronicle); +27,4% in 21 sedute.",
+     "17,4% sotto il massimo di un anno."
     ],
-    "commento": "La seduta non ha punito tutti i chip allo stesso modo: Broadcom e AMD salgono, Micron e Nvidia no. Il Chronicle non spiega la differenza; la ragione per cui Broadcom sale è non verificata. Pesa sull'indice per +0,04 punti circa. Da guardare: le regole attuative della legge (attese entro 60 giorni dalla firma secondo 24/7 Wall St.) e le contromisure di Pechino.",
+    "commento": "Dopo il rialzo del 28/12 il calo del 29/12 è un ritracciamento con scambi scarsi: nessuna notizia societaria trovata, causa non verificata. Contribuisce −0,05 punti. Da guardare: la reazione dei chip il 4/1.",
     "fonti": [
      {
       "nome": "The Company Chronicle (chiusura 28/12)",
       "url": "https://thecompanychronicle.com/story/stocks-close-chip-index-rises-cuba-china-curbs-december-28-2026",
-      "data": "2026-12-28"
-     },
-     {
-      "nome": "Teleborsa",
-      "url": "https://www.borsaitaliana.it/borsa/notizie/teleborsa/commenti/listini-usa-restano-deboli-con-rischi-escalation-177_2026-12-28_TLB.html?lang=it",
-      "data": "2026-12-28"
-     }
-    ]
-   },
-   {
-    "nome": "Tesla Inc",
-    "ticker": "TSLA",
-    "peso": 1.73,
-    "prezzo": 385.83,
-    "data": "2026-12-28",
-    "g1": -1.95,
-    "vol_rel": 0.64,
-    "contributo": -0.034,
-    "serie": [
-     [
-      "2025-12-29",
-      459.64
-     ],
-     [
-      "2025-12-30",
-      454.43
-     ],
-     [
-      "2025-12-31",
-      449.72
-     ],
-     [
-      "2026-01-02",
-      438.07
-     ],
-     [
-      "2026-01-05",
-      451.67
-     ],
-     [
-      "2026-01-06",
-      432.96
-     ],
-     [
-      "2026-01-07",
-      431.41
-     ],
-     [
-      "2026-01-08",
-      435.8
-     ],
-     [
-      "2026-01-09",
-      445.01
-     ],
-     [
-      "2026-01-12",
-      448.96
-     ],
-     [
-      "2026-01-13",
-      447.2
-     ],
-     [
-      "2026-01-14",
-      439.2
-     ],
-     [
-      "2026-01-15",
-      438.57
-     ],
-     [
-      "2026-01-16",
-      437.5
-     ],
-     [
-      "2026-01-20",
-      419.25
-     ],
-     [
-      "2026-01-21",
-      431.44
-     ],
-     [
-      "2026-01-22",
-      449.36
-     ],
-     [
-      "2026-01-23",
-      449.06
-     ],
-     [
-      "2026-01-26",
-      435.2
-     ],
-     [
-      "2026-01-27",
-      430.9
-     ],
-     [
-      "2026-01-28",
-      431.46
-     ],
-     [
-      "2026-01-29",
-      416.56
-     ],
-     [
-      "2026-01-30",
-      430.41
-     ],
-     [
-      "2026-02-02",
-      421.81
-     ],
-     [
-      "2026-02-03",
-      421.96
-     ],
-     [
-      "2026-02-04",
-      406.01
-     ],
-     [
-      "2026-02-05",
-      397.21
-     ],
-     [
-      "2026-02-06",
-      411.11
-     ],
-     [
-      "2026-02-09",
-      417.32
-     ],
-     [
-      "2026-02-10",
-      425.21
-     ],
-     [
-      "2026-02-11",
-      428.27
-     ],
-     [
-      "2026-02-12",
-      417.07
-     ],
-     [
-      "2026-02-13",
-      417.44
-     ],
-     [
-      "2026-02-17",
-      410.63
-     ],
-     [
-      "2026-02-18",
-      411.32
-     ],
-     [
-      "2026-02-19",
-      411.71
-     ],
-     [
-      "2026-02-20",
-      411.82
-     ],
-     [
-      "2026-02-23",
-      399.83
-     ],
-     [
-      "2026-02-24",
-      409.38
-     ],
-     [
-      "2026-02-25",
-      417.4
-     ],
-     [
-      "2026-02-26",
-      408.58
-     ],
-     [
-      "2026-02-27",
-      402.51
-     ],
-     [
-      "2026-03-02",
-      403.32
-     ],
-     [
-      "2026-03-03",
-      392.43
-     ],
-     [
-      "2026-03-04",
-      405.94
-     ],
-     [
-      "2026-03-05",
-      405.55
-     ],
-     [
-      "2026-03-06",
-      396.73
-     ],
-     [
-      "2026-03-09",
-      398.68
-     ],
-     [
-      "2026-03-10",
-      399.24
-     ],
-     [
-      "2026-03-11",
-      407.82
-     ],
-     [
-      "2026-03-12",
-      395.01
-     ],
-     [
-      "2026-03-13",
-      391.2
-     ],
-     [
-      "2026-03-16",
-      395.56
-     ],
-     [
-      "2026-03-17",
-      399.27
-     ],
-     [
-      "2026-03-18",
-      392.78
-     ],
-     [
-      "2026-03-19",
-      380.3
-     ],
-     [
-      "2026-03-20",
-      367.96
-     ],
-     [
-      "2026-03-23",
-      380.85
-     ],
-     [
-      "2026-03-24",
-      383.03
-     ],
-     [
-      "2026-03-25",
-      385.95
-     ],
-     [
-      "2026-03-26",
-      372.11
-     ],
-     [
-      "2026-03-27",
-      361.83
-     ],
-     [
-      "2026-03-30",
-      355.28
-     ],
-     [
-      "2026-03-31",
-      371.75
-     ],
-     [
-      "2026-04-01",
-      381.26
-     ],
-     [
-      "2026-04-02",
-      360.59
-     ],
-     [
-      "2026-04-06",
-      352.82
-     ],
-     [
-      "2026-04-07",
-      346.65
-     ],
-     [
-      "2026-04-08",
-      343.25
-     ],
-     [
-      "2026-04-09",
-      345.62
-     ],
-     [
-      "2026-04-10",
-      348.95
-     ],
-     [
-      "2026-04-13",
-      352.42
-     ],
-     [
-      "2026-04-14",
-      364.2
-     ],
-     [
-      "2026-04-15",
-      391.95
-     ],
-     [
-      "2026-04-16",
-      388.9
-     ],
-     [
-      "2026-04-17",
-      400.62
-     ],
-     [
-      "2026-04-20",
-      392.5
-     ],
-     [
-      "2026-04-21",
-      386.42
-     ],
-     [
-      "2026-04-22",
-      387.51
-     ],
-     [
-      "2026-04-23",
-      373.72
-     ],
-     [
-      "2026-04-24",
-      376.3
-     ],
-     [
-      "2026-04-27",
-      378.67
-     ],
-     [
-      "2026-04-28",
-      376.02
-     ],
-     [
-      "2026-04-29",
-      372.8
-     ],
-     [
-      "2026-04-30",
-      381.63
-     ],
-     [
-      "2026-05-01",
-      390.82
-     ],
-     [
-      "2026-05-04",
-      392.51
-     ],
-     [
-      "2026-05-05",
-      389.37
-     ],
-     [
-      "2026-05-06",
-      398.73
-     ],
-     [
-      "2026-05-07",
-      411.79
-     ],
-     [
-      "2026-05-08",
-      428.35
-     ],
-     [
-      "2026-05-11",
-      445.0
-     ],
-     [
-      "2026-05-12",
-      433.45
-     ],
-     [
-      "2026-05-13",
-      445.27
-     ],
-     [
-      "2026-05-14",
-      443.3
-     ],
-     [
-      "2026-05-15",
-      422.24
-     ],
-     [
-      "2026-05-18",
-      409.99
-     ],
-     [
-      "2026-05-19",
-      404.11
-     ],
-     [
-      "2026-05-20",
-      417.26
-     ],
-     [
-      "2026-05-21",
-      417.85
-     ],
-     [
-      "2026-05-22",
-      426.01
-     ],
-     [
-      "2026-05-26",
-      433.59
-     ],
-     [
-      "2026-05-27",
-      440.36
-     ],
-     [
-      "2026-05-28",
-      442.1
-     ],
-     [
-      "2026-05-29",
-      435.79
-     ],
-     [
-      "2026-06-01",
-      415.88
-     ],
-     [
-      "2026-06-02",
-      423.74
-     ],
-     [
-      "2026-06-03",
-      423.7
-     ],
-     [
-      "2026-06-04",
-      418.45
-     ],
-     [
-      "2026-06-05",
-      391.0
-     ],
-     [
-      "2026-06-08",
-      408.95
-     ],
-     [
-      "2026-06-09",
-      396.68
-     ],
-     [
-      "2026-06-10",
-      381.59
-     ],
-     [
-      "2026-06-11",
-      399.15
-     ],
-     [
-      "2026-06-12",
-      406.43
-     ],
-     [
-      "2026-06-15",
-      411.15
-     ],
-     [
-      "2026-06-16",
-      404.66
-     ],
-     [
-      "2026-06-17",
-      396.38
-     ],
-     [
-      "2026-06-18",
-      400.49
-     ],
-     [
-      "2026-06-22",
-      405.05
-     ],
-     [
-      "2026-06-23",
-      381.61
-     ],
-     [
-      "2026-06-24",
-      375.53
-     ],
-     [
-      "2026-06-25",
-      375.12
-     ],
-     [
-      "2026-06-26",
-      379.71
-     ],
-     [
-      "2026-06-29",
-      411.84
-     ],
-     [
-      "2026-06-30",
-      420.6
-     ],
-     [
-      "2026-07-01",
-      425.3
-     ],
-     [
-      "2026-07-02",
-      393.45
-     ],
-     [
-      "2026-07-06",
-      419.77
-     ],
-     [
-      "2026-07-07",
-      402.9
-     ],
-     [
-      "2026-07-08",
-      394.06
-     ],
-     [
-      "2026-07-09",
-      406.55
-     ],
-     [
-      "2026-07-10",
-      407.76
-     ],
-     [
-      "2026-07-13",
-      394.76
-     ],
-     [
-      "2026-07-14",
-      396.18
-     ],
-     [
-      "2026-07-15",
-      394.46
-     ],
-     [
-      "2026-07-16",
-      391.06
-     ],
-     [
-      "2026-07-17",
-      380.84
-     ],
-     [
-      "2026-07-20",
-      369.57
-     ],
-     [
-      "2026-07-21",
-      378.93
-     ],
-     [
-      "2026-07-22",
-      374.01
-     ],
-     [
-      "2026-07-23",
-      319.69
-     ],
-     [
-      "2026-07-24",
-      313.03
-     ],
-     [
-      "2026-07-27",
-      309.22
-     ],
-     [
-      "2026-07-28",
-      307.44
-     ],
-     [
-      "2026-07-29",
-      298.32
-     ],
-     [
-      "2026-07-30",
-      308.85
-     ],
-     [
-      "2026-07-31",
-      311.21
-     ],
-     [
-      "2026-08-03",
-      322.08
-     ],
-     [
-      "2026-08-04",
-      327.35
-     ],
-     [
-      "2026-08-05",
-      321.55
-     ],
-     [
-      "2026-08-06",
-      319.53
-     ],
-     [
-      "2026-08-07",
-      328.58
-     ],
-     [
-      "2026-08-10",
-      330.88
-     ],
-     [
-      "2026-08-11",
-      332.81
-     ],
-     [
-      "2026-08-12",
-      327.51
-     ],
-     [
-      "2026-08-13",
-      339.96
-     ],
-     [
-      "2026-08-14",
-      342.27
-     ],
-     [
-      "2026-08-17",
-      339.3
-     ],
-     [
-      "2026-08-18",
-      336.87
-     ],
-     [
-      "2026-08-19",
-      351.12
-     ],
-     [
-      "2026-08-20",
-      345.13
-     ],
-     [
-      "2026-08-21",
-      362.86
-     ],
-     [
-      "2026-08-24",
-      348.95
-     ],
-     [
-      "2026-08-25",
-      350.25
-     ],
-     [
-      "2026-08-26",
-      345.82
-     ],
-     [
-      "2026-08-27",
-      354.81
-     ],
-     [
-      "2026-08-28",
-      348.75
-     ],
-     [
-      "2026-08-31",
-      367.95
-     ],
-     [
-      "2026-09-01",
-      356.09
-     ],
-     [
-      "2026-09-02",
-      357.01
-     ],
-     [
-      "2026-09-03",
-      376.37
-     ],
-     [
-      "2026-09-04",
-      354.08
-     ],
-     [
-      "2026-09-08",
-      368.16
-     ],
-     [
-      "2026-09-09",
-      367.81
-     ],
-     [
-      "2026-09-10",
-      363.56
-     ],
-     [
-      "2026-09-11",
-      365.44
-     ],
-     [
-      "2026-09-14",
-      358.97
-     ],
-     [
-      "2026-09-15",
-      356.58
-     ],
-     [
-      "2026-09-16",
-      358.08
-     ],
-     [
-      "2026-09-17",
-      366.2
-     ],
-     [
-      "2026-09-18",
-      364.27
-     ],
-     [
-      "2026-09-21",
-      375.3
-     ],
-     [
-      "2026-09-22",
-      378.9
-     ],
-     [
-      "2026-09-23",
-      380.12
-     ],
-     [
-      "2026-09-24",
-      377.94
-     ],
-     [
-      "2026-09-25",
-      372.11
-     ],
-     [
-      "2026-09-28",
-      357.45
-     ],
-     [
-      "2026-09-29",
-      352.84
-     ],
-     [
-      "2026-09-30",
-      354.81
-     ],
-     [
-      "2026-10-01",
-      354.11
-     ],
-     [
-      "2026-10-02",
-      370.59
-     ],
-     [
-      "2026-10-05",
-      378.73
-     ],
-     [
-      "2026-10-06",
-      380.68
-     ],
-     [
-      "2026-10-07",
-      377.81
-     ],
-     [
-      "2026-10-08",
-      375.0
-     ],
-     [
-      "2026-10-09",
-      382.7
-     ],
-     [
-      "2026-10-12",
-      378.03
-     ],
-     [
-      "2026-10-13",
-      375.23
-     ],
-     [
-      "2026-10-14",
-      367.16
-     ],
-     [
-      "2026-10-15",
-      362.44
-     ],
-     [
-      "2026-10-16",
-      354.72
-     ],
-     [
-      "2026-10-19",
-      368.06
-     ],
-     [
-      "2026-10-20",
-      373.71
-     ],
-     [
-      "2026-10-21",
-      386.47
-     ],
-     [
-      "2026-10-22",
-      374.58
-     ],
-     [
-      "2026-10-23",
-      372.22
-     ],
-     [
-      "2026-10-26",
-      391.62
-     ],
-     [
-      "2026-10-27",
-      407.46
-     ],
-     [
-      "2026-10-28",
-      404.22
-     ],
-     [
-      "2026-10-29",
-      403.3
-     ],
-     [
-      "2026-10-30",
-      399.81
-     ],
-     [
-      "2026-11-02",
-      403.82
-     ],
-     [
-      "2026-11-03",
-      398.5
-     ],
-     [
-      "2026-11-04",
-      385.19
-     ],
-     [
-      "2026-11-05",
-      343.69
-     ],
-     [
-      "2026-11-06",
-      358.22
-     ],
-     [
-      "2026-11-09",
-      378.05
-     ],
-     [
-      "2026-11-10",
-      379.78
-     ],
-     [
-      "2026-11-11",
-      390.84
-     ],
-     [
-      "2026-11-12",
-      397.45
-     ],
-     [
-      "2026-11-13",
-      390.22
-     ],
-     [
-      "2026-11-16",
-      379.74
-     ],
-     [
-      "2026-11-17",
-      380.11
-     ],
-     [
-      "2026-11-18",
-      383.72
-     ],
-     [
-      "2026-11-19",
-      374.41
-     ],
-     [
-      "2026-11-20",
-      345.82
-     ],
-     [
-      "2026-11-23",
-      385.46
-     ],
-     [
-      "2026-11-24",
-      384.68
-     ],
-     [
-      "2026-11-25",
-      380.14
-     ],
-     [
-      "2026-11-27",
-      400.0
-     ],
-     [
-      "2026-11-30",
-      413.73
-     ],
-     [
-      "2026-12-01",
-      424.46
-     ],
-     [
-      "2026-12-02",
-      424.59
-     ],
-     [
-      "2026-12-03",
-      424.76
-     ],
-     [
-      "2026-12-04",
-      410.65
-     ],
-     [
-      "2026-12-07",
-      368.12
-     ],
-     [
-      "2026-12-08",
-      364.7
-     ],
-     [
-      "2026-12-09",
-      349.02
-     ],
-     [
-      "2026-12-10",
-      347.87
-     ],
-     [
-      "2026-12-11",
-      349.17
-     ],
-     [
-      "2026-12-14",
-      362.57
-     ],
-     [
-      "2026-12-15",
-      366.18
-     ],
-     [
-      "2026-12-16",
-      363.56
-     ],
-     [
-      "2026-12-17",
-      376.03
-     ],
-     [
-      "2026-12-18",
-      393.33
-     ],
-     [
-      "2026-12-21",
-      391.54
-     ],
-     [
-      "2026-12-22",
-      392.16
-     ],
-     [
-      "2026-12-23",
-      394.02
-     ],
-     [
-      "2026-12-24",
-      393.52
-     ],
-     [
-      "2026-12-28",
-      385.83
-     ]
-    ],
-    "perche": "Tesla cede circa il 2% (dashboard −1,95%; Teleborsa −2,30% alle 20:00) senza una notizia societaria trovata.",
-    "cosa_fa": "Costruisce auto elettriche, sistemi di accumulo e software di guida.",
-    "situazione": [
-     "Dashboard: 385,83 $, −1,95% il 28/12, volume relativo 0,64.",
-     "Teleborsa (28/12, ore 20:00): Tesla −2,30%, «ribasso composto e controllato»; nessun altro dettaglio.",
-     "Il Chronicle e AP non citano Tesla nel testo."
-    ],
-    "commento": "Causa non verificata: non ho trovato un comunicato né una nota di analisti del 28/12. Il segno negativo coincide con la debolezza del consumo ciclico nell'S&P 500 (−0,47% a metà serata, Teleborsa), ma è un'osservazione, non una spiegazione. Contributo all'indice −0,03 punti circa.",
-    "fonti": [
-     {
-      "nome": "Teleborsa",
-      "url": "https://www.borsaitaliana.it/borsa/notizie/teleborsa/finanza/new-york-in-calo-tesla-motors-177_2026-12-28_TLB-1LINER.html?lang=it",
-      "data": "2026-12-28"
-     },
-     {
-      "nome": "Teleborsa (listini USA)",
-      "url": "https://www.borsaitaliana.it/borsa/notizie/teleborsa/commenti/listini-usa-restano-deboli-con-rischi-escalation-177_2026-12-28_TLB.html?lang=it",
       "data": "2026-12-28"
      }
     ]
