@@ -5546,8 +5546,143 @@
    "tema": "Tecnologia",
    "agg": 35,
    "visto": "2026-12-30"
+  },
+  {
+   "fonte": "web",
+   "titolo": "Wall Street chiude il 2026 in calo: l'S&P 500 perde lo 0,9% con petrolio e dazi sul rame",
+   "sintesi": "Gli indici americani chiudono l'ultima seduta del 2026 in ribasso: S&P 500 −0,87% a 7.267, Nasdaq Composite −0,96% a 24.493, Dow Jones −0,88% a 49.521. Secondo l'articolo pesano le tensioni geopolitiche e il forte rialzo del petrolio, di circa il 6%. Il dazio sul rame raffinato dal 1° gennaio 2027 spinge Freeport-McMoRan a +12,55% e Southern Copper a +4,53%. Le compagnie aeree cadono: JetBlue −13,13% e Frontier −10,29%. Gli indici hanno il peggior anno dal 2022.",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/stock-market-today-dec-31-214941736.html",
+   "data": "2026-12-31",
+   "tema": "Mercati",
+   "abbonamento": false,
+   "sito": "Yahoo Finance",
+   "agg": 36,
+   "visto": "2026-12-31"
+  },
+  {
+   "fonte": "web",
+   "titolo": "Il Dow Jones cede 447 punti nell'ultimo giorno del 2026",
+   "sintesi": "Il Dow Jones chiude a 49.515,09 (−447 punti, −0,90%), l'S&P 500 a 7.266,93 (−0,88%) e il Nasdaq Composite a 24.499,64 (−0,93%): quarta seduta consecutiva di ribasso. Tutti e tre gli indici chiudono l'anno in rialzo, ma con i guadagni annui più bassi dal 2022. Il rendimento dei Treasury è al massimo dal 14 ottobre. Brent in rialzo di circa il 7% e WTI di circa il 6% per le notizie su possibili nuovi raid USA sull'Iran.",
+   "url": "https://invezz.com/news/2026/12/31/dow-jones-closes-447-points-lower-as-wall-street-ends-volatile-2026-on-a-low-note/",
+   "data": "2026-12-31",
+   "tema": "USA",
+   "abbonamento": false,
+   "sito": "Invezz",
+   "agg": 36,
+   "visto": "2026-12-31"
+  },
+  {
+   "fonte": "web",
+   "titolo": "Nvidia chiude il 2026 in calo di circa il 28%, Apple in rialzo di circa il 24%",
+   "sintesi": "Secondo l'articolo di fine anno Nvidia perde circa il 28% nel 2026 e circa il 41% nel quarto trimestre, mentre Apple guadagna circa il 24%. Fair Isaac perde circa il 65% e Moderna sale di oltre il 750%. Il Fed ha alzato i tassi due volte di 25 punti base nel 2026 e le attese di tagli sono state ribaltate. I futures sul rame guadagnano circa il 10% dopo il dazio.",
+   "url": "https://invezz.com/news/2026/12/31/dow-jones-closes-447-points-lower-as-wall-street-ends-volatile-2026-on-a-low-note/",
+   "data": "2026-12-31",
+   "tema": "Tecnologia",
+   "abbonamento": false,
+   "sito": "Invezz",
+   "agg": 36,
+   "visto": "2026-12-31"
+  },
+  {
+   "fonte": "milanofinanza",
+   "titolo": "Wall Street: futures in calo, pesa il rialzo del petrolio",
+   "sintesi": "Prima dell'apertura i futures indicano Dow −0,5%, S&P 500 −0,5% e Nasdaq −0,7%. Il WTI sale del 5,6% a 80,5 $ e il Brent del 5,4% a 89 $ per le notizie su possibili attacchi USA all'Iran. Pesano timori di inflazione, nuovi rialzi Fed e dubbi sulle valutazioni dell'intelligenza artificiale. Freeport-McMoRan +9,8% e Teck +5,4%; le aerolinee scendono (United −2,9%). Xcel Energy +2,1% per un accordo ventennale con un hyperscaler. I punti chiave della pagina sono generati con IA.",
+   "url": "https://www.milanofinanza.it/news/la-diretta-da-wall-street-futures-sulle-borse-usa-in-calo-sui-mercati-pesa-il-rialzo-del-petrolio-202612311446161846",
+   "data": "2026-12-31",
+   "tema": "Mercati",
+   "abbonamento": false,
+   "agg": 36,
+   "visto": "2026-12-31"
+  },
+  {
+   "fonte": "milanofinanza",
+   "titolo": "Borse europee a fine 2026: Parigi la peggiore, Oat al 4,7%",
+   "sintesi": "Il 31 dicembre Borsa Italiana è chiusa per festività. Lo spread Btp-Bund è a 108 punti base con il Btp decennale al 4,36%; il rendimento dell'Oat francese a 10 anni è al 4,72% e il Cac 40 perde lo 0,45%. Il TTF sale del 2,44% a 65,48 €/MWh. L'euro tocca 1,055 sul dollaro, il minimo da marzo 2025. Il Ftse Mib vale circa il 15% in più nel 2026.",
+   "url": "https://www.milanofinanza.it/news/parigi-la-piazza-peggiore-in-europa-rendimento-oat-al-4-7-202612310908129038",
+   "data": "2026-12-31",
+   "tema": "Piazza Affari",
+   "abbonamento": false,
+   "agg": 36,
+   "visto": "2026-12-31"
+  },
+  {
+   "fonte": "milanofinanza",
+   "titolo": "Asia, borse deboli a fine 2026: pesano Fed, timori sull'AI e guerra commerciale",
+   "sintesi": "Le borse asiatiche chiudono l'anno senza direzione: Shanghai +0,74%, Shenzhen CSI 300 +0,80%, Hang Seng +0,22%, ASX 200 −0,90%; Giappone e Corea sono chiuse. Nel 2026 il Kospi guadagna circa il 23% e il Nikkei circa il 18%, mentre Cina e Hong Kong sono in negativo. Pesano la Fed, i timori sull'IA e l'escalation commerciale; i futures S&P 500 perdono lo 0,3% al momento della lettura.",
+   "url": "https://www.milanofinanza.it/news/asia-borse-deboli-a-fine-2026-pesano-fed-timori-sull-ai-ed-escalation-guerra-commerciale-202612310750383450",
+   "data": "2026-12-31",
+   "tema": "Mercati",
+   "abbonamento": false,
+   "agg": 36,
+   "visto": "2026-12-31"
+  },
+  {
+   "fonte": "milanofinanza",
+   "titolo": "Borsa, commento di chiusura del 29 dicembre",
+   "sintesi": "Il 29 dicembre Piazza Affari chiude in rialzo dello 0,36%. Lo spread Btp-Bund è intorno a 108 punti base, secondo il widget della pagina. Il commento di chiusura è stato letto parzialmente; il livello dell'indice non è riportato nel testo letto.",
+   "url": "https://www.milanofinanza.it/news/borsa-commento-di-chiusura-202612291836018077",
+   "data": "2026-12-29",
+   "tema": "Piazza Affari",
+   "abbonamento": false,
+   "agg": 36,
+   "visto": "2026-12-31"
+  },
+  {
+   "fonte": "scenarieconomici",
+   "titolo": "Rame nel caos per i dazi di Trump: il prezzo americano si spezza da quello mondiale",
+   "sintesi": "Trump firma il 30 dicembre un dazio del 15% sul rame raffinato dal 1° gennaio 2027, che sale al 30% dal 2028, con la base giuridica della Sezione 232. Il Comex sale fino a oltre il 18% in giornata (circa 6,50 $ per libbra) e il LME fino al 9% (circa 13.088 $ per tonnellata). Lo spread Comex-LME supera 1.200 $ per tonnellata, circa il 9%. Prima del dazio il rame oscillava tra 5,20 e 5,55 $ per libbra.",
+   "url": "https://scenarieconomici.it/rame-nel-caos-per-i-dazi-di-trump-il-prezzo-americano-si-spezza-da-quello-mondiale-a-capodanno/",
+   "data": "2026-12-31",
+   "tema": "Materie prime",
+   "abbonamento": false,
+   "agg": 36,
+   "visto": "2026-12-31"
+  },
+  {
+   "fonte": "scenarieconomici",
+   "titolo": "Venti di guerra a Mar-a-Lago: Trump valuta nuovi raid sull'Iran, petrolio oltre 89 dollari",
+   "sintesi": "Il WTI (febbraio) sale del 5,64% a 81,24 $ e il Brent (marzo) di circa il 6% oltre 89,4 $; nel 2026 il Brent guadagna circa il 46%, il miglior anno dal 2021. Il rialzo segue una riunione a Mar-a-Lago del 30 dicembre sulle opzioni contro l'Iran: sul tavolo non c'è una decisione definitiva. Le scorte USA salgono di 5 milioni di barili a 428,3 milioni. Il presidente iraniano dichiara che le esportazioni di greggio sono scese da 1,75 milioni di barili al giorno a zero.",
+   "url": "https://scenarieconomici.it/venti-di-guerra-a-mar-a-lago-trump-valuta-nuovi-raid-sulliran-il-petrolio-vola-oltre-gli-89-dollari/",
+   "data": "2026-12-31",
+   "tema": "Energia",
+   "abbonamento": false,
+   "agg": 36,
+   "visto": "2026-12-31"
+  },
+  {
+   "fonte": "scenarieconomici",
+   "titolo": "Stop al GNL russo dal 1° gennaio con gli stoccaggi ai minimi da cinque anni",
+   "sintesi": "Dal 1° gennaio 2027 entra in vigore il divieto UE di importare GNL russo; due ultime metaniere da Yamal sono ancora in navigazione. Gli stoccaggi UE sono al 54,84% al 27 dicembre (dati GIE), il minimo dal 2021: Germania 45,4%, Francia 50,5%, Austria 53,0%, Italia 70,2%. Nell'ultimo anno la UE ha speso circa 11,2 miliardi di dollari in GNL russo. Il prezzo del gas è circa il 130% sopra un anno fa, secondo la fonte citata.",
+   "url": "https://scenarieconomici.it/stop-al-gnl-russo-dal-1-gennaio-con-gli-stoccaggi-ai-minimi-da-cinque-anni-leuropa-entra-nel-gelo-senza-paracadute/",
+   "data": "2026-12-29",
+   "tema": "Energia",
+   "abbonamento": false,
+   "agg": 36,
+   "visto": "2026-12-31"
+  },
+  {
+   "fonte": "zerohedge",
+   "titolo": "Futures in calo, petrolio e rame in forte rialzo: Trump chiude il 2026 con la minaccia all'Iran e i dazi sui metalli",
+   "sintesi": "Prima dell'apertura i futures S&P 500 perdono circa lo 0,6% e il Nasdaq 100 lo 0,8%. Il WTI sale del 5,6% a 80,61 $ e il Brent del 5,5% a 88,96 $; il rendimento a 10 anni cresce di 7 punti base a 5,15%. Il New York Times riferisce che Trump valuta nuovi raid su larga scala sull'Iran; nessuna decisione è stata presa. I trader scontano due ulteriori rialzi Fed da 25 punti base entro aprile; Goldman Sachs prevede un rialzo a gennaio e un primo taglio a novembre. Bitcoin sopra 51.000 $.",
+   "url": "https://www.zerohedge.com/markets/futures-slide-oil-and-copper-soar-trump-rings-out-2026-iran-strike-threat-metal-tariffs",
+   "data": "2026-12-31",
+   "tema": "Mercati",
+   "abbonamento": false,
+   "agg": 36,
+   "visto": "2026-12-31"
+  },
+  {
+   "fonte": "zerohedge",
+   "titolo": "Stiamo correndo verso un muro e rifiutiamo di frenare",
+   "sintesi": "Articolo di opinione (QTR's Fringe Finance) che riporta un avviso della NSA su algoritmi crittografici a rischio per scoperte legate all'IA. Non contiene dati di mercato.",
+   "url": "https://www.zerohedge.com/news/2026-12-31/were-speeding-toward-brick-wall-and-refuse-hit-brakes",
+   "data": "2026-12-31",
+   "tema": "Tecnologia",
+   "abbonamento": false,
+   "agg": 36,
+   "visto": "2026-12-31"
   }
  ],
- "aggiornato": "2026-12-30",
- "ultimo_agg": 35
+ "aggiornato": "2026-12-31",
+ "ultimo_agg": 36
 }
